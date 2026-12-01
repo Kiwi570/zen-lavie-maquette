@@ -1,0 +1,13 @@
+… fichiers
+  fait en 0 s
+… mesures
+  18/78
+  43/78
+  73/78
+  fait en 97 s
+… mesures:balayage
+  fait en 9 s
+
+Échecs : 1 · À regarder : 1 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/404 --seulement=fichiers,mesures
+Rapport : /home/claude/projet/zen-lavie-maquette/_audit/rapport/rapport.md (passe 20261201-171333-complet-cible-partiel)

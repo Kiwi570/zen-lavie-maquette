@@ -1,0 +1,19 @@
+… mesures
+  16/234
+  42/234
+  72/234
+  96/234
+  123/234
+  149/234
+  171/234
+  199/234
+  215/234
+  fait en 295 s
+… mesures:balayage
+  fait en 45 s
+… ecran
+  fait en 14 s
+
+Échecs : 4 · À regarder : 1 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/404 --seulement=fichiers,mesures
+Rapport : /home/claude/projet/zen-lavie-maquette/_audit/rapport/rapport.md (passe 20261201-170714-complet-partiel)

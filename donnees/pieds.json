@@ -1,0 +1,33 @@
+{
+  "pedicure": [
+    { "nom": "Pédicure expresse", "duree": "30 min", "prix": 60 },
+    { "nom": "Pédicure complète", "duree": "1 h 15", "prix": 80 },
+    { "nom": "Soin spa seul", "duree": "", "prix": 60 },
+    { "nom": "Pédicure + soin spa", "duree": "", "prix": 100 }
+  ],
+  "options": [
+    { "nom": "Vernis", "prix": 15 },
+    { "nom": "Vernis semi-permanent", "prix": 25 },
+    { "nom": "Soin spécifique", "prix": 20 }
+  ],
+  "elle": [
+    { "nom": "Aisselles (seules)", "prix": 19 },
+    { "nom": "Bras", "prix": 40 },
+    { "nom": "Bikini bords (orientale)", "prix": 26 },
+    { "nom": "Bikini brésilien (orientale)", "prix": 40 },
+    { "nom": "Bikini intégral (orientale)", "prix": 50 },
+    { "nom": "Mi-jambes", "prix": 40 },
+    { "nom": "Jambes complètes", "prix": 62 }
+  ],
+  "lui": [
+    { "nom": "Aisselles (seules)", "prix": 22 },
+    { "nom": "Bras", "prix": 40 },
+    { "nom": "Torse", "prix": 35 },
+    { "nom": "Torse et ventre", "prix": 45 },
+    { "nom": "Dos", "prix": 50 },
+    { "nom": "Fesses", "prix": 35 },
+    { "nom": "Intime complet (orientale)", "prix": 60 },
+    { "nom": "Mi-jambes", "prix": 40 },
+    { "nom": "Jambes", "prix": 82 }
+  ]
+}

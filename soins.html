@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les soins : massages, Aromatouch et Access Bars · Zen la vie</title>
+<meta name="description" content="Massage Rose des Vents, 5 Continents, Aromatouch, Access Bars, MTVSS, Mimétismes et lifting facial énergétique : durées, prix et forfait à composer.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://zen-lavie-maquette.vercel.app/soins">
+<style>:root{--fond:#F4EFE6;--texte:#1F2A22;--voile-fond:#22352B;--ouverture-fond:#22352B;--menu-fond:#F4EFE6}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<script>window.zlStatut=function(){var J=[{"j":1,"nom":"Lundi","p":[["08:00","12:00"],["14:00","21:00"]],"i":false},{"j":2,"nom":"Mardi","p":[["08:00","12:00"],["14:00","21:00"]],"i":false},{"j":3,"nom":"Mercredi","p":[["08:00","12:00"],["14:00","21:00"]],"i":false},{"j":4,"nom":"Jeudi","p":[["14:00","21:00"]],"i":false},{"j":5,"nom":"Vendredi","p":[["18:30","21:00"]],"i":false},{"j":6,"nom":"Samedi","p":[["08:30","13:00"]],"i":true},{"j":0,"nom":"Dimanche","p":[],"i":false}];
+var f=new Intl.DateTimeFormat('fr-CH',{timeZone:'Europe/Zurich',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()),o={};
+f.forEach(function(p){o[p.type]=+p.value});
+var y=o.year,m=o.month,d=o.day,min=o.hour*60+o.minute,jour=new Date(Date.UTC(y,m-1,d)).getUTCDay();
+function paques(a){var b=a%19,c=Math.floor(a/100),e=a%100,g=Math.floor(c/4),h=c%4,i=Math.floor((c+8)/25),k=Math.floor((c-i+1)/3),l=(19*b+c-g-k+15)%30,n=Math.floor(e/4),q=e%4,r=(32+2*h+2*n-l-q)%7,s=Math.floor((b+11*l+22*r)/451),mo=Math.floor((l+r-7*s+114)/31),da=(l+r-7*s+114)%31+1;return Date.UTC(a,mo-1,da)}
+function ferie(a,mo,da){var k=('0'+mo).slice(-2)+'-'+('0'+da).slice(-2);if(['01-01','08-01','08-15','11-01','12-08','12-25'].indexOf(k)>=0)return true;var t=Date.UTC(a,mo-1,da),p=paques(a),D=864e5;return [-2,1,39,50,60].some(function(x){return t===p+x*D})}
+function hm(s){var a=s.split(':');return +a[0]*60+ +a[1]}
+function fmt(v){var h=Math.floor(v/60),mi=v%60;return h+' h'+(mi?' '+('0'+mi).slice(-2):'')}
+var J0=function(x){return J.filter(function(z){return z.j===x})[0]};
+var txt,etat='ferme',aj=J0(jour);
+if(ferie(y,m,d)){txt='Jour férié : réservez en ligne pour un autre jour'}
+else if(aj.i){txt='Samedi : un sur deux, 8 h 30 – 13 h, appelez Sandra'}
+else{var en=null,suiv=null;aj.p.forEach(function(p){var a=hm(p[0]),b=hm(p[1]);if(min>=a&&min<b)en=b;else if(min<a&&suiv===null)suiv=a});
+if(en!==null){etat='ouvert';txt="Aujourd'hui, rendez-vous jusqu'à "+fmt(en)}
+else if(suiv!==null){etat='bientot';txt="Aujourd'hui, rendez-vous dès "+fmt(suiv)}
+else{for(var n=1;n<8;n++){var x=(jour+n)%7,z=J0(x);if(z.p.length&&!z.i){txt=(n===1?'Demain':z.nom)+', rendez-vous dès '+fmt(hm(z.p[0][0]));break}}}}
+document.querySelectorAll('[data-statut]:not([data-statut-fait])').forEach(function(el){el.setAttribute('data-statut-fait','');el.setAttribute('data-etat',etat);var t=el.querySelector('[data-statut-texte]');if(t&&txt)t.textContent=txt});
+document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribute('data-jour')===jour)el.setAttribute('data-aujourdhui','')});};</script>
+<link rel="preload" href="/assets/fonts/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zen la vie">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Les soins : massages, Aromatouch et Access Bars · Zen la vie">
+<meta property="og:description" content="Massage Rose des Vents, 5 Continents, Aromatouch, Access Bars, MTVSS, Mimétismes et lifting facial énergétique : durées, prix et forfait à composer.">
+<meta property="og:url" content="https://zen-lavie-maquette.vercel.app/soins">
+<meta property="og:image" content="https://zen-lavie-maquette.vercel.app/assets/partage/soins-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les soins de Zen la vie : flacons d&#39;huile et lumière du matin">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Zen la vie","url":"https://zen-lavie-maquette.vercel.app/","telephone":"+41 78 403 47 70","email":"zen-lavie@outlook.com","founder":{"@type":"Person","name":"Sandra Cedraschi"},"address":{"@type":"PostalAddress","streetAddress":"Ch. du Visinant 17","postalCode":"1473","addressLocality":"Font","addressRegion":"FR","addressCountry":"CH"},"paymentAccepted":"Espèces, Twint","currenciesAccepted":"CHF","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday"],"opens":"08:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"14:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"18:30","closes":"21:00"}],"sameAs":["https://www.instagram.com/zenlavie_sandra"],"description":"Espace bien-être à Font : massages aux huiles essentielles, soins énergétiques Access, pédicure diplômée et épilation."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-marque-clair-160.webp" alt="" width="96" height="61"><span data-voile-libelle>Les soins</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="intro-feuillage intro-feuillage--g"></span><span class="intro-feuillage intro-feuillage--d"></span>
+  <img class="ouverture-logo" src="/assets/images/logo-marque-clair-320.webp" alt="" width="320" height="203" data-ouverture-objet>
+  <p class="ouverture-nom">Zen la vie</p>
+  <p class="ouverture-ligne">Espace bien-être à Font</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Zen la vie, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101"><span>Zen la vie</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/soins" data-libelle="Les soins" aria-current="page">Les soins</a></li><li><a href="/pieds-beaute" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li><a href="/sandra-cabanon" data-libelle="Sandra &amp; le cabanon">Sandra &amp; le cabanon</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/soins" class="menu-lien" data-libelle="Les soins" aria-current="page">Les soins</a></li><li style="--i:2"><a href="/pieds-beaute" class="menu-lien" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li style="--i:3"><a href="/sandra-cabanon" class="menu-lien" data-libelle="Sandra &amp; le cabanon">Sandra &amp; le cabanon</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="tel:+41784034770">Appeler 078 403 47 70</a> <a href="/contact#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Rendez-vous</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-scindee" id="debut">
+  <div class="ouv-scindee-texte">
+    <p class="surtitre" data-anime="gsap" data-ouv-suite>Les soins</p>
+    <h1 class="ouv-titre ouv-titre--sombre" data-anime="gsap">
+      <span class="ligne"><span class="ligne-in">Massages, huiles</span></span>
+      <span class="ligne"><span class="ligne-in"><em>et soins énergétiques.</em></span></span>
+    </h1>
+    <p class="ouv-prix" data-anime="gsap" data-ouv-suite data-info-cle><span class="ouv-prix-des">dès</span> <strong data-prix>50</strong> <span class="ouv-prix-unite">CHF</span></p>
+    <p class="ouv-intro ouv-intro--sombre masque-ecran-bas" data-anime="gsap" data-ouv-suite>Sept soins, de 30 minutes à 1 h 30. Tarif réduit pour les rentiers AVS, AI et les étudiants.</p>
+    <p class="ouv-actions" data-anime="gsap" data-ouv-suite>
+      <a href="/contact#rendez-vous" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Prendre rendez-vous</a>
+      <a class="bouton bouton--contour" href="#forfait" data-sans-transition>Composer un forfait</a>
+    </p>
+  </div>
+  <div class="ouv-scindee-visuel" data-iris-centre>
+    <figure class="media ouv-scindee-media" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:55% 60%">
+  <picture>
+    <img src="/assets/images/grok/soins-ouverture-1400.webp" srcset="/assets/images/grok/soins-ouverture-640.webp 640w, /assets/images/grok/soins-ouverture-1024.webp 1024w, /assets/images/grok/soins-ouverture-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 46vw" alt="Trois flacons d&#39;huile en verre ambré sur du lin, une goutte suspendue" width="1400" height="1750" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <svg class="ouv-goutte" viewBox="0 0 40 56" aria-hidden="true"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/><path d="M11 38 A 9 9 0 0 0 19 46" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span class="ouv-onde" aria-hidden="true"></span>
+  </div>
+</section>
+<nav class="sommaire-soins conteneur" aria-label="Sommaire" data-sommaire>
+  <ul>
+    <li><a href="#massages" data-sans-transition>Massages</a></li>
+    <li><a href="#energetique" data-sans-transition>Soins énergétiques</a></li>
+    <li><a href="#forfait" data-sans-transition>Forfait</a></li>
+    <li><a href="#pratique" data-sans-transition>Bon à savoir</a></li>
+  </ul>
+</nav>
+<section class="massages conteneur" id="massages">
+  <div class="tete-section">
+    <p class="surtitre" data-anime>Massages &amp; huiles</p>
+    <h2 data-anime="lignes">Trois massages, <em>un même soin du détail.</em></h2>
+  </div>
+  <article class="soin-grand" id="rose-des-vents">
+    <div class="rose-visuel">
+      <figure class="media rose-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/rose-des-vents-1400.webp" srcset="/assets/images/grok/rose-des-vents-640.webp 640w, /assets/images/grok/rose-des-vents-1024.webp 1024w, /assets/images/grok/rose-des-vents-1400.webp 1400w" sizes="(max-width: 760px) 90vw, 40vw" alt="Dos d&#39;une personne allongée sous un drap de lin, lumière de feuillage" width="1400" height="1750" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <svg class="rose-svg" viewBox="-110 -110 220 220" role="img" aria-label="Rose des vents" data-effet="rose-des-vents">
+  <g class="rose-cadre" fill="none" stroke="currentColor">
+    <circle r="100" stroke-width=".8" data-fx-trait/>
+    <circle r="78" stroke-width=".5" stroke-dasharray="1.5 3.2"/>
+    <circle r="40" stroke-width=".6" data-fx-trait/>
+  </g>
+  <g class="rose-aiguilles">
+    <path d="M0 -96 L10 -10 L0 0 Z" class="r-clair"/><path d="M0 -96 L-10 -10 L0 0 Z" class="r-fonce"/>
+    <path d="M96 0 L10 10 L0 0 Z" class="r-clair"/><path d="M96 0 L10 -10 L0 0 Z" class="r-fonce"/>
+    <path d="M0 96 L-10 10 L0 0 Z" class="r-clair"/><path d="M0 96 L10 10 L0 0 Z" class="r-fonce"/>
+    <path d="M-96 0 L-10 -10 L0 0 Z" class="r-clair"/><path d="M-96 0 L-10 10 L0 0 Z" class="r-fonce"/>
+    <path d="M48 -48 L6 -2 L2 -6 Z" class="r-petit"/><path d="M48 48 L2 6 L6 2 Z" class="r-petit"/>
+    <path d="M-48 48 L-6 2 L-2 6 Z" class="r-petit"/><path d="M-48 -48 L-2 -6 L-6 -2 Z" class="r-petit"/>
+    <circle r="5" class="r-centre"/>
+  </g>
+  <g class="rose-lettres" font-size="15">
+    <text x="0" y="-104" text-anchor="middle">N</text>
+    <text x="106" y="5" text-anchor="start">E</text>
+    <text x="0" y="117" text-anchor="middle">S</text>
+    <text x="-106" y="5" text-anchor="end">O</text>
+  </g>
+</svg>
+    </div>
+    <div class="soin-texte">
+      <h3 data-anime="lignes">Massage Rose des Vents</h3>
+      <p data-anime>Un massage du corps entier, puissant et enveloppant, qui va chercher les tensions profondes. Ses gestes équilibrent le yin et le yang, avec des huiles essentielles, pour retrouver sa boussole intérieure.</p>
+      <p data-anime class="texte-doux">Il a été créé à quatre, en réunissant les savoirs et les gestes de chacun : comme les quatre points cardinaux d&#39;une rose des vents.</p>
+      <div data-anime><dl class="fiche-prix">
+  <div><dt>Durée</dt><dd>1 h 15</dd></div>
+  <div><dt>Prix</dt><dd data-prix>100.–</dd></div>
+  <div><dt>AVS / AI / étudiant</dt><dd data-prix>85.–</dd></div>
+</dl><a href="/contact?soin=rose-des-vents#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a></div>
+    </div>
+  </article>
+  <article class="soin-grand soin-grand--inverse" id="cinq-continents">
+    <figure class="media soin-media" data-grok data-anime="rideau" style="--cadrage:50% 60%">
+  <picture>
+    <img src="/assets/images/grok/carte-massages-1024.webp" srcset="/assets/images/grok/carte-massages-640.webp 640w, /assets/images/grok/carte-massages-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 40vw" alt="" width="1024" height="1280" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="soin-texte">
+      <h3 data-anime="lignes">Massage 5 Continents</h3>
+      <p data-anime>Le deuxième grand massage de la carte, à la même durée que la Rose des Vents. Sandra vous le présente volontiers au téléphone.</p>
+      <div data-anime><dl class="fiche-prix">
+  <div><dt>Durée</dt><dd>1 h 15</dd></div>
+  <div><dt>Prix</dt><dd data-prix>100.–</dd></div>
+  <div><dt>AVS / AI / étudiant</dt><dd data-prix>85.–</dd></div>
+</dl><a href="/contact?soin=cinq-continents#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a></div>
+    </div>
+  </article>
+</section>
+<section class="aromatouch" id="aromatouch">
+  <div class="conteneur aroma-grille">
+    <div class="soin-texte">
+      <p class="surtitre" data-anime>Aromatouch</p>
+      <h2 data-anime="lignes">Quatre étapes, <em>deux huiles à chaque fois.</em></h2>
+      <p data-anime>Une technique aux huiles essentielles dôTERRA. Sandra les applique le long de la colonne et sous la plante des pieds, avec une musique douce et des gestes légers.</p>
+      <p data-anime class="texte-doux">Des huiles essentielles appliquées le long de la colonne et sous la plante des pieds, en quatre étapes de deux huiles. Musique douce, parfums, gestes légers. Adapté aux enfants et aux femmes enceintes, avec d&#39;autres huiles.</p>
+      <div data-anime><dl class="fiche-prix">
+  <div><dt>Durée</dt><dd>45 min</dd></div>
+  <div><dt>Prix</dt><dd data-prix>90.–</dd></div>
+  <div><dt>AVS / AI / étudiant</dt><dd data-prix>75.–</dd></div>
+</dl><a href="/contact?soin=aromatouch#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a></div>
+    </div>
+    <div class="gouttes" data-effet="gouttes" data-visuel aria-hidden="true">
+      <span class="gouttes-ligne"></span>
+      <div class="etape">
+        <span class="etape-num">Étape 1</span>
+        <span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span>
+        <span class="etape-huiles">2 huiles</span>
+      </div><div class="etape">
+        <span class="etape-num">Étape 2</span>
+        <span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span>
+        <span class="etape-huiles">2 huiles</span>
+      </div><div class="etape">
+        <span class="etape-num">Étape 3</span>
+        <span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span>
+        <span class="etape-huiles">2 huiles</span>
+      </div><div class="etape">
+        <span class="etape-num">Étape 4</span>
+        <span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span>
+        <span class="etape-huiles">2 huiles</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="energetique conteneur" id="energetique">
+  <div class="tete-section">
+    <p class="surtitre" data-anime>Access Consciousness</p>
+    <h2 data-anime="lignes">Des soins tout habillé, <em>par le toucher.</em></h2>
+  </div>
+  <article class="soin-grand" id="access-bars">
+    <figure class="tete32" data-visuel>
+      <svg viewBox="0 0 300 330" role="img" aria-label="Le toucher de l&#39;Access Bars se pose sur 32 points de la tête, sans huile, tout habillé." data-effet="trente-deux">
+        <path class="tete-contour" pathLength="1" d="M150 44 C 214 44 252 92 252 152 C 252 190 238 214 226 230 C 222 256 222 282 230 312 L 98 312 C 104 290 104 272 96 258 C 76 256 62 246 62 228 L 62 212 C 52 208 46 200 52 188 L 64 166 C 58 100 92 44 150 44 Z"/>
+        <g class="points">&lt;circle class=&quot;point&quot; cx=&quot;55.7&quot; cy=&quot;166.6&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;54.8&quot; cy=&quot;138.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;63.6&quot; cy=&quot;111.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;81.1&quot; cy=&quot;88.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;105.7&quot; cy=&quot;71.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;134.7&quot; cy=&quot;62.8&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;165.3&quot; cy=&quot;62.8&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;194.3&quot; cy=&quot;71.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;218.9&quot; cy=&quot;88.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;236.4&quot; cy=&quot;111.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;245.2&quot; cy=&quot;138.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;244.3&quot; cy=&quot;166.6&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;76.9&quot; cy=&quot;160.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;77.9&quot; cy=&quot;134.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;89.4&quot; cy=&quot;111.0&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;109.7&quot; cy=&quot;92.9&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;135.9&quot; cy=&quot;83.2&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;164.1&quot; cy=&quot;83.2&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;190.3&quot; cy=&quot;92.9&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;210.6&quot; cy=&quot;111.0&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;222.1&quot; cy=&quot;134.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;223.1&quot; cy=&quot;160.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;100.0&quot; cy=&quot;151.3&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;109.0&quot; cy=&quot;123.6&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;134.3&quot; cy=&quot;106.3&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;165.7&quot; cy=&quot;106.3&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;191.0&quot; cy=&quot;123.6&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;200.0&quot; cy=&quot;151.3&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;124.2&quot; cy=&quot;146.9&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;138.0&quot; cy=&quot;128.8&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;162.0&quot; cy=&quot;128.8&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;175.8&quot; cy=&quot;146.9&quot; r=&quot;5&quot;/&gt;</g>
+      </svg>
+      <figcaption><strong>32 points</strong></figcaption>
+    </figure>
+    <div class="soin-texte">
+      <h3 data-anime="lignes">Access Bars</h3>
+      <p data-anime>Un toucher léger sur 32 points de la tête, tout habillé. Sandra le compare à vider sa boîte mail : on laisse partir les points de vue et les jugements accumulés. Possible pour les enfants et les femmes enceintes.</p>
+      <div data-anime><dl class="fiche-prix">
+  <div><dt>Durée</dt><dd>1 h</dd></div>
+  <div><dt>Prix</dt><dd data-prix>90.–</dd></div>
+  <div><dt>AVS / AI / étudiant</dt><dd data-prix>75.–</dd></div>
+</dl><a href="/contact?soin=access-bars#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a></div>
+    </div>
+  </article>
+  <div class="cartes-soins">
+    <article class="carte-soin" id="mtvss" data-fx="vitesse" data-fx-force="1.5">
+      <p class="badge">Habillé</p>
+      <h3>MTVSS</h3>
+      <p>Les mains posées de part et d&#39;autre du corps, des pieds à la tête, tout habillé. Une séance Access est conseillée la semaine suivante.</p>
+      <dl class="fiche-prix">
+  <div><dt>Durée</dt><dd>1 h 30 ou plus</dd></div>
+  <div><dt>Prix</dt><dd data-prix>100.–</dd></div>
+  <div><dt>AVS / AI / étudiant</dt><dd data-prix>85.–</dd></div>
+</dl>
+      <a href="/contact?soin=mtvss#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a>
+    </article><article class="carte-soin" id="mimetismes" data-fx="vitesse" data-fx-force="1.5">
+      <p class="badge">Habillé</p>
+      <h3>Mimétismes biomimétiques</h3>
+      <p>Allongé en position fœtale, une main sur l&#39;occiput, l&#39;autre sur le sacrum, pour lâcher les schémas pris chez les autres. La durée suit le ressenti.</p>
+      <dl class="fiche-prix">
+  <div><dt>Durée</dt><dd>env. 30 min</dd></div>
+  <div><dt>Prix</dt><dd data-prix>50.–</dd></div>
+  <div><dt>AVS / AI / étudiant</dt><dd data-prix>40.–</dd></div>
+</dl>
+      <a href="/contact?soin=mimetismes#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a>
+    </article><article class="carte-soin" id="lifting" data-fx="vitesse" data-fx-force="1.5">
+      <p class="badge">Habillé</p>
+      <h3>Lifting facial énergétique</h3>
+      <p>Un toucher doux sur le visage, le cou et le haut du corps, habillé et allongé. Une méthode énergétique, pas un soin esthétique : 20 séances conseillées, puis une séance Access.</p>
+      <dl class="fiche-prix">
+  <div><dt>Durée</dt><dd>1 h</dd></div>
+  <div><dt>Prix</dt><dd data-prix>90.–</dd></div>
+  <div><dt>AVS / AI / étudiant</dt><dd data-prix>75.–</dd></div>
+</dl>
+      <a href="/contact?soin=lifting#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a>
+    </article>
+  </div>
+</section>
+<section class="forfait" id="forfait">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre" data-anime>Forfait à la carte</p>
+      <h2 data-anime="lignes">Composez <em>votre forfait.</em></h2>
+      <p data-anime>Dès 5 séances au total, chaque soin coûte 10 francs de moins (40.– au lieu de 50.– pour les Mimétismes, 70.– au lieu de 80.– pour la pédicure). Sandra remplit la carte avec vous lors de votre visite.</p>
+    </div>
+    <div class="forfait-grille" data-visuel data-forfait data-vide="Ajoutez des séances avec les boutons +." data-atteint="Forfait atteint : 10.– de moins par soin" data-manque="Encore {n} séance(s) pour le forfait">
+      <div class="forfait-choix">
+        <fieldset class="forfait-tarif">
+          <legend>Choix du tarif</legend>
+          <label><input type="radio" name="tarif" value="normal" checked> Tarif normal</label>
+          <label><input type="radio" name="tarif" value="reduit"> AVS / AI / étudiant</label>
+        </fieldset>
+        <ul class="forfait-liste" data-anime="cascade">
+          <li class="forfait-ligne" data-soin-forfait data-q="0" data-prix="100" data-reduit="85" data-forfait="90" data-forfait-reduit="75">
+            <span class="fl-nom">Massage Rose des Vents<span class="fl-duree">1 h 15</span></span>
+            <span class="fl-prix" data-ligne-prix data-prix>100.–</span>
+            <span class="fl-pas">
+              <button type="button" data-moins aria-label="Une séance de moins : Massage Rose des Vents">−</button>
+              <output data-q aria-live="polite">0</output>
+              <button type="button" data-plus aria-label="Une séance de plus : Massage Rose des Vents">+</button>
+            </span>
+          </li><li class="forfait-ligne" data-soin-forfait data-q="0" data-prix="100" data-reduit="85" data-forfait="90" data-forfait-reduit="75">
+            <span class="fl-nom">Massage 5 Continents<span class="fl-duree">1 h 15</span></span>
+            <span class="fl-prix" data-ligne-prix data-prix>100.–</span>
+            <span class="fl-pas">
+              <button type="button" data-moins aria-label="Une séance de moins : Massage 5 Continents">−</button>
+              <output data-q aria-live="polite">0</output>
+              <button type="button" data-plus aria-label="Une séance de plus : Massage 5 Continents">+</button>
+            </span>
+          </li><li class="forfait-ligne" data-soin-forfait data-q="0" data-prix="90" data-reduit="75" data-forfait="80" data-forfait-reduit="65">
+            <span class="fl-nom">Aromatouch<span class="fl-duree">45 min</span></span>
+            <span class="fl-prix" data-ligne-prix data-prix>90.–</span>
+            <span class="fl-pas">
+              <button type="button" data-moins aria-label="Une séance de moins : Aromatouch">−</button>
+              <output data-q aria-live="polite">0</output>
+              <button type="button" data-plus aria-label="Une séance de plus : Aromatouch">+</button>
+            </span>
+          </li><li class="forfait-ligne" data-soin-forfait data-q="0" data-prix="90" data-reduit="75" data-forfait="80" data-forfait-reduit="65">
+            <span class="fl-nom">Access Bars<span class="fl-duree">1 h</span></span>
+            <span class="fl-prix" data-ligne-prix data-prix>90.–</span>
+            <span class="fl-pas">
+              <button type="button" data-moins aria-label="Une séance de moins : Access Bars">−</button>
+              <output data-q aria-live="polite">0</output>
+              <button type="button" data-plus aria-label="Une séance de plus : Access Bars">+</button>
+            </span>
+          </li><li class="forfait-ligne" data-soin-forfait data-q="0" data-prix="100" data-reduit="85" data-forfait="90" data-forfait-reduit="75">
+            <span class="fl-nom">MTVSS<span class="fl-duree">1 h 30 ou plus</span></span>
+            <span class="fl-prix" data-ligne-prix data-prix>100.–</span>
+            <span class="fl-pas">
+              <button type="button" data-moins aria-label="Une séance de moins : MTVSS">−</button>
+              <output data-q aria-live="polite">0</output>
+              <button type="button" data-plus aria-label="Une séance de plus : MTVSS">+</button>
+            </span>
+          </li><li class="forfait-ligne" data-soin-forfait data-q="0" data-prix="50" data-reduit="40" data-forfait="40" data-forfait-reduit="30">
+            <span class="fl-nom">Mimétismes biomimétiques<span class="fl-duree">env. 30 min</span></span>
+            <span class="fl-prix" data-ligne-prix data-prix>50.–</span>
+            <span class="fl-pas">
+              <button type="button" data-moins aria-label="Une séance de moins : Mimétismes biomimétiques">−</button>
+              <output data-q aria-live="polite">0</output>
+              <button type="button" data-plus aria-label="Une séance de plus : Mimétismes biomimétiques">+</button>
+            </span>
+          </li><li class="forfait-ligne" data-soin-forfait data-q="0" data-prix="90" data-reduit="75" data-forfait="80" data-forfait-reduit="65">
+            <span class="fl-nom">Lifting facial énergétique<span class="fl-duree">1 h</span></span>
+            <span class="fl-prix" data-ligne-prix data-prix>90.–</span>
+            <span class="fl-pas">
+              <button type="button" data-moins aria-label="Une séance de moins : Lifting facial énergétique">−</button>
+              <output data-q aria-live="polite">0</output>
+              <button type="button" data-plus aria-label="Une séance de plus : Lifting facial énergétique">+</button>
+            </span>
+          </li><li class="forfait-ligne" data-soin-forfait data-q="0" data-prix="80" data-reduit="80" data-forfait="70" data-forfait-reduit="70">
+            <span class="fl-nom">Pédicure complète<span class="fl-duree">1 h 15</span></span>
+            <span class="fl-prix" data-ligne-prix data-prix>80.–</span>
+            <span class="fl-pas">
+              <button type="button" data-moins aria-label="Une séance de moins : Pédicure complète">−</button>
+              <output data-q aria-live="polite">0</output>
+              <button type="button" data-plus aria-label="Une séance de plus : Pédicure complète">+</button>
+            </span>
+          </li>
+        </ul>
+      </div>
+      <aside class="forfait-total" aria-label="Forfait à la carte">
+        <div class="ft-jauge" aria-hidden="true"><span data-sortie="jauge"></span><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="ft-nombre"><strong data-sortie="nombre">0</strong> séances</p>
+        <dl class="ft-montants">
+          <div><dt>Sans forfait</dt><dd data-sortie="normal" data-prix>0.–</dd></div>
+          <div class="ft-avec"><dt>Avec le forfait</dt><dd data-sortie="avec" data-prix>0.–</dd></div>
+          <div class="ft-eco"><dt>Économie</dt><dd data-sortie="economie" data-prix>0.–</dd></div>
+        </dl>
+        <p class="ft-etat" data-sortie="etat" aria-live="polite">Ajoutez des séances avec les boutons +.</p>
+      </aside>
+    </div>
+    <div class="forfait-bas">
+      <p class="texte-doux">Validité : 3 mois après l&#39;achat. Non remboursable, non cumulable avec d&#39;autres offres. La carte peut servir à plusieurs personnes annoncées par le titulaire. Calcul indicatif d&#39;après la carte des forfaits.</p>
+      <a href="/contact?soin=forfait#rendez-vous" class="bouton" data-libelle="Contact" data-survol="magnetique">En parler à Sandra</a>
+    </div>
+  </div>
+</section>
+<section class="pratique conteneur" id="pratique">
+  <div class="tete-section">
+    <p class="surtitre" data-anime>Bon à savoir</p>
+    <h2 data-anime="lignes">Avant <em>de venir.</em></h2>
+  </div>
+  <div class="pratique-grille" data-anime="cascade">
+    <div class="pratique-carte">
+      <svg viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M6 14h36v22H6z M6 21h36 M12 30h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Paiement</h3>
+      <p>En espèces ou par Twint, sur place. Les soins ne sont pas remboursés par les caisses-maladie.</p>
+    </div><div class="pratique-carte">
+      <svg viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M8 24 24 10l16 14 M12 21v17h24V21 M21 38V28h6v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>À domicile</h3>
+      <p>Sandra se déplace : les 20 premiers kilomètres (aller et retour) sont offerts, puis 1.– le kilomètre.</p>
+    </div><div class="pratique-carte">
+      <svg viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M17 20a6 6 0 1 0 0-.1 M31 20a6 6 0 1 0 0-.1 M6 38c2-7 7-10 11-10s9 3 11 10 M24 38c2-7 5-10 7-10 4 0 9 3 11 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Parrainage</h3>
+      <p>Proposez à deux amis de prendre rendez-vous : vous recevez 50 % de rabais sur un soin, autant de fois que vous le souhaitez.</p>
+    </div><div class="pratique-carte">
+      <svg viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M24 14a5 5 0 1 0 0-.1 M14 40c0-8 4-14 10-14s10 6 10 14 M24 26v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Enfants et ados</h3>
+      <p>Ils sont les bienvenus. L&#39;Aromatouch et l&#39;Access Bars conviennent aussi aux femmes enceintes.</p>
+    </div>
+  </div>
+</section>
+<section class="appel appel--dessin" id="rendez-vous-fin">
+  <svg class="appel-rose" viewBox="-100 -100 200 200" aria-hidden="true" data-visuel data-fx="trace"><circle r="92" fill="none" stroke="currentColor" stroke-width=".8"/><circle r="64" fill="none" stroke="currentColor" stroke-width=".6"/><path d="M0 -92 L8 -8 L0 0 L-8 -8 Z M92 0 L8 8 L0 0 L8 -8 Z M0 92 L-8 8 L0 0 L8 8 Z M-92 0 L-8 -8 L0 0 L-8 8 Z" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+  <div class="feuillage feuillage--appel" data-effet="feuillage" aria-hidden="true"><span></span></div>
+  <div class="conteneur appel-contenu">
+    <h2 class="appel-titre" data-anime="lignes">Venez souffler <em>sous les arbres.</em></h2>
+    <p class="appel-texte" data-anime>Sandra vous répond au téléphone et la réservation en ligne est ouverte jour et nuit.</p>
+    <p class="statut statut--clair" data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Lundi à mercredi : 8 h – 12 h et 14 h – 21 h</span></p><script>window.zlStatut&&zlStatut()</script>
+    <p class="appel-actions" data-anime>
+      <a href="/contact#rendez-vous" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Prendre rendez-vous</a>
+      <a class="bouton bouton--contour" href="tel:+41784034770" data-survol="magnetique">Appeler le 078 403 47 70</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-marque-clair-160.webp" alt="" width="160" height="101" loading="lazy">
+      <p class="pied-nom">Zen la vie</p>
+      <p>Sandra Cedraschi<br>Ch. du Visinant 17, 1473 Font<br>Font (Estavayer-le-Lac), canton de Fribourg</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p><a href="tel:+41784034770">+41 78 403 47 70</a><br><a href="mailto:zen-lavie@outlook.com">zen-lavie@outlook.com</a><br><a href="https://www.instagram.com/zenlavie_sandra" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></p>
+      <p>Paiement en espèces ou par Twint</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/soins" data-libelle="Les soins" aria-current="page">Les soins</a></li><li><a href="/pieds-beaute" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li><a href="/sandra-cabanon" data-libelle="Sandra &amp; le cabanon">Sandra &amp; le cabanon</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Pratique</p>
+      <ul>
+        <li><a href="https://app.healthadvisor.ch/bookings/b7f31357445c4bde95bd2e0b81ca78c1" target="_blank" rel="noopener">Réserver en ligne<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>© Zen la vie</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41784034770">Appeler</a>
+  <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+</div>
+</body>
+</html>

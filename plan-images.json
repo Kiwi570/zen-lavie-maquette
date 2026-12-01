@@ -1,0 +1,301 @@
+[
+ {
+  "source": "recu/site/logo.jpg",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Zen la vie, espace bien-être"
+ },
+ {
+  "source": "recu/site/portrait-sandra.jpg",
+  "nom": "portrait-sandra",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "cadrage": [
+   52,
+   48
+  ],
+  "beaute": 3,
+  "alt": "Sandra Cedraschi, praticienne de Zen la vie, souriante"
+ },
+ {
+  "source": "recu/site/cabanon-exterieur.jpg",
+  "nom": "cabanon-exterieur",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   780
+  ],
+  "cadrage": [
+   40,
+   55
+  ],
+  "beaute": 3,
+  "alt": "Le cabanon de Zen la vie, en bois sombre, dans le pré sous les arbres"
+ },
+ {
+  "source": "recu/site/cabanon-interieur.jpg",
+  "nom": "cabanon-interieur",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "beaute": 3,
+  "alt": "La table de massage du cabanon, entre lambris de bois et rideaux verts"
+ },
+ {
+  "source": "recu/site/salle-pedicure.jpg",
+  "nom": "salle-pedicure",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "beaute": 3,
+  "alt": "Le fauteuil de pédicure vert de Zen la vie"
+ },
+ {
+  "source": "recu/site/pied-vernis.jpg",
+  "nom": "pied-vernis",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "cadrage": [
+   45,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Un pied après la pédicure, vernis rouge, à côté de la carte de visite Zen la vie"
+ },
+ {
+  "source": "recu/grok/ouverture-accueil.jpg",
+  "source_mobile": "recu/grok/ouverture-accueil-mobile.jpg",
+  "nom": "grok/ouverture-accueil",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "accueil",
+  "emplacement": "Ouverture de l'accueil, plein cadre (version téléphone en portrait à part)",
+  "priorite": "Indispensable",
+  "consigne_scene": "Inside a small wooden garden cabin used as a quiet massage room: a massage table dressed with natural linen and a folded white towel, an open window behind it onto leafy deciduous trees and, far below, the pale blue line of a calm lake with low wooded hills on the far shore. Soft morning sunlight filters through the leaves and throws dappled leaf shadows on the linen and on the pale wooden walls. Nobody in the room, calm and uncluttered.",
+  "alt": "Une table de massage dans un cabanon en bois, la lumière passe à travers les feuilles, le lac au loin",
+  "beaute": 5,
+  "cadrage": [
+   55,
+   55
+  ]
+ },
+ {
+  "source": "recu/grok/soins-ouverture.jpg",
+  "nom": "grok/soins-ouverture",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "page": "soins",
+  "emplacement": "Ouverture de la page Les soins, moitié droite",
+  "priorite": "Indispensable",
+  "consigne_scene": "Three small plain amber glass dropper bottles without any label stand on natural linen beside a sprig of fresh green leaves; a single golden drop of oil hangs from a glass dropper held by a small wooden stand, no hands. Soft morning sunlight and dappled leaf shadows, shallow depth of field, calm and clean.",
+  "alt": "Trois flacons d'huile en verre ambré sur du lin, une goutte suspendue",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/rose-des-vents.jpg",
+  "nom": "grok/rose-des-vents",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "page": "accueil et soins",
+  "emplacement": "Massage Rose des Vents, à côté de la rose qui tourne",
+  "priorite": "Indispensable",
+  "consigne_scene": "Seen from above and slightly behind: a person lying face down on a massage table under a natural linen sheet, only the bare shoulders and upper back visible, the head turned away and hidden in the face cradle, the skin with a light warm sheen of oil, dappled leaf light on the back, no hands in the frame, peaceful.",
+  "alt": "Dos d'une personne allongée sous un drap de lin, lumière de feuillage",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/carte-massages.jpg",
+  "nom": "grok/carte-massages",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "page": "accueil",
+  "emplacement": "Carte Massages et huiles",
+  "priorite": "Indispensable",
+  "consigne_scene": "A small white ceramic bowl of golden massage oil on the edge of a massage table dressed with natural linen, a folded towel beside it, a sprig of green leaves, dappled leaf shadows, soft morning light.",
+  "alt": "Un bol d'huile de massage dorée sur du lin",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/carte-energetique.jpg",
+  "nom": "grok/carte-energetique",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "page": "accueil",
+  "emplacement": "Carte Soins énergétiques Access",
+  "priorite": "Indispensable",
+  "consigne_scene": "A soft round linen cushion and a folded wool blanket on a massage table in a quiet wooden room, a single beam of morning light crossing the room with a few floating specks of dust, very calm and empty.",
+  "alt": "Un coussin de lin et une couverture sur une table de soin, un rayon de lumière",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/carte-pieds.jpg",
+  "nom": "grok/carte-pieds",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "page": "accueil",
+  "emplacement": "Carte Pieds et beauté",
+  "priorite": "Indispensable",
+  "consigne_scene": "Bare feet with natural short toenails resting on a folded white waffle towel beside a round wooden basin of clear warm water with a few green leaves floating in it, pale wooden floor, soft daylight; only the feet and ankles are visible.",
+  "alt": "Des pieds posés sur une serviette, à côté d'un bassin d'eau tiède",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/pieds-bandeau.jpg",
+  "nom": "grok/pieds-bandeau",
+  "role": "galerie",
+  "ratio": "21:9",
+  "largeurs": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "mobile": "4:5",
+  "page": "pieds-beaute",
+  "emplacement": "Ouverture de Pieds & beauté : bandeau panoramique sous le grand titre",
+  "priorite": "Indispensable",
+  "consigne_scene": "Wide panoramic still life on a pale wooden floor: a round wooden foot basin filled with clear warm water with a few green leaves and smooth pebbles in it, white waffle towels, a small bowl of salt, a sprig of green leaves; soft daylight from a window on the left, dappled leaf shadows; the basin sits in the center so the scene can also be cropped vertically.",
+  "alt": "Un bassin de bois rempli d'eau tiède, des serviettes blanches et des feuilles",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/epilation.jpg",
+  "nom": "grok/epilation",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1024
+  ],
+  "page": "pieds-beaute",
+  "emplacement": "Épilation à la cire orientale",
+  "priorite": "Conseillée",
+  "consigne_scene": "A small plain glass jar of golden translucent sugar paste, two halves of a fresh lemon and a glass of water on natural linen, morning light, minimal still life, no label.",
+  "alt": "Un pot de pâte de sucre dorée, un citron coupé et un verre d'eau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/cabanon-lac.jpg",
+  "nom": "grok/cabanon-lac",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "accueil",
+  "emplacement": "Fond de la section Le cabanon (manifeste)",
+  "priorite": "Indispensable",
+  "consigne_scene": "View from the edge of a green meadow, under the low branches of large deciduous trees, toward a wide calm lake far below with reed beds along the shore and low wooded hills on the far side, soft hazy morning light, swiss countryside; a calm pale sky fills the upper third, empty for text. No buildings, no boats, no mountains with snow.",
+  "alt": "Le lac vu depuis un pré sous les arbres, lumière du matin",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/appel-feuillage.jpg",
+  "nom": "grok/appel-feuillage",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "toutes",
+  "emplacement": "Fond de l'appel final (rendez-vous)",
+  "priorite": "Indispensable",
+  "consigne_scene": "Looking up through a canopy of fresh green beech leaves with the sun shining through, warm golden backlight, soft bokeh, deep green shadows on the left half that stay calm and dark for text.",
+  "alt": "La lumière du soleil à travers un feuillage de hêtre",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/contact-rive.jpg",
+  "nom": "grok/contact-rive",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "page": "contact",
+  "emplacement": "Accès : à côté de la carte du lac",
+  "priorite": "Conseillée",
+  "consigne_scene": "Reed beds along the calm south shore of a large lake at golden hour, a narrow wooden boardwalk path through the reeds, low wooded hills on the far shore, warm soft light, no people, no boats, no buildings.",
+  "alt": "Roselières au bord du lac à l'heure dorée",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/404.jpg",
+  "nom": "grok/404",
+  "role": "404",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "404",
+  "emplacement": "Page introuvable, plein cadre",
+  "priorite": "Conseillée",
+  "gabarit": "404",
+  "alt": "Un vieux portail de bois ouvert sur un sentier, lumière du matin",
+  "beaute": 4
+ }
+]

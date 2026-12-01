@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact, horaires et rendez-vous · Zen la vie, Font</title>
+<meta name="description" content="Téléphone, horaires, réservation en ligne et accès : Ch. du Visinant 17, 1473 Font (Estavayer-le-Lac).">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://zen-lavie-maquette.vercel.app/contact">
+<style>:root{--fond:#F4EFE6;--texte:#1F2A22;--voile-fond:#22352B;--ouverture-fond:#22352B;--menu-fond:#F4EFE6}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<script>window.zlStatut=function(){var J=[{"j":1,"nom":"Lundi","p":[["08:00","12:00"],["14:00","21:00"]],"i":false},{"j":2,"nom":"Mardi","p":[["08:00","12:00"],["14:00","21:00"]],"i":false},{"j":3,"nom":"Mercredi","p":[["08:00","12:00"],["14:00","21:00"]],"i":false},{"j":4,"nom":"Jeudi","p":[["14:00","21:00"]],"i":false},{"j":5,"nom":"Vendredi","p":[["18:30","21:00"]],"i":false},{"j":6,"nom":"Samedi","p":[["08:30","13:00"]],"i":true},{"j":0,"nom":"Dimanche","p":[],"i":false}];
+var f=new Intl.DateTimeFormat('fr-CH',{timeZone:'Europe/Zurich',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()),o={};
+f.forEach(function(p){o[p.type]=+p.value});
+var y=o.year,m=o.month,d=o.day,min=o.hour*60+o.minute,jour=new Date(Date.UTC(y,m-1,d)).getUTCDay();
+function paques(a){var b=a%19,c=Math.floor(a/100),e=a%100,g=Math.floor(c/4),h=c%4,i=Math.floor((c+8)/25),k=Math.floor((c-i+1)/3),l=(19*b+c-g-k+15)%30,n=Math.floor(e/4),q=e%4,r=(32+2*h+2*n-l-q)%7,s=Math.floor((b+11*l+22*r)/451),mo=Math.floor((l+r-7*s+114)/31),da=(l+r-7*s+114)%31+1;return Date.UTC(a,mo-1,da)}
+function ferie(a,mo,da){var k=('0'+mo).slice(-2)+'-'+('0'+da).slice(-2);if(['01-01','08-01','08-15','11-01','12-08','12-25'].indexOf(k)>=0)return true;var t=Date.UTC(a,mo-1,da),p=paques(a),D=864e5;return [-2,1,39,50,60].some(function(x){return t===p+x*D})}
+function hm(s){var a=s.split(':');return +a[0]*60+ +a[1]}
+function fmt(v){var h=Math.floor(v/60),mi=v%60;return h+' h'+(mi?' '+('0'+mi).slice(-2):'')}
+var J0=function(x){return J.filter(function(z){return z.j===x})[0]};
+var txt,etat='ferme',aj=J0(jour);
+if(ferie(y,m,d)){txt='Jour férié : réservez en ligne pour un autre jour'}
+else if(aj.i){txt='Samedi : un sur deux, 8 h 30 – 13 h, appelez Sandra'}
+else{var en=null,suiv=null;aj.p.forEach(function(p){var a=hm(p[0]),b=hm(p[1]);if(min>=a&&min<b)en=b;else if(min<a&&suiv===null)suiv=a});
+if(en!==null){etat='ouvert';txt="Aujourd'hui, rendez-vous jusqu'à "+fmt(en)}
+else if(suiv!==null){etat='bientot';txt="Aujourd'hui, rendez-vous dès "+fmt(suiv)}
+else{for(var n=1;n<8;n++){var x=(jour+n)%7,z=J0(x);if(z.p.length&&!z.i){txt=(n===1?'Demain':z.nom)+', rendez-vous dès '+fmt(hm(z.p[0][0]));break}}}}
+document.querySelectorAll('[data-statut]:not([data-statut-fait])').forEach(function(el){el.setAttribute('data-statut-fait','');el.setAttribute('data-etat',etat);var t=el.querySelector('[data-statut-texte]');if(t&&txt)t.textContent=txt});
+document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribute('data-jour')===jour)el.setAttribute('data-aujourdhui','')});};</script>
+<link rel="preload" href="/assets/fonts/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zen la vie">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact, horaires et rendez-vous · Zen la vie, Font">
+<meta property="og:description" content="Téléphone, horaires, réservation en ligne et accès : Ch. du Visinant 17, 1473 Font (Estavayer-le-Lac).">
+<meta property="og:url" content="https://zen-lavie-maquette.vercel.app/contact">
+<meta property="og:image" content="https://zen-lavie-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contact de Zen la vie : roselières au bord du lac">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Zen la vie","url":"https://zen-lavie-maquette.vercel.app/","telephone":"+41 78 403 47 70","email":"zen-lavie@outlook.com","founder":{"@type":"Person","name":"Sandra Cedraschi"},"address":{"@type":"PostalAddress","streetAddress":"Ch. du Visinant 17","postalCode":"1473","addressLocality":"Font","addressRegion":"FR","addressCountry":"CH"},"paymentAccepted":"Espèces, Twint","currenciesAccepted":"CHF","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday"],"opens":"08:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"14:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"18:30","closes":"21:00"}],"sameAs":["https://www.instagram.com/zenlavie_sandra"],"description":"Espace bien-être à Font : massages aux huiles essentielles, soins énergétiques Access, pédicure diplômée et épilation."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-marque-clair-160.webp" alt="" width="96" height="61"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="intro-feuillage intro-feuillage--g"></span><span class="intro-feuillage intro-feuillage--d"></span>
+  <img class="ouverture-logo" src="/assets/images/logo-marque-clair-320.webp" alt="" width="320" height="203" data-ouverture-objet>
+  <p class="ouverture-nom">Zen la vie</p>
+  <p class="ouverture-ligne">Espace bien-être à Font</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Zen la vie, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101"><span>Zen la vie</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/soins" data-libelle="Les soins">Les soins</a></li><li><a href="/pieds-beaute" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li><a href="/sandra-cabanon" data-libelle="Sandra &amp; le cabanon">Sandra &amp; le cabanon</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/soins" class="menu-lien" data-libelle="Les soins">Les soins</a></li><li style="--i:2"><a href="/pieds-beaute" class="menu-lien" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li style="--i:3"><a href="/sandra-cabanon" class="menu-lien" data-libelle="Sandra &amp; le cabanon">Sandra &amp; le cabanon</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="tel:+41784034770">Appeler 078 403 47 70</a> <a href="/contact#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Rendez-vous</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-numero" id="debut">
+  <div class="feuillage feuillage--numero" data-effet="feuillage" aria-hidden="true"><span></span></div>
+  <div class="conteneur ouv-numero-grille">
+  <div class="ouv-numero-contenu">
+    <p class="surtitre" data-anime="gsap" data-ouv-suite>Contact</p>
+    <h1 class="ouv-titre" data-anime="gsap">
+      <span class="ligne"><span class="ligne-in">Un appel,</span></span>
+      <span class="ligne"><span class="ligne-in"><em>et c&#39;est réglé.</em></span></span>
+    </h1>
+    <p class="numero-bloc" data-anime="gsap" data-ouv-suite>
+      <span class="numero-label">Téléphone</span>
+      <a class="numero-geant" href="tel:+41784034770" data-action-principale data-iris-centre aria-label="Appeler Sandra : +41 78 403 47 70">078 403 47 70</a>
+    </p>
+    <div class="ouv-bas" data-anime="gsap" data-ouv-suite>
+      <p class="statut statut--clair" data-statut data-info-cle><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Lundi à mercredi : 8 h – 12 h et 14 h – 21 h</span></p><script>window.zlStatut&&zlStatut()</script>
+      <a class="bouton bouton--clair" href="https://app.healthadvisor.ch/bookings/b7f31357445c4bde95bd2e0b81ca78c1" target="_blank" rel="noopener">Réserver en ligne<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a>
+    </div>
+    <p class="ouv-intro masque-ecran-bas" data-anime="gsap" data-ouv-suite>Sandra répond entre ses soins. La réservation en ligne est ouverte jour et nuit. <span class="sans-coupure">zen-lavie@outlook.com</span></p>
+  </div>
+  <figure class="media ouv-numero-media" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 60%">
+  <picture>
+    <img src="/assets/images/grok/contact-rive-1400.webp" srcset="/assets/images/grok/contact-rive-640.webp 640w, /assets/images/grok/contact-rive-1024.webp 1024w, /assets/images/grok/contact-rive-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 36vw" alt="Roselières au bord du lac à l&#39;heure dorée" width="1400" height="1750" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="horaires conteneur" id="horaires">
+  <div class="tete-section">
+    <p class="surtitre" data-anime>Horaires</p>
+    <h2 data-anime="lignes">Quand venir <em>au cabanon.</em></h2>
+  </div>
+  <div class="semaine" data-visuel>
+    <div class="semaine-echelle" aria-hidden="true"><span style="--x:6.67%">8 h</span><span style="--x:33.33%">12 h</span><span style="--x:46.67%">14 h</span><span style="--x:73.33%">18 h</span><span style="--x:93.33%">21 h</span></div>
+    <ul class="semaine-liste" data-anime="cascade">
+      <li class="jour" data-jour="1">
+        <span class="jour-nom">Lundi<span class="jour-auj">Aujourd&#39;hui</span></span>
+        <span class="jour-barre" aria-hidden="true"><i class="" style="--a:6.67%;--l:26.67%"></i><i class="" style="--a:46.67%;--l:46.67%"></i></span>
+        <span class="jour-heures">8 h – 12 h · 14 h – 21 h</span>
+      </li><li class="jour" data-jour="2">
+        <span class="jour-nom">Mardi<span class="jour-auj">Aujourd&#39;hui</span></span>
+        <span class="jour-barre" aria-hidden="true"><i class="" style="--a:6.67%;--l:26.67%"></i><i class="" style="--a:46.67%;--l:46.67%"></i></span>
+        <span class="jour-heures">8 h – 12 h · 14 h – 21 h</span>
+      </li><li class="jour" data-jour="3">
+        <span class="jour-nom">Mercredi<span class="jour-auj">Aujourd&#39;hui</span></span>
+        <span class="jour-barre" aria-hidden="true"><i class="" style="--a:6.67%;--l:26.67%"></i><i class="" style="--a:46.67%;--l:46.67%"></i></span>
+        <span class="jour-heures">8 h – 12 h · 14 h – 21 h</span>
+      </li><li class="jour" data-jour="4">
+        <span class="jour-nom">Jeudi<span class="jour-auj">Aujourd&#39;hui</span></span>
+        <span class="jour-barre" aria-hidden="true"><i class="" style="--a:46.67%;--l:46.67%"></i></span>
+        <span class="jour-heures">14 h – 21 h<span class="jour-note">matin fermé</span></span>
+      </li><li class="jour" data-jour="5">
+        <span class="jour-nom">Vendredi<span class="jour-auj">Aujourd&#39;hui</span></span>
+        <span class="jour-barre" aria-hidden="true"><i class="" style="--a:76.67%;--l:16.67%"></i></span>
+        <span class="jour-heures">18 h 30 – 21 h<span class="jour-note">fermé en journée</span></span>
+      </li><li class="jour" data-jour="6">
+        <span class="jour-nom">Samedi<span class="jour-auj">Aujourd&#39;hui</span></span>
+        <span class="jour-barre" aria-hidden="true"><i class="incertain" style="--a:10.00%;--l:30.00%"></i></span>
+        <span class="jour-heures">8 h 30 – 13 h<span class="jour-note">un samedi sur deux</span></span>
+      </li><li class="jour" data-jour="0">
+        <span class="jour-nom">Dimanche<span class="jour-auj">Aujourd&#39;hui</span></span>
+        <span class="jour-barre" aria-hidden="true"></span>
+        <span class="jour-heures">Fermé</span>
+      </li>
+    </ul>
+  </div>
+  <p class="texte-doux" data-anime>Jeudi et vendredi : fermé le matin. Samedi : un samedi sur deux, appelez pour savoir lequel.</p>
+</section>
+<section class="rdv" id="rendez-vous">
+  <div class="conteneur rdv-grille">
+    <div class="rdv-gauche">
+      <p class="surtitre" data-anime>Rendez-vous</p>
+      <h2 data-anime="lignes">Réserver <em>en ligne ou par message.</em></h2>
+      <p data-anime>La réservation en ligne de Sandra se fait sur HealthAdvisor : vous choisissez le soin et l&#39;heure.</p>
+      <p class="rdv-actions" data-anime>
+        <a class="bouton" href="https://app.healthadvisor.ch/bookings/b7f31357445c4bde95bd2e0b81ca78c1" target="_blank" rel="noopener" data-survol="magnetique">Réserver en ligne<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a>
+        <a class="bouton bouton--contour" href="tel:+41784034770">Appeler 078 403 47 70</a>
+      </p>
+      <p class="texte-doux" data-anime>Paiement en espèces ou par Twint.</p>
+      <svg class="rdv-dessin" viewBox="0 0 300 160" aria-hidden="true" data-visuel data-fx="trace"><path d="M10 150 C 60 120 90 60 150 50 S 250 80 290 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M150 50 C 130 30 132 12 150 4 C 168 12 170 30 150 50 Z M210 58 C 214 36 230 26 248 30 C 246 48 232 60 210 58 Z M90 92 C 72 80 66 62 76 48 C 92 56 98 74 90 92 Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    </div>
+    <form class="formulaire" data-formulaire data-anime>
+      <h3>Ou laissez un message</h3>
+      <div class="champ"><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+      <div class="champ-duo">
+        <div class="champ"><label for="f-tel">Votre téléphone</label><input id="f-tel" name="telephone" type="tel" autocomplete="tel" required></div>
+        <div class="champ"><label for="f-mail">Votre e-mail (facultatif)</label><input id="f-mail" name="email" type="email" autocomplete="email"></div>
+      </div>
+      <div class="champ"><label for="f-soin">Le soin qui vous intéresse</label>
+        <select id="f-soin" name="soin"><option value="">Je ne sais pas encore</option><option value="rose-des-vents">Massage Rose des Vents</option><option value="cinq-continents">Massage 5 Continents</option><option value="aromatouch">Aromatouch</option><option value="access-bars">Access Bars</option><option value="mtvss">MTVSS</option><option value="mimetismes">Mimétismes biomimétiques</option><option value="lifting">Lifting facial énergétique</option><option value="pedicure">Pédicure</option><option value="epilation">Épilation</option><option value="forfait">Forfait à la carte</option></select></div>
+      <div class="champ"><label for="f-msg">Votre message</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+      <p class="mention-donnees">Vos coordonnées servent seulement à vous recontacter pour ce rendez-vous. Politique de confidentialité : à compléter.</p>
+      <button class="bouton" type="submit">Envoyer la demande</button>
+      <p data-message-envoi data-texte="Maquette : ce formulaire est simulé, rien n&#39;a été envoyé. Appelez le 078 403 47 70." hidden tabindex="-1"></p>
+    </form>
+  </div>
+</section>
+<section class="acces conteneur" id="acces">
+  <div class="acces-grille">
+    <div>
+      <p class="surtitre" data-anime>Accès</p>
+      <h2 data-anime="lignes">À Font, <em>au bord du lac.</em></h2>
+      <p class="acces-adresse" data-anime><strong>Ch. du Visinant 17, 1473 Font</strong><br>Font (Estavayer-le-Lac), canton de Fribourg</p>
+      <p data-anime>Font se trouve à quelques minutes d&#39;Estavayer-le-Lac, sur la rive sud du lac de Neuchâtel.</p>
+      <p data-anime><a class="lien-fleche" href="https://www.google.com/maps/search/?api=1&amp;query=Ch.%20du%20Visinant%2017%2C%201473%20Font" target="_blank" rel="noopener">Itinéraire<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></p>
+    </div>
+    <figure class="carte-lac">
+        <svg viewBox="0 0 520 340" role="img" aria-label="Carte schématique : Font, Estavayer-le-Lac et le lac de Neuchâtel" data-effet="rive">
+          <path class="lac-eau" d="M20 250 C 150 180 330 90 500 20 L 512 70 C 470 110 330 210 240 255 C 160 295 100 320 60 322 C 30 320 14 290 20 250 Z"/>
+          <path class="rive-trait" pathLength="1" d="M60 322 C 100 320 160 295 240 255 C 330 210 470 110 512 70"/>
+          <path class="rive-trait rive-trait--nord" pathLength="1" d="M20 250 C 150 180 330 90 500 20"/>
+          <text class="carte-lac-nom" x="250" y="196" transform="rotate(-27 250 196)" text-anchor="middle">Lac de Neuchâtel</text>
+          <g class="ville"><circle cx="336" cy="226" r="6"/><text x="348" y="248">Estavayer-le-Lac</text></g>
+          <g class="epingle"><path d="M258 230 C 258 214 270 204 282 204 C 294 204 306 214 306 230 C 306 246 282 268 282 268 C 282 268 258 246 258 230 Z"/><circle cx="282" cy="229" r="7" class="epingle-centre"/><text x="262" y="298" text-anchor="end">Font</text></g>
+        </svg>
+        <figcaption class="texte-doux">Carte schématique, sans échelle.</figcaption>
+      </figure>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-marque-clair-160.webp" alt="" width="160" height="101" loading="lazy">
+      <p class="pied-nom">Zen la vie</p>
+      <p>Sandra Cedraschi<br>Ch. du Visinant 17, 1473 Font<br>Font (Estavayer-le-Lac), canton de Fribourg</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p><a href="tel:+41784034770">+41 78 403 47 70</a><br><a href="mailto:zen-lavie@outlook.com">zen-lavie@outlook.com</a><br><a href="https://www.instagram.com/zenlavie_sandra" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></p>
+      <p>Paiement en espèces ou par Twint</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/soins" data-libelle="Les soins">Les soins</a></li><li><a href="/pieds-beaute" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li><a href="/sandra-cabanon" data-libelle="Sandra &amp; le cabanon">Sandra &amp; le cabanon</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Pratique</p>
+      <ul>
+        <li><a href="https://app.healthadvisor.ch/bookings/b7f31357445c4bde95bd2e0b81ca78c1" target="_blank" rel="noopener">Réserver en ligne<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>© Zen la vie</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41784034770">Appeler</a>
+  <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+</div>
+</body>
+</html>

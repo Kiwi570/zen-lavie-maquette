@@ -1,0 +1,105 @@
+{
+  "projet": "zen-lavie-maquette",
+  "client": "Zen la vie (Sandra Cedraschi)",
+  "siteActuel": "https://www.zen-lavie.com",
+  "versions": [
+    {
+      "version": 1,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "soins",
+        "pieds-beaute",
+        "sandra-cabanon",
+        "contact",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "analyse, bibliothèque et questions",
+          "budget": 20,
+          "debut": "2026-12-01T16:48:00+01:00",
+          "fin": "2026-12-01T16:57:00+01:00"
+        },
+        {
+          "etape": "plans, images du site et document Grok",
+          "budget": 10,
+          "debut": "2026-12-01T16:58:00+01:00",
+          "fin": "2026-12-01T17:00:30+01:00"
+        },
+        {
+          "etape": "construction : accueil",
+          "budget": 40,
+          "debut": "2026-12-01T17:00:30+01:00",
+          "fin": "2026-12-01T17:10:30+01:00"
+        },
+        {
+          "etape": "aperçu de l'accueil en films (attente de la réponse notée à part)",
+          "budget": 5,
+          "debut": "2026-12-01T17:10:30+01:00",
+          "fin": "2026-12-01T17:14:00+01:00"
+        },
+        {
+          "etape": "construction : pages d'onglet, contact",
+          "budget": 40,
+          "debut": "2026-12-01T17:14:00+01:00",
+          "fin": "2026-12-01T17:21:00+01:00"
+        },
+        {
+          "etape": "audit, regard neuf et corrections",
+          "budget": 25,
+          "debut": "2026-12-01T17:21:00+01:00",
+          "fin": "2026-12-01T18:24:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T18:24:00+01:00",
+          "fin": "2026-12-01T18:30:00+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "images du site",
+          "debut": "2026-12-01T16:49:30+01:00",
+          "fin": "2026-12-01T16:54:00+01:00"
+        },
+        {
+          "pour": "réponses aux questions",
+          "debut": "2026-12-01T16:57:00+01:00",
+          "fin": "2026-12-01T16:58:00+01:00"
+        },
+        {
+          "pour": "images Grok (construction continuée avec des visuels provisoires)",
+          "debut": "2026-12-01T17:00:30+01:00",
+          "fin": "2026-12-01T17:08:00+01:00"
+        },
+        {
+          "pour": "réponse sur l'aperçu de l'accueil",
+          "debut": "2026-12-01T17:13:30+01:00",
+          "fin": "2026-12-01T17:14:30+01:00"
+        }
+      ],
+      "allersRetours": 1,
+      "modules": [],
+      "audit": {
+        "niveau": "rapide par page, standard, passe des formats (--complet mesures, écran)",
+        "echecsPremierPassage": 38,
+        "relances": 5,
+        "corrections": [
+          "images de partage",
+          "zones tactiles des tarifs sur téléphone",
+          "premier écran sur petits écrans sans JavaScript",
+          "contrastes des surtitres sur fond sable (fonds sable passés en lin ou forêt)",
+          "anneau du portrait qui élargissait la page",
+          "liens profonds vers les soins (recalage après chargement)",
+          "textes sur photos (voiles renforcés)",
+          "transition de couleur des boutons mesurée par axe"
+        ]
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": "Construction commencée avec des visuels provisoires pendant la génération Grok ; images Grok reçues à 17 h 08. Les audits (environ 40 min de calcul) ont tourné pendant les corrections."
+    }
+  ]
+}

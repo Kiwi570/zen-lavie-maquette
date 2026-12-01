@@ -1,0 +1,183 @@
+{
+  "client": "Zen la vie",
+  "activite": "bien-être",
+  "direction": "Sous les arbres",
+  "date": "2026-12-01T16:00:07.053Z",
+  "images": [
+    {
+      "nom": "grok/ouverture-accueil",
+      "fichier": "ouverture-accueil.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, plein cadre (version téléphone en portrait à part) (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "Inside a small wooden garden cabin used as a quiet massage room: a massage table dressed with natural linen and a folded white towel, an open window behind it onto leafy deciduous trees and, far below, the pale blue line of a calm lake with low wooded hills on the far shore. Soft morning sunlight filters through the leaves and throws dappled leaf shadows on the linen and on the pale wooden walls. Nobody in the room, calm and uncluttered. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. The gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/ouverture-accueil",
+      "fichier": "ouverture-accueil-mobile.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, plein cadre (version téléphone en portrait à part) (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "Inside a small wooden garden cabin used as a quiet massage room: a massage table dressed with natural linen and a folded white towel, an open window behind it onto leafy deciduous trees and, far below, the pale blue line of a calm lake with low wooded hills on the far shore. Soft morning sunlight filters through the leaves and throws dappled leaf shadows on the linen and on the pale wooden walls. Nobody in the room, calm and uncluttered. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. The gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/soins-ouverture",
+      "fichier": "soins-ouverture.jpg",
+      "page": "soins",
+      "emplacement": "Ouverture de la page Les soins, moitié droite",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Three small plain amber glass dropper bottles without any label stand on natural linen beside a sprig of fresh green leaves; a single golden drop of oil hangs from a glass dropper held by a small wooden stand, no hands. Soft morning sunlight and dappled leaf shadows, shallow depth of field, calm and clean. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/rose-des-vents",
+      "fichier": "rose-des-vents.jpg",
+      "page": "accueil et soins",
+      "emplacement": "Massage Rose des Vents, à côté de la rose qui tourne",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "Seen from above and slightly behind: a person lying face down on a massage table under a natural linen sheet, only the bare shoulders and upper back visible, the head turned away and hidden in the face cradle, the skin with a light warm sheen of oil, dappled leaf light on the back, no hands in the frame, peaceful. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/carte-massages",
+      "fichier": "carte-massages.jpg",
+      "page": "accueil",
+      "emplacement": "Carte Massages et huiles",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A small white ceramic bowl of golden massage oil on the edge of a massage table dressed with natural linen, a folded towel beside it, a sprig of green leaves, dappled leaf shadows, soft morning light. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/carte-energetique",
+      "fichier": "carte-energetique.jpg",
+      "page": "accueil",
+      "emplacement": "Carte Soins énergétiques Access",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A soft round linen cushion and a folded wool blanket on a massage table in a quiet wooden room, a single beam of morning light crossing the room with a few floating specks of dust, very calm and empty. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/carte-pieds",
+      "fichier": "carte-pieds.jpg",
+      "page": "accueil",
+      "emplacement": "Carte Pieds et beauté",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Bare feet with natural short toenails resting on a folded white waffle towel beside a round wooden basin of clear warm water with a few green leaves floating in it, pale wooden floor, soft daylight; only the feet and ankles are visible. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/pieds-bandeau",
+      "fichier": "pieds-bandeau.jpg",
+      "page": "pieds-beaute",
+      "emplacement": "Ouverture de Pieds & beauté : bandeau panoramique sous le grand titre",
+      "role": "galerie",
+      "format": "21:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Wide panoramic still life on a pale wooden floor: a round wooden foot basin filled with clear warm water with a few green leaves and smooth pebbles in it, white waffle towels, a small bowl of salt, a sprig of green leaves; soft daylight from a window on the left, dappled leaf shadows; the basin sits in the center so the scene can also be cropped vertically. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/epilation",
+      "fichier": "epilation.jpg",
+      "page": "pieds-beaute",
+      "emplacement": "Épilation à la cire orientale",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A small plain glass jar of golden translucent sugar paste, two halves of a fresh lemon and a glass of water on natural linen, morning light, minimal still life, no label. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/cabanon-lac",
+      "fichier": "cabanon-lac.jpg",
+      "page": "accueil",
+      "emplacement": "Fond de la section Le cabanon (manifeste)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "View from the edge of a green meadow, under the low branches of large deciduous trees, toward a wide calm lake far below with reed beds along the shore and low wooded hills on the far side, soft hazy morning light, swiss countryside; a calm pale sky fills the upper third, empty for text. No buildings, no boats, no mountains with snow. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/appel-feuillage",
+      "fichier": "appel-feuillage.jpg",
+      "page": "toutes",
+      "emplacement": "Fond de l'appel final (rendez-vous)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Looking up through a canopy of fresh green beech leaves with the sun shining through, warm golden backlight, soft bokeh, deep green shadows on the left half that stay calm and dark for text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/contact-rive",
+      "fichier": "contact-rive.jpg",
+      "page": "contact",
+      "emplacement": "Accès : à côté de la carte du lac",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Reed beds along the calm south shore of a large lake at golden hour, a narrow wooden boardwalk path through the reeds, low wooded hills on the far shore, warm soft light, no people, no boats, no buildings. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/404",
+      "fichier": "404.jpg",
+      "page": "404",
+      "emplacement": "Page introuvable, plein cadre",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "An old weathered wooden field gate standing wide open, a grass path continuing beyond it into soft morning light, mist in the background. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, airy, luminous and natural mood, palette of warm linen white, deep forest green, soft terracotta and apricot touches, soft morning sunlight filtering through fresh green leaves, dappled leaf shadows, tactile natural linen, pale wood, white ceramic, fresh green leaves, set in the gentle Broye countryside on the south shore of Lake Neuchâtel in Switzerland (meadows, large deciduous trees, low wooded hills across the water, reed beds along the shore) on late spring, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

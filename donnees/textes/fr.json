@@ -1,0 +1,392 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Rendez-vous",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Pratique",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Espace bien-être à Font",
+    "logoAccueil": "Zen la vie, accueil",
+    "mentions": "Mentions légales et politique de confidentialité : à compléter",
+    "reserverEnLigne": "Réserver en ligne",
+    "nouvelOnglet": "(s'ouvre dans un nouvel onglet)",
+    "instagram": "Instagram",
+    "paiement": "Paiement en espèces ou par Twint",
+    "chf": "CHF",
+    "reduit": "AVS / AI / étudiant",
+    "des": "dès",
+    "statutAujourdhui": "Aujourd'hui",
+    "fin": {
+      "titre": "Venez souffler",
+      "titreMot": "sous les arbres.",
+      "texte": "Sandra vous répond au téléphone et la réservation en ligne est ouverte jour et nuit.",
+      "reserver": "Prendre rendez-vous",
+      "appeler": "Appeler le 078 403 47 70",
+      "horaires": "Les horaires"
+    }
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Zen la vie : espace bien-être à Font, massages, Access Bars et pédicure",
+      "description": "Sandra Cedraschi vous accueille dans un cabanon sous les arbres à Font, face au lac : massages aux huiles essentielles, Access Bars, pédicure diplômée, épilation.",
+      "nav": "Accueil",
+      "partageAlt": "Zen la vie, espace bien-être à Font : table de massage sous la lumière des feuilles",
+      "accroche": "Je lâche prise, je laisse agir la force de la vie"
+    },
+    "soins": {
+      "titre": "Les soins : massages, Aromatouch et Access Bars · Zen la vie",
+      "description": "Massage Rose des Vents, 5 Continents, Aromatouch, Access Bars, MTVSS, Mimétismes et lifting facial énergétique : durées, prix et forfait à composer.",
+      "nav": "Les soins",
+      "partageAlt": "Les soins de Zen la vie : flacons d'huile et lumière du matin",
+      "accroche": "Massages, huiles et soins énergétiques"
+    },
+    "pieds-beaute": {
+      "titre": "Pieds & beauté : pédicure diplômée et épilation orientale · Zen la vie",
+      "description": "Pédicure expresse ou complète, vernis semi-permanent, épilation à la cire orientale pour elle et pour lui : tous les prix.",
+      "nav": "Pieds & beauté",
+      "partageAlt": "Pieds & beauté chez Zen la vie : bassin d'eau tiède et serviettes",
+      "accroche": "Pédicure diplômée et épilation douce"
+    },
+    "sandra-cabanon": {
+      "titre": "Sandra Cedraschi et le cabanon · Zen la vie",
+      "description": "Coiffeuse de profession, Sandra a ouvert Zen la vie en 2018 dans un cabanon sous les arbres à Font, avec vue sur le lac.",
+      "nav": "Sandra & le cabanon",
+      "partageAlt": "Sandra Cedraschi, praticienne de Zen la vie",
+      "accroche": "Sandra, et un cabanon sous les arbres"
+    },
+    "contact": {
+      "titre": "Contact, horaires et rendez-vous · Zen la vie, Font",
+      "description": "Téléphone, horaires, réservation en ligne et accès : Ch. du Visinant 17, 1473 Font (Estavayer-le-Lac).",
+      "nav": "Contact",
+      "partageAlt": "Contact de Zen la vie : roselières au bord du lac",
+      "accroche": "078 403 47 70"
+    },
+    "404": {
+      "titre": "Page introuvable · Zen la vie",
+      "description": "Le sentier s'arrête ici : cette page n'existe pas.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Le sentier s'arrête ici"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "l1": "Je lâche prise,",
+      "l2": "je laisse agir",
+      "l3": "la force de la vie.",
+      "texte": "Massages aux huiles essentielles, Access Bars, pédicure diplômée et épilation, dans un cabanon sous les arbres à Font, face au lac.",
+      "action": "Prendre rendez-vous",
+      "soins": "Voir les soins",
+      "alt": "Une table de massage dans un cabanon en bois, la lumière passe à travers les feuilles"
+    },
+    "familles": {
+      "sur": "Trois façons de se faire du bien",
+      "titre": "Choisissez ce dont",
+      "titreMot": "vous avez besoin.",
+      "massages": "Massages & huiles",
+      "massagesTexte": "Rose des Vents, 5 Continents, Aromatouch.",
+      "energetique": "Soins énergétiques",
+      "energetiqueTexte": "Access Bars, MTVSS, Mimétismes, lifting facial.",
+      "pieds": "Pieds & beauté",
+      "piedsTexte": "Pédicure diplômée, épilation à la cire orientale.",
+      "voir": "Découvrir"
+    },
+    "cabanon": {
+      "sur": "Le lieu",
+      "citation": "Un petit cabanon sous les arbres, le chant des oiseaux et le lac au loin.",
+      "texte": "Les soins se passent dans un cabanon aménagé au fond du jardin, à Font. On y vient pour le calme, et les enfants comme les ados y sont aussi les bienvenus.",
+      "lien": "Découvrir le cabanon",
+      "vrai": "Le vrai cabanon",
+      "interieur": "La salle de massage",
+      "lac": "Lac de Neuchâtel"
+    },
+    "rose": {
+      "sur": "Le massage signature",
+      "titre": "Retrouver sa",
+      "titreMot": "boussole intérieure.",
+      "texte2": "Il a été créé à quatre, en réunissant les savoirs et les gestes de chacun : comme les quatre points cardinaux d'une rose des vents.",
+      "reserver": "Réserver ce massage",
+      "nord": "N",
+      "est": "E",
+      "sud": "S",
+      "ouest": "O",
+      "alt": "Dos d'une personne allongée sous un drap de lin, lumière de feuillage"
+    },
+    "tarifs": {
+      "sur": "Les prix",
+      "titre": "Tous les soins,",
+      "titreMot": "en un coup d'œil.",
+      "colSoin": "Soin",
+      "colDuree": "Durée",
+      "colPrix": "Prix",
+      "colReduit": "AVS / AI / étudiant",
+      "note": "Prix en francs suisses. Paiement en espèces ou par Twint. Les soins ne sont pas remboursés par les caisses-maladie.",
+      "tout": "Détails de chaque soin"
+    },
+    "offre": {
+      "forfaitSur": "Forfait à la carte",
+      "forfaitTitre": "Dès 5 séances, chaque soin coûte",
+      "forfaitMontant": "10",
+      "forfaitApres": "francs de moins.",
+      "forfaitTexte": "Valable 3 mois, à partager avec vos proches.",
+      "forfaitLien": "Composer mon forfait",
+      "parrainSur": "Parrainage",
+      "parrainTitre": "Deux amis recommandés,",
+      "parrainMontant": "50",
+      "parrainApres": "sur votre prochain soin.",
+      "parrainTexte": "Avec le bon Kariyon, autant de fois que vous le souhaitez."
+    },
+    "pieds": {
+      "sur": "Pieds & beauté",
+      "titre": "Des pieds",
+      "titreMot": "tout légers.",
+      "texte": "Sandra est diplômée en soins de pédicure. Elle préfère le vernis semi-permanent : plus fin, il tient 6 à 8 semaines et se retire à la maison.",
+      "p1": "Pédicure expresse · 30 min",
+      "p2": "Pédicure complète · 1 h 15",
+      "p3": "Épilation à la cire orientale",
+      "lien": "Pédicure et épilation"
+    },
+    "sandra": {
+      "sur": "Votre praticienne",
+      "titre": "Sandra",
+      "titreMot": "Cedraschi",
+      "texte": "Coiffeuse de profession, Sandra découvre les huiles essentielles grâce à des amies et se forme à l'Aromatouch, d'abord pour sa famille. En 2018, elle ouvre son espace bien-être. Suivent un diplôme de pédicure, la création du massage Rose des Vents et une formation en épilation.",
+      "devise": "Tout de la vie vient à moi avec aisance, joie et gloire.",
+      "lien": "Son parcours",
+      "alt": "Sandra Cedraschi, praticienne de Zen la vie, souriante"
+    }
+  },
+  "soinsPage": {
+    "tete": {
+      "sur": "Les soins",
+      "titre": "Massages, huiles",
+      "titreMot": "et soins énergétiques.",
+      "des": "dès",
+      "montant": "50",
+      "unite": "CHF",
+      "texte": "Sept soins, de 30 minutes à 1 h 30. Tarif réduit pour les rentiers AVS, AI et les étudiants.",
+      "reserver": "Prendre rendez-vous",
+      "forfait": "Composer un forfait",
+      "alt": "Trois flacons d'huile en verre ambré sur du lin, une goutte suspendue"
+    },
+    "sommaire": {
+      "massages": "Massages",
+      "energetique": "Soins énergétiques",
+      "forfait": "Forfait",
+      "pratique": "Bon à savoir"
+    },
+    "massages": {
+      "sur": "Massages & huiles",
+      "titre": "Trois massages,",
+      "titreMot": "un même soin du détail."
+    },
+    "aromatouch": {
+      "sur": "Aromatouch",
+      "titre": "Quatre étapes,",
+      "titreMot": "deux huiles à chaque fois.",
+      "etape": "Étape",
+      "huiles": "2 huiles",
+      "texte": "Une technique aux huiles essentielles dôTERRA. Sandra les applique le long de la colonne et sous la plante des pieds, avec une musique douce et des gestes légers."
+    },
+    "energetique": {
+      "sur": "Access Consciousness",
+      "titre": "Des soins tout habillé,",
+      "titreMot": "par le toucher.",
+      "points": "32 points",
+      "pointsTexte": "Le toucher de l'Access Bars se pose sur 32 points de la tête, sans huile, tout habillé.",
+      "habille": "Habillé"
+    },
+    "forfait": {
+      "sur": "Forfait à la carte",
+      "titre": "Composez",
+      "titreMot": "votre forfait.",
+      "texte": "Dès 5 séances au total, chaque soin coûte 10 francs de moins (40.– au lieu de 50.– pour les Mimétismes, 70.– au lieu de 80.– pour la pédicure). Sandra remplit la carte avec vous lors de votre visite.",
+      "tarifNormal": "Tarif normal",
+      "tarifReduit": "AVS / AI / étudiant",
+      "choix": "Choix du tarif",
+      "moins": "Une séance de moins :",
+      "plus": "Une séance de plus :",
+      "seances": "séances",
+      "seance": "séance",
+      "sansForfait": "Sans forfait",
+      "avecForfait": "Avec le forfait",
+      "economie": "Économie",
+      "manque": "Encore {n} séance(s) pour le forfait",
+      "atteint": "Forfait atteint : 10.– de moins par soin",
+      "vide": "Ajoutez des séances avec les boutons +.",
+      "conditions": "Validité : 3 mois après l'achat. Non remboursable, non cumulable avec d'autres offres. La carte peut servir à plusieurs personnes annoncées par le titulaire.",
+      "reserver": "En parler à Sandra",
+      "illustratif": "Calcul indicatif d'après la carte des forfaits."
+    },
+    "pratique": {
+      "sur": "Bon à savoir",
+      "titre": "Avant",
+      "titreMot": "de venir.",
+      "paiementT": "Paiement",
+      "paiement": "En espèces ou par Twint, sur place. Les soins ne sont pas remboursés par les caisses-maladie.",
+      "domicileT": "À domicile",
+      "domicile": "Sandra se déplace : les 20 premiers kilomètres (aller et retour) sont offerts, puis 1.– le kilomètre.",
+      "parrainT": "Parrainage",
+      "parrain": "Proposez à deux amis de prendre rendez-vous : vous recevez 50 % de rabais sur un soin, autant de fois que vous le souhaitez.",
+      "enfantsT": "Enfants et ados",
+      "enfants": "Ils sont les bienvenus. L'Aromatouch et l'Access Bars conviennent aussi aux femmes enceintes."
+    }
+  },
+  "piedsPage": {
+    "tete": {
+      "sur": "Pieds & beauté",
+      "titre": "Des pieds légers,",
+      "titreMot": "une peau douce.",
+      "texte": "Pédicure soins cosmétiques par une praticienne diplômée, et épilation à la cire orientale pour elle et pour lui.",
+      "reserver": "Prendre rendez-vous",
+      "alt": "Un bassin de bois rempli d'eau tiède, des serviettes blanches et des feuilles"
+    },
+    "pedicure": {
+      "sur": "Pédicure",
+      "titre": "Le soin complet",
+      "titreMot": "des pieds.",
+      "texte": "Avec ou sans vernis. Sandra conseille le semi-permanent : plus fin, il tient environ 6 à 8 semaines et vous pouvez le retirer vous-même.",
+      "options": "En option",
+      "domicile": "À domicile : 20 premiers km offerts (aller et retour), puis 1.– le km.",
+      "legendeVrai": "Une pédicure au vernis rouge, chez Zen la vie",
+      "legendeSalle": "Le fauteuil de pédicure"
+    },
+    "epilation": {
+      "sur": "Épilation",
+      "titre": "La cire orientale,",
+      "titreMot": "douce et naturelle.",
+      "texte": "Une pâte de sucre, de jus de citron et d'eau, hypoallergénique. Elle s'utilise à température ambiante et se rince à l'eau tiède : idéale pour les zones intimes, chez les femmes comme chez les hommes. La cire chaude est réservée aux grandes zones (dos, torse, bras, jambes).",
+      "sucre": "Sucre",
+      "citron": "Citron",
+      "eau": "Eau",
+      "elle": "Elle",
+      "lui": "Lui",
+      "onglets": "Tarifs d'épilation",
+      "supplement": "Supplément aisselles avec toute autre prestation : 10.–",
+      "variation": "Les prix peuvent varier légèrement selon la pilosité et le temps de travail.",
+      "respect": "Un comportement respectueux est demandé à chacun.",
+      "alt": "Un pot de pâte de sucre dorée, un citron coupé et un verre d'eau"
+    }
+  },
+  "sandraPage": {
+    "tete": {
+      "sur": "Votre praticienne",
+      "prenom": "Sandra",
+      "nom": "Cedraschi",
+      "texte": "Coiffeuse de profession, praticienne en massages, soins Access et pédicure, à Font depuis 2018.",
+      "reserver": "Prendre rendez-vous",
+      "alt": "Sandra Cedraschi, souriante"
+    },
+    "parcours": {
+      "sur": "Son parcours",
+      "titre": "Des huiles essentielles",
+      "titreMot": "à son cabanon.",
+      "e1t": "Les huiles",
+      "e1": "Sandra découvre les huiles essentielles grâce à des amies.",
+      "e2t": "L'Aromatouch",
+      "e2": "Elle se forme à la technique Aromatouch, d'abord pour sa famille.",
+      "e3t": "2018",
+      "e3": "Elle ouvre son espace bien-être, Zen la vie.",
+      "e4t": "La pédicure",
+      "e4": "Elle obtient son diplôme en soins de pédicure.",
+      "e5t": "La Rose des Vents",
+      "e5": "Elle crée le massage Rose des Vents avec trois autres praticiens.",
+      "e6t": "L'épilation",
+      "e6": "Elle se forme à l'épilation, à la cire orientale et à la cire chaude."
+    },
+    "cabanon": {
+      "sur": "Le cabanon",
+      "titre": "Un lieu calme,",
+      "titreMot": "au fond du jardin.",
+      "texte": "Le soin se passe dans un petit cabanon aménagé sous les arbres, avec le chant des oiseaux et la vue sur le lac. Tout est pensé pour une détente complète.",
+      "exterieur": "Le cabanon, dans le pré",
+      "interieur": "La salle de massage",
+      "salle": "Le coin pédicure"
+    },
+    "ailleurs": {
+      "sur": "Et aussi",
+      "titre": "Sandra vous retrouve",
+      "titreMot": "ailleurs.",
+      "a1t": "EMS L'Arbre de Vie",
+      "a1": "Coiffure et pédicure pour les résidents.",
+      "a2t": "Cabinet GuériSens, Onnens (VD)",
+      "a2": "Pédicure.",
+      "a3t": "À domicile",
+      "a3": "Soins à Sainte-Croix et dans les environs."
+    },
+    "huiles": {
+      "sur": "Les huiles et l'aloe",
+      "titre": "Ses produits",
+      "titreMot": "de confiance.",
+      "doterra": "Huiles essentielles dôTERRA",
+      "doterraTexte": "Celles de l'Aromatouch. Sandra organise aussi des ateliers pour les découvrir : demandez-lui.",
+      "doterraLien": "La boutique dôTERRA de Sandra",
+      "forever": "Aloe Vera Forever",
+      "foreverTexte": "Des produits au gel d'aloe vera, en vente sur la boutique Forever de Sandra.",
+      "foreverLien": "La boutique Forever"
+    },
+    "devise": "Tout de la vie vient à moi avec aisance, joie et gloire."
+  },
+  "contactPage": {
+    "tete": {
+      "sur": "Contact",
+      "titre": "Un appel,",
+      "titreMot": "et c'est réglé.",
+      "texte": "Sandra répond entre ses soins. La réservation en ligne est ouverte jour et nuit.",
+      "appeler": "Appeler Sandra",
+      "telephoneLabel": "Téléphone"
+    },
+    "horaires": {
+      "sur": "Horaires",
+      "titre": "Quand venir",
+      "titreMot": "au cabanon.",
+      "note": "Jeudi et vendredi : fermé le matin. Samedi : un samedi sur deux, appelez pour savoir lequel.",
+      "aujourdhui": "Aujourd'hui"
+    },
+    "rdv": {
+      "sur": "Rendez-vous",
+      "titre": "Réserver",
+      "titreMot": "en ligne ou par message.",
+      "enLigne": "La réservation en ligne de Sandra se fait sur HealthAdvisor : vous choisissez le soin et l'heure.",
+      "formulaireTitre": "Ou laissez un message",
+      "nom": "Votre nom",
+      "telephone": "Votre téléphone",
+      "email": "Votre e-mail (facultatif)",
+      "soin": "Le soin qui vous intéresse",
+      "soinIndifferent": "Je ne sais pas encore",
+      "message": "Votre message",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos coordonnées servent seulement à vous recontacter pour ce rendez-vous. Politique de confidentialité : à compléter.",
+      "simule": "Maquette : ce formulaire est simulé, rien n'a été envoyé. Appelez le 078 403 47 70."
+    },
+    "acces": {
+      "sur": "Accès",
+      "titre": "À Font,",
+      "titreMot": "au bord du lac.",
+      "adresse": "Ch. du Visinant 17, 1473 Font",
+      "texte": "Font se trouve à quelques minutes d'Estavayer-le-Lac, sur la rive sud du lac de Neuchâtel.",
+      "carte": "Carte schématique : Font, Estavayer-le-Lac et le lac de Neuchâtel",
+      "estavayer": "Estavayer-le-Lac",
+      "font": "Font",
+      "lac": "Lac de Neuchâtel",
+      "itineraire": "Itinéraire",
+      "schematique": "Carte schématique, sans échelle.",
+      "alt": "Roselières au bord du lac à l'heure dorée"
+    }
+  },
+  "introuvable": {
+    "titre": "Le sentier s'arrête ici.",
+    "texte": "Cette page n'existe pas, ou plus. Revenez au cabanon, tout est encore là.",
+    "retour": "Retour à l'accueil",
+    "alt": "Un vieux portail de bois ouvert sur un sentier, lumière du matin"
+  }
+}

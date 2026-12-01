@@ -1,0 +1,1305 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/site/logo.jpg",
+    "role": "logo",
+    "alt": "Zen la vie, espace bien-être",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "915ffd96f9fac7df",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 3482,
+      "logo-480.webp": 7346
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Zen la vie, espace bien-être\", sizes: '240px' })"
+  },
+  "portrait-sandra": {
+    "nom": "portrait-sandra",
+    "source": "recu/site/portrait-sandra.jpg",
+    "role": "portrait",
+    "alt": "Sandra Cedraschi, praticienne de Zen la vie, souriante",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "441f1337348cc1fd",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "52% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 9.4,
+      "l": 96.2,
+      "h": 81.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        1200,
+        1500
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1200 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "portrait-sandra-480.webp",
+      "portrait-sandra-800.webp",
+      "portrait-sandra-1200.webp"
+    ],
+    "poids": {
+      "portrait-sandra-480.webp": 36766,
+      "portrait-sandra-800.webp": 86956,
+      "portrait-sandra-1200.webp": 156210
+    },
+    "media": "c.media({ nom: 'portrait-sandra', alt: \"Sandra Cedraschi, praticienne de Zen la vie, souriante\", cadrage: '52% 48%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "cabanon-exterieur": {
+    "nom": "cabanon-exterieur",
+    "source": "recu/site/cabanon-exterieur.jpg",
+    "role": "vignette",
+    "alt": "Le cabanon de Zen la vie, en bois sombre, dans le pré sous les arbres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a367698d51244e7f",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      780
+    ],
+    "mobile": null,
+    "cadrage": "40% 55%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 780,
+      "height": 780,
+      "source": [
+        780,
+        780
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "780 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "cabanon-exterieur-480.webp",
+      "cabanon-exterieur-780.webp"
+    ],
+    "poids": {
+      "cabanon-exterieur-480.webp": 19164,
+      "cabanon-exterieur-780.webp": 36760
+    },
+    "media": "c.media({ nom: 'cabanon-exterieur', alt: \"Le cabanon de Zen la vie, en bois sombre, dans le pré sous les arbres\", cadrage: '40% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "cabanon-interieur": {
+    "nom": "cabanon-interieur",
+    "source": "recu/site/cabanon-interieur.jpg",
+    "role": "galerie",
+    "alt": "La table de massage du cabanon, entre lambris de bois et rideaux verts",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "409126a445586c88",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "64% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 97.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 103,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabanon-interieur-640.webp",
+      "cabanon-interieur-1024.webp",
+      "cabanon-interieur-1400.webp"
+    ],
+    "poids": {
+      "cabanon-interieur-640.webp": 51468,
+      "cabanon-interieur-1024.webp": 110314,
+      "cabanon-interieur-1400.webp": 178178
+    },
+    "media": "c.media({ nom: 'cabanon-interieur', alt: \"La table de massage du cabanon, entre lambris de bois et rideaux verts\", cadrage: '64% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "salle-pedicure": {
+    "nom": "salle-pedicure",
+    "source": "recu/site/salle-pedicure.jpg",
+    "role": "vignette",
+    "alt": "Le fauteuil de pédicure vert de Zen la vie",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "48eca37be42fac58",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "50% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 93.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-pedicure-640.webp",
+      "salle-pedicure-1024.webp"
+    ],
+    "poids": {
+      "salle-pedicure-640.webp": 35074,
+      "salle-pedicure-1024.webp": 72374
+    },
+    "media": "c.media({ nom: 'salle-pedicure', alt: \"Le fauteuil de pédicure vert de Zen la vie\", cadrage: '50% 56%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "pied-vernis": {
+    "nom": "pied-vernis",
+    "source": "recu/site/pied-vernis.jpg",
+    "role": "vignette",
+    "alt": "Un pied après la pédicure, vernis rouge, à côté de la carte de visite Zen la vie",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6967c7a12adf414a",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "pied-vernis-640.webp",
+      "pied-vernis-1024.webp",
+      "pied-vernis-1400.webp"
+    ],
+    "poids": {
+      "pied-vernis-640.webp": 23640,
+      "pied-vernis-1024.webp": 54446,
+      "pied-vernis-1400.webp": 84480
+    },
+    "media": "c.media({ nom: 'pied-vernis', alt: \"Un pied après la pédicure, vernis rouge, à côté de la carte de visite Zen la vie\", cadrage: '45% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/ouverture-accueil": {
+    "nom": "grok/ouverture-accueil",
+    "source": "recu/grok/ouverture-accueil.jpg",
+    "role": "ouverture",
+    "alt": "Une table de massage dans un cabanon en bois, la lumière passe à travers les feuilles, le lac au loin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "c9833850a5e6e8c4",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "57% 54%"
+    },
+    "cadrage": "55% 55%",
+    "sujet": {
+      "x": 18.8,
+      "y": 5.6,
+      "l": 81.2,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ouverture-accueil-640.webp",
+      "grok/ouverture-accueil-1280.webp",
+      "grok/ouverture-accueil-1920.webp",
+      "grok/ouverture-accueil-2560.webp",
+      "grok/ouverture-accueil-mobile-640.webp",
+      "grok/ouverture-accueil-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/ouverture-accueil-640.webp": 32766,
+      "grok/ouverture-accueil-1280.webp": 103968,
+      "grok/ouverture-accueil-1920.webp": 177210,
+      "grok/ouverture-accueil-2560.webp": 247864,
+      "grok/ouverture-accueil-mobile-640.webp": 67414,
+      "grok/ouverture-accueil-mobile-1080.webp": 155884
+    },
+    "media": "c.media({ nom: 'grok/ouverture-accueil', alt: \"Une table de massage dans un cabanon en bois, la lumière passe à travers les feuilles, le lac au loin\", cadrage: '55% 55%', cadrageMobile: '57% 54%', sizes: '100vw', priorite: true })"
+  },
+  "grok/soins-ouverture": {
+    "nom": "grok/soins-ouverture",
+    "source": "recu/grok/soins-ouverture.jpg",
+    "role": "galerie",
+    "alt": "Trois flacons d'huile en verre ambré sur du lin, une goutte suspendue",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b2e07a5ee1980d4e",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 26,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,06 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/soins-ouverture-640.webp",
+      "grok/soins-ouverture-1024.webp",
+      "grok/soins-ouverture-1400.webp"
+    ],
+    "poids": {
+      "grok/soins-ouverture-640.webp": 52782,
+      "grok/soins-ouverture-1024.webp": 105494,
+      "grok/soins-ouverture-1400.webp": 153774
+    },
+    "media": "c.media({ nom: 'grok/soins-ouverture', alt: \"Trois flacons d'huile en verre ambré sur du lin, une goutte suspendue\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/rose-des-vents": {
+    "nom": "grok/rose-des-vents",
+    "source": "recu/grok/rose-des-vents.jpg",
+    "role": "galerie",
+    "alt": "Dos d'une personne allongée sous un drap de lin, lumière de feuillage",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "faff5ea48f85918a",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "45% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,06 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/rose-des-vents-640.webp",
+      "grok/rose-des-vents-1024.webp",
+      "grok/rose-des-vents-1400.webp"
+    ],
+    "poids": {
+      "grok/rose-des-vents-640.webp": 87562,
+      "grok/rose-des-vents-1024.webp": 169784,
+      "grok/rose-des-vents-1400.webp": 240040
+    },
+    "media": "c.media({ nom: 'grok/rose-des-vents', alt: \"Dos d'une personne allongée sous un drap de lin, lumière de feuillage\", cadrage: '45% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/carte-massages": {
+    "nom": "grok/carte-massages",
+    "source": "recu/grok/carte-massages.jpg",
+    "role": "carte-service",
+    "alt": "Un bol d'huile de massage dorée sur du lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "bdc35bddb610ab85",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 165,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/carte-massages-640.webp",
+      "grok/carte-massages-1024.webp"
+    ],
+    "poids": {
+      "grok/carte-massages-640.webp": 69338,
+      "grok/carte-massages-1024.webp": 147700
+    },
+    "media": "c.media({ nom: 'grok/carte-massages', alt: \"Un bol d'huile de massage dorée sur du lin\", cadrage: '43% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/carte-energetique": {
+    "nom": "grok/carte-energetique",
+    "source": "recu/grok/carte-energetique.jpg",
+    "role": "carte-service",
+    "alt": "Un coussin de lin et une couverture sur une table de soin, un rayon de lumière",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9babbfffa71007a4",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "36% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 86,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/carte-energetique-640.webp",
+      "grok/carte-energetique-1024.webp"
+    ],
+    "poids": {
+      "grok/carte-energetique-640.webp": 49192,
+      "grok/carte-energetique-1024.webp": 99886
+    },
+    "media": "c.media({ nom: 'grok/carte-energetique', alt: \"Un coussin de lin et une couverture sur une table de soin, un rayon de lumière\", cadrage: '36% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/carte-pieds": {
+    "nom": "grok/carte-pieds",
+    "source": "recu/grok/carte-pieds.jpg",
+    "role": "carte-service",
+    "alt": "Des pieds posés sur une serviette, à côté d'un bassin d'eau tiède",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "70db23cce1124f92",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 185,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/carte-pieds-640.webp",
+      "grok/carte-pieds-1024.webp"
+    ],
+    "poids": {
+      "grok/carte-pieds-640.webp": 44640,
+      "grok/carte-pieds-1024.webp": 87328
+    },
+    "media": "c.media({ nom: 'grok/carte-pieds', alt: \"Des pieds posés sur une serviette, à côté d'un bassin d'eau tiède\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/pieds-bandeau": {
+    "nom": "grok/pieds-bandeau",
+    "source": "recu/grok/pieds-bandeau.jpg",
+    "role": "galerie",
+    "alt": "Un bassin de bois rempli d'eau tiède, des serviettes blanches et des feuilles",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f774e5c7ddb5025c",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 47%"
+    },
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 90,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pieds-bandeau-640.webp",
+      "grok/pieds-bandeau-1280.webp",
+      "grok/pieds-bandeau-1920.webp",
+      "grok/pieds-bandeau-2560.webp",
+      "grok/pieds-bandeau-mobile-640.webp",
+      "grok/pieds-bandeau-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/pieds-bandeau-640.webp": 29298,
+      "grok/pieds-bandeau-1280.webp": 79006,
+      "grok/pieds-bandeau-1920.webp": 124044,
+      "grok/pieds-bandeau-2560.webp": 172660,
+      "grok/pieds-bandeau-mobile-640.webp": 46352,
+      "grok/pieds-bandeau-mobile-1080.webp": 85028
+    },
+    "media": "c.media({ nom: 'grok/pieds-bandeau', alt: \"Un bassin de bois rempli d'eau tiède, des serviettes blanches et des feuilles\", cadrage: '48% 50%', cadrageMobile: '50% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '21 / 9' })"
+  },
+  "grok/epilation": {
+    "nom": "grok/epilation",
+    "source": "recu/grok/epilation.jpg",
+    "role": "vignette",
+    "alt": "Un pot de pâte de sucre dorée, un citron coupé et un verre d'eau",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "20862d0cebfcfc0e",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "48% 37%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/epilation-640.webp",
+      "grok/epilation-1024.webp"
+    ],
+    "poids": {
+      "grok/epilation-640.webp": 31440,
+      "grok/epilation-1024.webp": 66390
+    },
+    "media": "c.media({ nom: 'grok/epilation', alt: \"Un pot de pâte de sucre dorée, un citron coupé et un verre d'eau\", cadrage: '48% 37%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/cabanon-lac": {
+    "nom": "grok/cabanon-lac",
+    "source": "recu/grok/cabanon-lac.jpg",
+    "role": "section-fond",
+    "alt": "Le lac vu depuis un pré sous les arbres, lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "5aea774db1ab0f65",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 42%"
+    },
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/cabanon-lac-640.webp",
+      "grok/cabanon-lac-1280.webp",
+      "grok/cabanon-lac-1920.webp",
+      "grok/cabanon-lac-2560.webp",
+      "grok/cabanon-lac-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/cabanon-lac-640.webp": 57804,
+      "grok/cabanon-lac-1280.webp": 192704,
+      "grok/cabanon-lac-1920.webp": 267494,
+      "grok/cabanon-lac-2560.webp": 297302,
+      "grok/cabanon-lac-mobile-640.webp": 108664
+    },
+    "media": "c.media({ nom: 'grok/cabanon-lac', alt: \"Le lac vu depuis un pré sous les arbres, lumière du matin\", cadrage: '50% 42%', cadrageMobile: '50% 42%', sizes: '100vw' })"
+  },
+  "grok/appel-feuillage": {
+    "nom": "grok/appel-feuillage",
+    "source": "recu/grok/appel-feuillage.jpg",
+    "role": "section-fond",
+    "alt": "La lumière du soleil à travers un feuillage de hêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f38f6e5049218fec",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 51%"
+    },
+    "cadrage": "65% 51%",
+    "sujet": {
+      "x": 43.8,
+      "y": 5.6,
+      "l": 50,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/appel-feuillage-640.webp",
+      "grok/appel-feuillage-1280.webp",
+      "grok/appel-feuillage-1920.webp",
+      "grok/appel-feuillage-2560.webp",
+      "grok/appel-feuillage-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/appel-feuillage-640.webp": 40718,
+      "grok/appel-feuillage-1280.webp": 103056,
+      "grok/appel-feuillage-1920.webp": 159896,
+      "grok/appel-feuillage-2560.webp": 218716,
+      "grok/appel-feuillage-mobile-640.webp": 69402
+    },
+    "media": "c.media({ nom: 'grok/appel-feuillage', alt: \"La lumière du soleil à travers un feuillage de hêtre\", cadrage: '65% 51%', cadrageMobile: '50% 51%', sizes: '100vw' })"
+  },
+  "grok/contact-rive": {
+    "nom": "grok/contact-rive",
+    "source": "recu/grok/contact-rive.jpg",
+    "role": "carte-service",
+    "alt": "Roselières au bord du lac à l'heure dorée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "5769c203dc01af78",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "51% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,06 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-rive-640.webp",
+      "grok/contact-rive-1024.webp",
+      "grok/contact-rive-1400.webp"
+    ],
+    "poids": {
+      "grok/contact-rive-640.webp": 137050,
+      "grok/contact-rive-1024.webp": 301898,
+      "grok/contact-rive-1400.webp": 305106
+    },
+    "media": "c.media({ nom: 'grok/contact-rive', alt: \"Roselières au bord du lac à l'heure dorée\", cadrage: '51% 49%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/404": {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "404",
+    "alt": "Un vieux portail de bois ouvert sur un sentier, lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2b510a624ad82788",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 41%"
+    },
+    "cadrage": "51% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/404-640.webp",
+      "grok/404-1280.webp",
+      "grok/404-1920.webp",
+      "grok/404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/404-640.webp": 56128,
+      "grok/404-1280.webp": 186298,
+      "grok/404-1920.webp": 255080,
+      "grok/404-mobile-640.webp": 100520
+    },
+    "media": "c.media({ nom: 'grok/404', alt: \"Un vieux portail de bois ouvert sur un sentier, lumière du matin\", cadrage: '51% 41%', cadrageMobile: '50% 41%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

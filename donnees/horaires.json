@@ -1,0 +1,12 @@
+{
+  "fuseau": "Europe/Zurich",
+  "jours": [
+    { "j": 1, "nom": "Lundi", "plages": [["08:00", "12:00"], ["14:00", "21:00"]] },
+    { "j": 2, "nom": "Mardi", "plages": [["08:00", "12:00"], ["14:00", "21:00"]] },
+    { "j": 3, "nom": "Mercredi", "plages": [["08:00", "12:00"], ["14:00", "21:00"]] },
+    { "j": 4, "nom": "Jeudi", "plages": [["14:00", "21:00"]], "note": "matin fermé" },
+    { "j": 5, "nom": "Vendredi", "plages": [["18:30", "21:00"]], "note": "fermé en journée" },
+    { "j": 6, "nom": "Samedi", "plages": [["08:30", "13:00"]], "incertain": true, "note": "un samedi sur deux" },
+    { "j": 0, "nom": "Dimanche", "plages": [] }
+  ]
+}

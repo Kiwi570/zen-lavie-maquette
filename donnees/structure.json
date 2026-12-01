@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Zen la vie",
+  "url": "https://zen-lavie-maquette.vercel.app/",
+  "telephone": "+41 78 403 47 70",
+  "email": "zen-lavie@outlook.com",
+  "founder": { "@type": "Person", "name": "Sandra Cedraschi" },
+  "address": { "@type": "PostalAddress", "streetAddress": "Ch. du Visinant 17", "postalCode": "1473", "addressLocality": "Font", "addressRegion": "FR", "addressCountry": "CH" },
+  "paymentAccepted": "Espèces, Twint",
+  "currenciesAccepted": "CHF",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday"], "opens": "08:00", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "14:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "18:30", "closes": "21:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/zenlavie_sandra"],
+  "description": "Espace bien-être à Font : massages aux huiles essentielles, soins énergétiques Access, pédicure diplômée et épilation."
+}

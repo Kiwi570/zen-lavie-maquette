@@ -1,0 +1,1765 @@
+{
+  "dossier": "/Users/paul/Downloads/zen-lavie-recu",
+  "date": "2026-12-01T15:53:17.988Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "je-lache-prise-je.jpg",
+      "nom": "je-lache-prise-je",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 81386,
+      "transparence": false,
+      "sujet": {
+        "x": 21.7,
+        "y": 27.4,
+        "l": 58.5,
+        "h": 48.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        51
+      ],
+      "cadrage_css": "51% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 33.9,
+        "bruit": 0.22,
+        "compression": 1.07,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "ZEN LA VIE · ESPACE BIEN-ÊTRE",
+        "blocs": 2,
+        "surface": 7.1,
+        "details": [
+          {
+            "texte": "ZEN LA VIE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ESPACE BIEN-ÊTRE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0422968e06232a12",
+      "drapeaux": [
+        "lieu",
+        "filigrane ou marque",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "bienvenue-chez-zen-vie.jpg",
+      "nom": "bienvenue-chez-zen-vie",
+      "drapeau": "lieu",
+      "largeur": 1980,
+      "hauteur": 1200,
+      "ratio": "1.65",
+      "ratio_valeur": 1.65,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 779540,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 25,
+        "l": 44.1,
+        "h": 38.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        44
+      ],
+      "cadrage_css": "52% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.86,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.6,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 3.2,
+        "bruit": 0.46,
+        "compression": 0.92,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f8f0f0f0f0e0f0f0",
+      "drapeaux": [
+        "lieu",
+        "floue",
+        "calme bas/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "je-lache-prise-je-2.png",
+      "nom": "je-lache-prise-je-2",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 761,
+      "ratio": "2.63",
+      "ratio_valeur": 2.628,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 506898,
+      "transparence": true,
+      "sujet": {
+        "x": 7.4,
+        "y": 14.7,
+        "l": 64.7,
+        "h": 48.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        40
+      ],
+      "cadrage_css": "38% 40%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 43.9,
+        "bruit": 0.21,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Disporible sur · • kariyon · Restaurant E E3s · ® kariyon · JE SUIS SUR · GROCERY STO · kariyon · www.kariyon.ch",
+        "blocs": 8,
+        "surface": 10.6,
+        "details": [
+          {
+            "texte": "Disporible sur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• kariyon",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Restaurant E E3s",
+            "niveau": "marque"
+          },
+          {
+            "texte": "® kariyon",
+            "niveau": "marque"
+          },
+          {
+            "texte": "JE SUIS SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GROCERY STO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "kariyon",
+            "niveau": "marque"
+          },
+          {
+            "texte": "www.kariyon.ch",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "d81326a1a16c5d19",
+      "drapeaux": [
+        "lieu",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "saviez-vous.png",
+      "nom": "saviez-vous",
+      "drapeau": "lieu",
+      "largeur": 482,
+      "hauteur": 634,
+      "ratio": "3:4",
+      "ratio_valeur": 0.76,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 582972,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 10.6,
+        "l": 92.1,
+        "h": 86.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        41
+      ],
+      "cadrage_css": "49% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 14.6,
+        "bruit": 0.79,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "482 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "1a110819393c1c18",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "limes-bon-choix.jpg",
+      "nom": "limes-bon-choix",
+      "drapeau": "lieu",
+      "largeur": 466,
+      "hauteur": 567,
+      "ratio": "0.82",
+      "ratio_valeur": 0.822,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 20543,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 1.5,
+        "l": 57.4,
+        "h": 55.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        66,
+        31
+      ],
+      "cadrage_css": "66% 31%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 45.8,
+        "bruit": 0.6,
+        "compression": 1.16,
+        "faible": true,
+        "raisons": [
+          "466 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0008334f8e1d7a74",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "bienvenue-chez-zen-vie-2.jpg",
+      "nom": "bienvenue-chez-zen-vie-2",
+      "drapeau": "lieu",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 31371,
+      "transparence": false,
+      "sujet": {
+        "x": 44.1,
+        "y": 30.9,
+        "l": 16.2,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        44
+      ],
+      "cadrage_css": "52% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 8.9,
+        "bruit": 0.1,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "FOREVER®",
+        "blocs": 1,
+        "surface": 3.8,
+        "details": [
+          {
+            "texte": "FOREVER®",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "28b04c4d8e9f8f8a",
+      "drapeaux": [
+        "lieu",
+        "filigrane ou marque",
+        "calme gauche/droite/haut/bas"
+      ]
+    },
+    {
+      "fichier": "cadeaux-nature-puissantes-proprietes.png",
+      "nom": "cadeaux-nature-puissantes-proprietes",
+      "drapeau": "lieu",
+      "largeur": 640,
+      "hauteur": 452,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 466579,
+      "transparence": true,
+      "sujet": {
+        "x": 4,
+        "y": 7.6,
+        "l": 92.4,
+        "h": 83.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        52
+      ],
+      "cadrage_css": "49% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 66.8,
+        "bruit": 0.94,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "LOE · ERA · GEL · ARGI+ · OUCH · FOREVER · ALOEI · BODY · LOTIC · FOREVER · BEE HONEY · ALOE · astBreak · ALOE · BODY · WASHI · SHAMPOO · LOTO · ‹LOE · ALOE AVO",
+        "blocs": 21,
+        "surface": 5.6,
+        "details": [
+          {
+            "texte": "LOE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ERA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GEL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ARGI+",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "OUCH",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FOREVER",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ALOEI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BODY",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LOTIC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FOREVER",
+            "niveau": "marque"
+          },
+          {
+            "texte": "BEE HONEY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ALOE",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "0f8f1f19197d7931",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "cadeaux-nature-puissantes-proprietes-2.jpg",
+      "nom": "cadeaux-nature-puissantes-proprietes-2",
+      "drapeau": "lieu",
+      "largeur": 640,
+      "hauteur": 427,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 52409,
+      "transparence": false,
+      "sujet": {
+        "x": 43.7,
+        "y": 44.4,
+        "l": 10.1,
+        "h": 20,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        53
+      ],
+      "cadrage_css": "49% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 97.6,
+        "bruit": 1.25,
+        "compression": 1.14,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2829292b2b6b6f77",
+      "drapeaux": [
+        "lieu",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "maxresdefault.webp",
+      "nom": "maxresdefault",
+      "drapeau": "lieu",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "webp",
+      "poids": 64996,
+      "transparence": false,
+      "sujet": {
+        "x": 16.5,
+        "y": 28.9,
+        "l": 60.5,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        47
+      ],
+      "cadrage_css": "42% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.71,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 10.1,
+        "bruit": 0.34,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f262c2c1ccc8dc8c",
+      "drapeaux": [
+        "lieu",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "maxresdefault-2.webp",
+      "nom": "maxresdefault-2",
+      "drapeau": "lieu",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "webp",
+      "poids": 29030,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 72.9,
+        "h": 74.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        41
+      ],
+      "cadrage_css": "41% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 11.2,
+        "bruit": 0.29,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "bb7363e3e161eacc",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "maxresdefault-3.webp",
+      "nom": "maxresdefault-3",
+      "drapeau": "lieu",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "webp",
+      "poids": 56400,
+      "transparence": false,
+      "sujet": {
+        "x": 48,
+        "y": 23.2,
+        "l": 51.7,
+        "h": 76.3,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        73,
+        47
+      ],
+      "cadrage_css": "73% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "sombre",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 20.1,
+        "bruit": 0.53,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "YEARS · doTERRA · healing hands-",
+        "blocs": 3,
+        "surface": 11.5,
+        "details": [
+          {
+            "texte": "YEARS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "doTERRA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "healing hands-",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "442264474440414b",
+      "drapeaux": [
+        "lieu",
+        "2 visages",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "huiles-essentielles-doterra.png",
+      "nom": "huiles-essentielles-doterra",
+      "drapeau": "lieu",
+      "largeur": 400,
+      "hauteur": 282,
+      "ratio": "1.42",
+      "ratio_valeur": 1.418,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 33778,
+      "transparence": true,
+      "sujet": {
+        "x": 17.6,
+        "y": 8.8,
+        "l": 55.9,
+        "h": 64.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        39
+      ],
+      "cadrage_css": "45% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        }
+      ],
+      "qualite": {
+        "nettete": 77.5,
+        "bruit": 0.33,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "400 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "279 · Maisons réparées · en Haiti · Nowelles écoles · hôpitaux et · cliniques médicales · Projets · d'assainistement de · l'eau",
+        "blocs": 9,
+        "surface": 16.5,
+        "details": [
+          {
+            "texte": "279",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Maisons réparées",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "en Haiti",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nowelles écoles",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "hôpitaux et",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "cliniques médicales",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Projets",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "d'assainistement de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'eau",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "26273321e2f3b103",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "forfaits-carte.png",
+      "nom": "forfaits-carte",
+      "drapeau": "plat",
+      "largeur": 429,
+      "hauteur": 605,
+      "ratio": "0.71",
+      "ratio_valeur": 0.709,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 54895,
+      "transparence": true,
+      "sujet": {
+        "x": 27.2,
+        "y": 32.3,
+        "l": 69,
+        "h": 52.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        45
+      ],
+      "cadrage_css": "55% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 117,
+        "bruit": 0.27,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "429 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "FORFAITS à la carte · Nom et Prénom : · Réservez 5 séances ou + et économisez CHF 10.- par soin : · Soin · Massage Rose des Vents · Massage des 5 continents · M",
+        "blocs": 42,
+        "surface": 25.3,
+        "details": [
+          {
+            "texte": "FORFAITS à la carte",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nom et Prénom :",
+            "niveau": "document"
+          },
+          {
+            "texte": "Réservez 5 séances ou + et économisez CHF 10.- par soin :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Soin",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Massage Rose des Vents",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Massage des 5 continents",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Massage Aromatouch",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Access Bars",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lifting Facial énergétique",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MTVSS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Mimétisme",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pédicure",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "12696bcbcb63474d",
+      "drapeaux": [
+        "plat",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "bienvenue-chez-zen-vie-3.jpg",
+      "nom": "bienvenue-chez-zen-vie-3",
+      "drapeau": "lieu",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 23785,
+      "transparence": false,
+      "sujet": {
+        "x": 60.6,
+        "y": 30.5,
+        "l": 34.1,
+        "h": 44.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        75,
+        47
+      ],
+      "cadrage_css": "75% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 38.1,
+        "bruit": 0.58,
+        "compression": 1.84,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fabddbdb5353d3fb",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "zenlavie.jpg",
+      "nom": "zenlavie",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 325475,
+      "transparence": false,
+      "sujet": {
+        "x": 8.4,
+        "y": 0.5,
+        "l": 81.7,
+        "h": 86.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        43
+      ],
+      "cadrage_css": "55% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 25.6,
+        "bruit": 0.54,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Zen la vie · Sandra Cedraschi · Ch. du Visinant 17 · 1473 Font · WELLNES S · 078/403.47.70 · zen-lavie@outlook.com · Manucure - Pédicure · Coiffure - Epilation ",
+        "blocs": 13,
+        "surface": 23.6,
+        "details": [
+          {
+            "texte": "Zen la vie",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Sandra Cedraschi",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ch. du Visinant 17",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1473 Font",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "WELLNES S",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "078/403.47.70",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "zen-lavie@outlook.com",
+            "niveau": "document"
+          },
+          {
+            "texte": "Manucure - Pédicure",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Coiffure - Epilation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Massages aux huiles essentielles",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Séances Access Consciousness",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "www.zen-lavie.com",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "df9f9ebe0c045849",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "technique-massage-huiles-essentielles.jpg",
+      "nom": "technique-massage-huiles-essentielles",
+      "drapeau": "lieu",
+      "largeur": 710,
+      "hauteur": 591,
+      "ratio": "1.2",
+      "ratio_valeur": 1.201,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 105377,
+      "transparence": false,
+      "sujet": {
+        "x": 1.4,
+        "y": 0.1,
+        "l": 98.5,
+        "h": 76.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        49
+      ],
+      "cadrage_css": "47% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.98
+        }
+      ],
+      "qualite": {
+        "nettete": 74.6,
+        "bruit": 0.55,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "710 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "AROMATOUCH TECHNIQUE · A CLINICAL APPROACH TO ESSENTIAL OIL APPLICATION · STRESS · MANAGEMENT · IMMUNE · SUPPORT · INFALMMATORY · RESPONSE · HOMEOSTASIS",
+        "blocs": 9,
+        "surface": 6.8,
+        "details": [
+          {
+            "texte": "AROMATOUCH TECHNIQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A CLINICAL APPROACH TO ESSENTIAL OIL APPLICATION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "STRESS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MANAGEMENT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IMMUNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SUPPORT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "INFALMMATORY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RESPONSE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HOMEOSTASIS",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "64195923130c3737",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "bienvenue-chez-zen-vie-4.png",
+      "nom": "bienvenue-chez-zen-vie-4",
+      "drapeau": "lieu",
+      "largeur": 500,
+      "hauteur": 500,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 56971,
+      "transparence": true,
+      "sujet": {
+        "x": 23.4,
+        "y": 19.4,
+        "l": 53.9,
+        "h": 59.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        49
+      ],
+      "cadrage_css": "49% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 74.2,
+        "bruit": 0.16,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "500 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Massage",
+        "blocs": 1,
+        "surface": 5.7,
+        "details": [
+          {
+            "texte": "Massage",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "000e960e2b160c22",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "bienvenue-chez-zen-vie-5.jpg",
+      "nom": "bienvenue-chez-zen-vie-5",
+      "drapeau": "lieu",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 490215,
+      "transparence": false,
+      "sujet": {
+        "x": 14.2,
+        "y": 50.8,
+        "l": 69.1,
+        "h": 33.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        59
+      ],
+      "cadrage_css": "38% 59%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 36.2,
+        "bruit": 0.92,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3e8e4e0ece6aa7d9",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "bienvenue-chez-zen-vie-6.jpg",
+      "nom": "bienvenue-chez-zen-vie-6",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 423635,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 10.3,
+        "l": 55.9,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        39
+      ],
+      "cadrage_css": "53% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 43.8,
+        "bruit": 0.82,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c9e84a78694a4e6a",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "bienvenue-chez-zen-vie-7.jpg",
+      "nom": "bienvenue-chez-zen-vie-7",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 481355,
+      "transparence": false,
+      "sujet": {
+        "x": 39.7,
+        "y": 0,
+        "l": 60.3,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        78,
+        55
+      ],
+      "cadrage_css": "78% 55%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 32.6,
+        "bruit": 1,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c9c1f6b4f4b4b1b0",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "avant.png",
+      "nom": "avant",
+      "drapeau": "lieu",
+      "largeur": 626,
+      "hauteur": 644,
+      "ratio": "0.97",
+      "ratio_valeur": 0.972,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 709191,
+      "transparence": true,
+      "sujet": {
+        "x": 19.8,
+        "y": 0.6,
+        "l": 61.7,
+        "h": 98.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 13.4,
+        "bruit": 0.72,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "626 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "6934390922b3f142",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    }
+  ]
+}

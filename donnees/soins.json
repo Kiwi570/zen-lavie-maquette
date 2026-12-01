@@ -1,0 +1,93 @@
+{
+ "massages": [
+  {
+   "id": "rose-des-vents",
+   "nom": "Massage Rose des Vents",
+   "court": "Rose des Vents",
+   "duree": "1 h 15",
+   "prix": 100,
+   "reduit": 85,
+   "forfait": 90,
+   "forfaitReduit": 75,
+   "texte": "Un massage du corps entier, puissant et enveloppant, qui va chercher les tensions profondes. Ses gestes équilibrent le yin et le yang, avec des huiles essentielles, pour retrouver sa boussole intérieure."
+  },
+  {
+   "id": "cinq-continents",
+   "nom": "Massage 5 Continents",
+   "court": "5 Continents",
+   "duree": "1 h 15",
+   "prix": 100,
+   "reduit": 85,
+   "forfait": 90,
+   "forfaitReduit": 75,
+   "texte": "Le deuxième grand massage de la carte, à la même durée que la Rose des Vents. Sandra vous le présente volontiers au téléphone."
+  },
+  {
+   "id": "aromatouch",
+   "nom": "Aromatouch",
+   "court": "Aromatouch",
+   "duree": "45 min",
+   "prix": 90,
+   "reduit": 75,
+   "forfait": 80,
+   "forfaitReduit": 65,
+   "texte": "Des huiles essentielles appliquées le long de la colonne et sous la plante des pieds, en quatre étapes de deux huiles. Musique douce, parfums, gestes légers. Adapté aux enfants et aux femmes enceintes, avec d'autres huiles."
+  }
+ ],
+ "energetiques": [
+  {
+   "id": "access-bars",
+   "nom": "Access Bars",
+   "court": "Access Bars",
+   "duree": "1 h",
+   "prix": 90,
+   "reduit": 75,
+   "forfait": 80,
+   "forfaitReduit": 65,
+   "texte": "Un toucher léger sur 32 points de la tête, tout habillé. Sandra le compare à vider sa boîte mail : on laisse partir les points de vue et les jugements accumulés. Possible pour les enfants et les femmes enceintes."
+  },
+  {
+   "id": "mtvss",
+   "nom": "MTVSS",
+   "court": "MTVSS",
+   "duree": "1 h 30 ou plus",
+   "prix": 100,
+   "reduit": 85,
+   "forfait": 90,
+   "forfaitReduit": 75,
+   "texte": "Les mains posées de part et d'autre du corps, des pieds à la tête, tout habillé. Une séance Access est conseillée la semaine suivante."
+  },
+  {
+   "id": "mimetismes",
+   "nom": "Mimétismes biomimétiques",
+   "court": "Mimétismes",
+   "duree": "env. 30 min",
+   "prix": 50,
+   "reduit": 40,
+   "forfait": 40,
+   "forfaitReduit": 30,
+   "texte": "Allongé en position fœtale, une main sur l'occiput, l'autre sur le sacrum, pour lâcher les schémas pris chez les autres. La durée suit le ressenti."
+  },
+  {
+   "id": "lifting",
+   "nom": "Lifting facial énergétique",
+   "court": "Lifting facial",
+   "duree": "1 h",
+   "prix": 90,
+   "reduit": 75,
+   "forfait": 80,
+   "forfaitReduit": 65,
+   "texte": "Un toucher doux sur le visage, le cou et le haut du corps, habillé et allongé. Une méthode énergétique, pas un soin esthétique : 20 séances conseillées, puis une séance Access."
+  }
+ ],
+ "forfaitPieds": {
+  "id": "pedicure",
+  "nom": "Pédicure complète",
+  "court": "Pédicure",
+  "duree": "1 h 15",
+  "prix": 80,
+  "reduit": 80,
+  "forfait": 70,
+  "forfaitReduit": 70
+ }
+}

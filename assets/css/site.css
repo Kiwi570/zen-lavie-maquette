@@ -1,0 +1,685 @@
+/* Zen la vie — direction « Sous les arbres ».
+   Lin dominant, forêt pour les bandes fortes (cabanon, offre, appel final, pied), terre cuite pour l'action,
+   abricot pour le mot clé sur fond forêt. Castoro pour les titres, Albert Sans pour le texte. */
+
+@font-face { font-family: 'Castoro'; src: url('/assets/fonts/castoro-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Castoro'; src: url('/assets/fonts/castoro-latin-400-italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Albert Sans'; src: url('/assets/fonts/albert-sans-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Albert Sans'; src: url('/assets/fonts/albert-sans-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+/* Polices de secours ajustées : le texte ne saute pas à l'arrivée des vraies polices. */
+@font-face { font-family: 'Castoro secours'; src: local('Georgia'), local('Times New Roman'); size-adjust: 98%; ascent-override: 92%; descent-override: 26%; }
+@font-face { font-family: 'Albert secours'; src: local('Arial'), local('Helvetica'); size-adjust: 101%; ascent-override: 95%; descent-override: 25%; }
+
+:root {
+  --foret: #22352B;
+  --foret-2: #2C4436;
+  --accent: #A9492C;
+  --abricot: #E3A27A;
+  --sable: #E9E1D3;
+  --feuille: #6CB460;
+  --lin: #F4EFE6;
+  --police-titres: 'Castoro', 'Castoro secours', Georgia, serif;
+  --police-texte: 'Albert Sans', 'Albert secours', Arial, sans-serif;
+  --rayon: 16px;
+  --largeur: 1240px;
+  --section: clamp(72px, 10vw, 140px);
+}
+
+body { font-size: clamp(1rem, .94rem + .25vw, 1.0625rem); line-height: 1.65; }
+h1, h2, h3 { font-weight: 400; letter-spacing: -.01em; }
+h2 { font-size: clamp(2.2rem, 1.4rem + 3.2vw, 4.1rem); line-height: 1.06; }
+h3 { font-size: clamp(1.45rem, 1.2rem + .9vw, 1.9rem); line-height: 1.12; }
+h1 em, h2 em, h3 em, .ouv-titre em { font-style: italic; color: var(--accent); }
+.sur-foret h2 em, .sur-foret h1 em { color: var(--abricot); }
+.surtitre { margin: 0 0 1rem; font-size: .8125rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.texte-doux { color: var(--texte-doux); }
+.bouton { color: #fff; transition: background-color .25s, box-shadow .25s; }
+.bouton:hover { background: #8f3c24; }
+.bouton--contour { color: inherit; background: transparent; }
+.bouton--contour:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+.bouton--clair { background: var(--lin); color: var(--foret); }
+.bouton--clair:hover { background: #fff; }
+.lien-fleche {
+  display: inline-flex; align-items: center; gap: .5em; min-height: 44px; font-weight: 600; text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 calc(100% - 8px) / 100% 1.5px no-repeat; transition: background-size .35s var(--courbe), gap .35s var(--courbe);
+}
+.lien-fleche::after { content: '→'; }
+.lien-fleche:hover { gap: .8em; background-size: 30% 1.5px; }
+::selection { background: var(--abricot); color: var(--foret); }
+
+/* En-tête, menu, voile, intro. */
+[data-entete] { background: var(--lin); }
+.entete-logo img { width: auto; height: 34px; }
+.entete-logo span { font-family: var(--police-titres); font-weight: 400; font-size: 1.4rem; letter-spacing: -.01em; }
+[data-nav] a { font-weight: 600; font-size: .95rem; }
+[data-nav] a[aria-current] { color: var(--accent); }
+[data-menu-bouton] { background: var(--foret); color: var(--lin); }
+.menu-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+[data-voile] { color: var(--lin); }
+.voile-contenu img { width: 96px; height: auto; }
+.ouverture-panneau { overflow: hidden; gap: 14px; color: var(--lin); }
+.ouverture-logo { width: min(220px, 46vw); height: auto; position: relative; z-index: 2; }
+.ouverture-nom { position: relative; z-index: 2; margin: 0; font-family: var(--police-titres); font-size: clamp(2.4rem, min(8vw, 11vh), 5.4rem); line-height: 1; }
+.ouverture-ligne { position: relative; z-index: 2; margin: 0; font-size: .95rem; letter-spacing: .14em; text-transform: uppercase; color: var(--abricot); }
+.intro-feuillage {
+  position: absolute; top: -10%; bottom: -10%; width: 70%; z-index: 1; background: #3B5A47;
+  -webkit-mask: url('/assets/images/feuillage.webp') center / cover; mask: url('/assets/images/feuillage.webp') center / cover;
+}
+.intro-feuillage--g { left: -12%; }
+.intro-feuillage--d { right: -12%; transform: scaleX(-1); }
+
+/* Ombres de feuillage : texture floue rendue une fois, déplacée par transform (site.js). */
+.feuillage { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+.feuillage span {
+  position: absolute; inset: -12%; background: #0e1a12; opacity: .24; will-change: transform;
+  -webkit-mask: url('/assets/images/feuillage.webp') center / cover; mask: url('/assets/images/feuillage.webp') center / cover;
+}
+.feuillage--cabanon span { opacity: .34; }
+.feuillage--appel span { opacity: .28; background: #0b140e; }
+
+/* Statut du jour. */
+.statut { display: inline-flex; align-items: center; gap: .6em; margin: 0; padding: .5em 1em; border-radius: 999px; background: var(--sable); font-weight: 600; font-size: .95rem; line-height: 1.35; max-width: 100%; }
+.statut-point { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--abricot); box-shadow: 0 0 0 4px color-mix(in srgb, var(--abricot) 30%, transparent); }
+.statut[data-etat="ouvert"] .statut-point { background: var(--feuille); box-shadow: 0 0 0 4px color-mix(in srgb, var(--feuille) 32%, transparent); }
+.statut--clair { background: rgba(244, 239, 230, .14); color: var(--lin); box-shadow: inset 0 0 0 1px rgba(244, 239, 230, .28); }
+
+/* Médias. */
+.media { border-radius: var(--rayon); background: var(--sable); }
+.media-legende { position: absolute; left: 10px; bottom: 10px; z-index: 2; padding: 3px 10px; border-radius: 999px; background: rgba(31, 42, 34, .78); color: var(--lin); font-size: .8125rem; font-weight: 600; }
+
+/* 1. Ouverture de l'accueil : photo plein cadre, texte à gauche sur un dégradé forêt. */
+.ouv-accueil {
+  position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden;
+  padding: calc(var(--entete-h) + 32px) 0 clamp(40px, 8vh, 96px); background-color: var(--foret); color: var(--lin);
+}
+html:not(.js) .ouv-accueil { min-height: calc(100svh - 120px); }
+.ouv-media { position: absolute; inset: 0; border-radius: 0; }
+.ouv-media::after { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(25, 40, 31, .9) 0%, rgba(25, 40, 31, .72) 34%, rgba(25, 40, 31, .1) 66%), linear-gradient(0deg, rgba(25, 40, 31, .55), transparent 40%); }
+.ouv-media .mention-ia { z-index: 3; }
+.feuillage--ouv { z-index: 2; }
+.ouv-texte { position: relative; z-index: 3; }
+.ouv-titre { font-size: clamp(2.7rem, min(6.6vw, 10.5vh), 6.6rem); line-height: 1.02; margin: 0 0 .35em; max-width: 12.5em; }
+.ouv-titre .ligne { display: block; clip-path: inset(-.25em -.5em -.22em -.5em); }
+.ouv-titre .ligne-in { display: block; }
+.ouv-titre em { color: var(--abricot); }
+html.js:not(.secours):not([data-arrivee="retour"]) .ouv-titre .ligne-in { transform: translate3d(0, 115%, 0); }
+.ouv-intro { max-width: 34em; font-size: clamp(1.05rem, .98rem + .35vw, 1.25rem); color: rgba(244, 239, 230, .92); margin-bottom: 1.4em; }
+.ouv-bas { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+.ouv-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+.ouv-accueil .bouton--contour { color: var(--lin); }
+.pastille {
+  position: absolute; z-index: 3; right: clamp(20px, 6vw, 96px); top: calc(var(--entete-h) + clamp(24px, 6vh, 72px));
+  width: clamp(116px, 11vw, 156px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
+  background: var(--foret); color: var(--lin); box-shadow: 0 12px 40px rgba(0, 0, 0, .25);
+}
+.pastille img { width: 54%; height: auto; }
+.pastille-texte { position: absolute; inset: 0; width: 100%; height: 100%; font: 600 17px/1 var(--police-texte); letter-spacing: .16em; fill: var(--abricot); }
+
+/* 2. Trois familles de soins. */
+.tete-section { margin-bottom: clamp(28px, 4vw, 56px); max-width: 44rem; }
+.tete-section h2 { margin: 0; }
+.tete-section--ligne { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; max-width: none; }
+.familles { padding-block: var(--section); }
+.familles-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 32px); }
+.famille { display: flex; flex-direction: column; gap: 16px; text-decoration: none; }
+.famille-media { aspect-ratio: 4 / 5; }
+.famille-media img { transition: transform 1.2s var(--courbe); }
+.famille:hover .famille-media img { transform: scale(1.05); }
+.famille-texte { display: grid; gap: 4px; }
+.famille-nom { font-family: var(--police-titres); font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.1; }
+.famille-desc { color: var(--texte-doux); }
+.famille-prix { font-weight: 600; color: var(--accent); }
+.famille-nom::after { content: ' →'; font-family: var(--police-texte); font-size: .7em; opacity: 0; transition: opacity .3s; }
+.famille:hover .famille-nom::after { opacity: 1; }
+
+/* 3. Le cabanon : forêt, photo du lac, citation, vraies photos. */
+.cabanon { position: relative; overflow: hidden; background-color: var(--foret); color: var(--lin); padding-block: var(--section) calc(var(--section) + 40px); }
+.cabanon-fond { position: absolute; inset: 0; border-radius: 0; }
+.cabanon-fond::after { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(25, 40, 31, .62) 0%, rgba(25, 40, 31, .78) 55%, rgba(25, 40, 31, .94) 100%); }
+.cabanon-fond .mention-ia { z-index: 3; top: 8px; bottom: auto; }
+.cabanon-contenu { position: relative; z-index: 3; }
+.cabanon .surtitre { color: var(--abricot); }
+.cabanon-citation { margin: 0 0 clamp(40px, 6vw, 80px); max-width: 21ch; font-family: var(--police-titres); font-style: italic; font-size: clamp(2.1rem, 1.3rem + 3.4vw, 4.4rem); line-height: 1.08; }
+.cabanon-citation p { margin: 0; }
+.cabanon-bas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 72px); align-items: end; }
+.cabanon-texte p { max-width: 32em; color: rgba(244, 239, 230, .92); }
+.cabanon-vrais { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: end; }
+.vrai { aspect-ratio: 1; box-shadow: 0 18px 40px rgba(0, 0, 0, .3); }
+.vrai--2 { aspect-ratio: 4 / 5; }
+.lac-ligne { position: absolute; z-index: 3; left: 0; right: 0; bottom: 34px; width: 100%; height: 40px; color: var(--abricot); }
+.lac-nom { position: absolute; z-index: 3; right: var(--gouttiere); bottom: 64px; margin: 0; font-family: var(--police-titres); font-style: italic; color: var(--abricot); font-size: 1rem; }
+
+/* 4. Rose des Vents. */
+.rose { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; padding-block: var(--section); }
+.rose-visuel { position: relative; padding: 0 clamp(36px, 5vw, 72px) clamp(36px, 5vw, 72px) 0; }
+.rose-media { aspect-ratio: 4 / 5; }
+.rose-svg {
+  position: absolute; right: 0; bottom: 0; width: clamp(170px, 19vw, 260px); height: auto; overflow: visible; color: var(--foret);
+  border-radius: 50%; background: var(--lin); box-shadow: 0 20px 50px rgba(31, 42, 34, .18); padding: 12px;
+}
+.rose-svg .r-clair { fill: var(--accent); }
+.rose-svg .r-fonce { fill: var(--foret); }
+.rose-svg .r-petit { fill: var(--abricot); }
+.rose-svg .r-centre { fill: var(--lin); stroke: var(--foret); stroke-width: 2; }
+.rose-svg .rose-lettres { font-family: var(--police-titres); fill: var(--foret); }
+.rose-aiguilles { transform-origin: 0 0; transform-box: view-box; }
+.fiche-prix { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 8px 0 28px; padding: 18px 0; border-block: 1px solid var(--ligne); }
+.fiche-prix div { display: grid; gap: 2px; }
+.fiche-prix dt { font-size: .8125rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--texte-doux); }
+.fiche-prix dd { margin: 0; font-family: var(--police-titres); font-size: 1.7rem; line-height: 1.1; white-space: nowrap; }
+
+/* 5. Tarifs. */
+.tarifs { padding-block: var(--section); }
+.goutte-deco { width: 64px; height: auto; color: var(--accent); flex: none; }
+.tarifs-entete, .tarif { display: grid; grid-template-columns: minmax(0, 1fr) 9rem 6rem 11rem; gap: 16px; align-items: baseline; }
+.tarifs-entete { padding-bottom: 10px; border-bottom: 1.5px solid var(--texte); font-size: .8125rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--texte-doux); }
+.tarifs-entete span:nth-child(n+3), .t-prix, .t-reduit { text-align: right; }
+.tarifs-liste { list-style: none; margin: 0; padding: 0; }
+.tarif { padding-block: 14px; border-bottom: 1px solid var(--ligne); }
+.t-nom { font-family: var(--police-titres); font-size: clamp(1.25rem, 1.1rem + .6vw, 1.6rem); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.t-nom:hover { color: var(--accent); }
+.t-duree { color: var(--texte-doux); }
+.t-prix, .t-reduit { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.t-prix { font-weight: 600; font-size: 1.1rem; }
+.t-reduit { color: var(--texte-doux); }
+.t-label { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.tarifs-pied { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: 24px; }
+.tarifs-pied p { margin: 0; max-width: 44em; }
+
+/* 6. Offre : forfait et parrainage. */
+.offre { background: var(--foret); color: var(--lin); padding-block: clamp(64px, 9vw, 120px); }
+.offre .surtitre { color: var(--abricot); }
+.offre-grille { display: grid; grid-template-columns: minmax(0, 1fr) 120px minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: start; }
+.offre-feuille { align-self: center; }
+.sans-coupure { white-space: nowrap; }
+.offre-titre { font-family: var(--police-titres); font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem); line-height: 1.18; margin-bottom: .6em; }
+.offre-montant { display: inline-block; min-width: 1.15em; font-weight: 400; font-size: 1.9em; line-height: .9; color: var(--abricot); font-variant-numeric: tabular-nums; vertical-align: -.08em; text-align: center; }
+.offre-bloc > p:not(.surtitre):not(.offre-titre) { color: rgba(244, 239, 230, .88); }
+.offre-feuille { width: 100%; height: auto; color: var(--feuille); }
+.offre .bouton--contour { color: var(--lin); }
+
+/* 7. Pieds & beauté (aperçu). */
+.pieds-teaser { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; padding-block: var(--section); }
+.pt-visuel { position: relative; padding-bottom: 96px; }
+.pt-media { aspect-ratio: 4 / 3; }
+.empreintes { display: block; width: 100%; height: auto; overflow: visible; }
+.empreintes .pas { fill: var(--accent); }
+.empreintes--teaser { position: absolute; left: 0; bottom: 0; width: 82%; height: 120px; opacity: .85; }
+.mini-prix { list-style: none; margin: 0 0 24px; padding: 0; }
+.mini-prix li { display: flex; justify-content: space-between; gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--ligne); }
+.mini-prix li span:last-child { font-weight: 600; white-space: nowrap; }
+
+/* 8. Sandra. */
+.sandra { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; padding-block: 0 var(--section); }
+.sandra-media { aspect-ratio: 4 / 5; border-radius: 999px 999px var(--rayon) var(--rayon); }
+.devise { margin: 0 0 20px; padding-left: 20px; border-left: 2px solid var(--abricot); font-family: var(--police-titres); font-style: italic; font-size: clamp(1.3rem, 1.1rem + .7vw, 1.7rem); line-height: 1.3; color: var(--accent); }
+.devise p { margin: 0; }
+
+/* 9. Appel final. */
+.appel { position: relative; overflow: hidden; background-color: var(--foret); color: var(--lin); padding-block: clamp(96px, 14vw, 180px); }
+.appel-fond { position: absolute; inset: 0; border-radius: 0; }
+.appel-fond::after { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(22, 36, 28, .92) 0%, rgba(22, 36, 28, .74) 45%, rgba(22, 36, 28, .35) 100%); }
+.appel-fond .mention-ia { z-index: 3; }
+.appel-rose { position: absolute; z-index: 1; right: -6vw; top: 50%; width: min(640px, 70vw); height: auto; transform: translateY(-50%); color: var(--abricot); opacity: .3; }
+.appel-contenu { position: relative; z-index: 3; max-width: var(--largeur); }
+.appel-titre { font-size: clamp(2.6rem, 1.6rem + 4.4vw, 5.6rem); line-height: 1.02; max-width: 12ch; }
+.appel-titre em { color: var(--abricot); }
+.appel-texte { max-width: 32em; font-size: 1.1rem; color: rgba(244, 239, 230, .9); }
+.appel .statut { margin: 4px 0 28px; }
+.appel-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+.appel .bouton--contour { color: var(--lin); }
+
+/* Pied de page. */
+.pied { background: #1A2A21; color: var(--lin); border-top: 0; padding-top: 72px; }
+.pied-marque img { width: 110px; height: auto; margin-bottom: 10px; }
+.pied-nom { font-family: var(--police-titres); font-size: 1.7rem; margin: 0 0 .4em; }
+.pied-titre { font-family: var(--police-titres); font-size: 1.2rem; color: var(--abricot); margin-bottom: .6em; }
+.pied a { text-decoration-color: rgba(244, 239, 230, .4); text-underline-offset: .2em; }
+.pied-bas { color: rgba(244, 239, 230, .76); border-top: 1px solid rgba(244, 239, 230, .16); padding-top: 20px; }
+.pied-bas p { margin: 0; }
+[data-barre-fixe] { background: var(--lin); }
+
+/* Téléphone et tablette. */
+@media (max-width: 1024px) {
+  .tarifs-entete, .tarif { grid-template-columns: minmax(0, 1fr) 7rem 5rem 9rem; }
+}
+@media (max-width: 760px) {
+  body { font-size: 1rem; }
+  .ouv-accueil { align-items: flex-start; padding-top: calc(var(--entete-h) + 28px); padding-bottom: calc(var(--barres-h) + 24px); }
+  .ouv-media::after { background: linear-gradient(180deg, rgba(25, 40, 31, .9) 0%, rgba(25, 40, 31, .72) 42%, rgba(25, 40, 31, 0) 64%); }
+  .ouv-titre { font-size: clamp(2.3rem, 10.4vw, 3.3rem); }
+  .ouv-intro { font-size: 1rem; margin-bottom: 1.1em; }
+  .ouv-bas { gap: 12px; }
+  .ouv-actions .bouton { padding-inline: 1.1em; }
+  .pastille { display: none; }
+  .familles-grille { grid-template-columns: minmax(0, 1fr); }
+  .famille-media { aspect-ratio: 16 / 11; }
+  .cabanon-bas { grid-template-columns: minmax(0, 1fr); }
+  .lac-nom { bottom: 56px; }
+  .rose, .pieds-teaser, .sandra { grid-template-columns: minmax(0, 1fr); }
+  .rose-texte, .pt-texte, .sandra-texte { order: -1; }
+  .rose-visuel { padding: 0 28px 40px 0; }
+  .rose-svg { width: 150px; }
+  .tete-section--ligne { align-items: flex-start; }
+  .goutte-deco { width: 60px; }
+  .tarifs-entete { display: none; }
+  .tarif { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding-block: 12px; }
+  .t-nom { grid-column: 1 / -1; min-height: 0; }
+  .t-duree { grid-column: 1; }
+  .t-prix { grid-column: 2; grid-row: 2; }
+  .t-reduit { grid-column: 1 / -1; text-align: left; font-size: .95rem; }
+  .t-label { position: static !important; width: auto; height: auto; overflow: visible; clip: auto; }
+  .offre-grille { grid-template-columns: minmax(0, 1fr); }
+  .offre-feuille { width: 64px; margin-inline: auto; }
+  .sandra { padding-top: 0; }
+  .sandra-media { max-width: 420px; }
+  .appel-titre { font-size: clamp(2.4rem, 11vw, 3.4rem); }
+}
+/* Écrans bas : le premier écran tient (1366×768, téléphone à l'horizontale). */
+@media (max-height: 820px) and (min-width: 761px) {
+  .ouv-titre { font-size: clamp(2.6rem, min(5.6vw, 9.4vh), 5.4rem); }
+  .pastille { width: 112px; }
+}
+@media (max-height: 500px) {
+  .ouv-accueil { padding-top: calc(var(--entete-h) + 12px); padding-bottom: 16px; }
+  .ouv-titre { font-size: clamp(1.9rem, 8.4vh, 2.6rem); margin-bottom: .25em; }
+  .ouv-bas { gap: 8px 16px; }
+  .ouv-actions .bouton { min-height: 44px; padding-block: .5em; }
+  .statut { padding-block: .35em; }
+  .pastille { display: none; }
+}
+@media (max-height: 500px) and (min-width: 761px) {
+  .ouv-titre { max-width: 18em; }
+}
+
+/* ——— Pages intérieures ——— */
+.ouv-titre--sombre { color: var(--texte); }
+.ouv-titre--sombre em { color: var(--accent); }
+.ouv-intro--sombre { color: var(--texte-doux); }
+.ouv .ouv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.ouv .surtitre[data-anime="gsap"] { margin-bottom: .8rem; }
+
+/* Les soins : ouverture scindée. */
+.ouv-scindee { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); min-height: 100vh; min-height: 100svh; padding-top: var(--entete-h); }
+html:not(.js) .ouv-scindee { min-height: calc(100svh - 120px); }
+.ouv-scindee-texte { align-self: center; padding: clamp(32px, 5vw, 72px) clamp(24px, 4vw, 64px) clamp(32px, 5vw, 72px) max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); }
+.ouv-scindee .ouv-titre { font-size: clamp(2.6rem, min(5.4vw, 9vh), 5.6rem); }
+.ouv-prix { display: flex; align-items: baseline; gap: .3em; margin: 0 0 .5em; font-family: var(--police-titres); color: var(--accent); }
+.ouv-prix-des { font-style: italic; font-size: 1.6rem; }
+.ouv-prix strong { font-weight: 400; font-size: clamp(4rem, min(9vw, 15vh), 8.5rem); line-height: .9; font-variant-numeric: tabular-nums; }
+.ouv-prix-unite { font-family: var(--police-texte); font-weight: 600; font-size: 1rem; letter-spacing: .08em; }
+.ouv-scindee-visuel { position: relative; min-height: 420px; }
+.ouv-scindee-media { position: absolute; inset: 0; border-radius: 0 0 0 var(--rayon); }
+.ouv-goutte { position: absolute; z-index: 3; left: 26%; top: 64%; width: 34px; height: auto; fill: #c98a3c; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .25)); }
+html.js:not(.secours):not([data-arrivee="retour"]) .ouv-goutte { opacity: 0; }
+.ouv-onde { position: absolute; z-index: 2; left: calc(26% - 40px); top: calc(64% + 4px); width: 114px; height: 114px; border-radius: 50%; border: 2px solid rgba(255, 248, 230, .8); opacity: 0; pointer-events: none; }
+.sommaire-soins { position: sticky; top: calc(var(--entete-h) + 0px); z-index: 20; background: var(--lin); border-bottom: 1px solid var(--ligne); }
+html.entete-cache .sommaire-soins { top: 0; }
+.sommaire-soins ul { list-style: none; display: flex; gap: 4px 24px; margin: 0; padding: 4px 0; overflow-x: auto; scrollbar-width: none; }
+.sommaire-soins a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.sommaire-soins a[aria-current] { color: var(--accent); }
+.massages, .energetique, .pratique { padding-block: var(--section); }
+.soin-grand { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; margin-bottom: clamp(56px, 8vw, 110px); }
+.soin-grand--inverse > .media { order: 2; }
+.soin-media { aspect-ratio: 4 / 5; }
+.soin-texte h3 { font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.9rem); }
+.aromatouch { background: var(--sable); padding-block: var(--section); }
+.aroma-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.gouttes { position: relative; display: grid; gap: 18px; padding-left: 40px; --plein: 0; }
+.gouttes-ligne { position: absolute; left: 12px; top: 0; bottom: 0; width: 2px; background: var(--accent); transform-origin: 50% 0; }
+html.js:not(.secours):not([data-arrivee="retour"]) .gouttes-ligne { transform: scaleY(0); }
+.etape { position: relative; display: grid; grid-template-columns: 7rem auto 1fr; align-items: center; gap: 16px; padding: 16px 20px; border-radius: var(--rayon); background: var(--lin); }
+.etape::before { content: ''; position: absolute; left: -35px; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%; background: var(--lin); box-shadow: inset 0 0 0 2px var(--accent), inset 0 0 0 calc(var(--plein) * 6px) var(--accent); }
+.etape-num { font-family: var(--police-titres); font-size: 1.35rem; }
+.etape-gouttes { display: flex; gap: 8px; }
+.goutte { width: 22px; height: auto; fill: #c98a3c; }
+.etape-huiles { color: var(--texte-doux); font-weight: 600; text-align: right; }
+.tete32 { margin: 0; display: grid; justify-items: center; gap: 8px; padding: clamp(20px, 3vw, 40px); border-radius: var(--rayon); background: var(--foret); color: var(--lin); }
+.tete32 svg { width: min(100%, 360px); height: auto; overflow: visible; }
+.tete-contour { fill: none; stroke: var(--abricot); stroke-width: 2.2; stroke-dasharray: 1; }
+.tete32 .point { fill: var(--abricot); }
+.tete32 figcaption { font-family: var(--police-titres); font-size: 1.7rem; color: var(--abricot); }
+.tete32 figcaption strong { font-weight: 400; }
+.cartes-soins { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); }
+.carte-soin { display: flex; flex-direction: column; padding: clamp(22px, 2.6vw, 32px); border-radius: var(--rayon); background: var(--sable); }
+.carte-soin h3 { margin-bottom: .4em; }
+.carte-soin > p:not(.badge) { flex: 1; }
+.carte-soin .fiche-prix { margin-bottom: 10px; gap: 8px 20px; }
+.carte-soin .fiche-prix dd { font-size: 1.35rem; }
+.badge { align-self: flex-start; margin: 0 0 14px; padding: 4px 12px; border-radius: 999px; background: var(--foret); color: var(--lin); font-size: .8125rem; font-weight: 600; }
+
+/* Forfait à composer. */
+.forfait { background: var(--foret); color: var(--lin); padding-block: var(--section); }
+.forfait .surtitre { color: var(--abricot); }
+.forfait h2 em { color: var(--abricot); }
+.forfait .tete-section p:not(.surtitre) { color: rgba(244, 239, 230, .88); }
+.forfait-grille { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.forfait-tarif { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 16px; padding: 0; border: 0; }
+.forfait-tarif legend { width: 100%; margin-bottom: 6px; font-weight: 600; }
+.forfait-tarif label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.forfait-tarif input { width: 20px; height: 20px; accent-color: var(--abricot); }
+.forfait-liste { list-style: none; margin: 0; padding: 0; }
+.forfait-ligne { display: grid; grid-template-columns: minmax(0, 1fr) 5rem auto; align-items: center; gap: 12px; padding-block: 10px; border-bottom: 1px solid rgba(244, 239, 230, .16); }
+.fl-nom { font-family: var(--police-titres); font-size: 1.25rem; line-height: 1.2; }
+.fl-duree { display: block; font-family: var(--police-texte); font-size: .875rem; color: rgba(244, 239, 230, .76); }
+.fl-prix { text-align: right; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.fl-pas { display: inline-flex; align-items: center; gap: 6px; }
+.fl-pas button { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid rgba(244, 239, 230, .5); background: transparent; color: var(--lin); font-size: 1.3rem; line-height: 1; transition: background-color .2s, border-color .2s; }
+.fl-pas button:hover:not([disabled]) { background: rgba(244, 239, 230, .12); border-color: var(--lin); }
+.fl-pas button[disabled] { opacity: .35; cursor: default; }
+.fl-pas output { min-width: 2ch; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
+.forfait-total { position: sticky; top: calc(var(--entete-h) + 24px); padding: clamp(22px, 2.4vw, 32px); border-radius: var(--rayon); background: var(--lin); color: var(--texte); }
+.ft-jauge { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; height: 8px; margin-bottom: 14px; }
+.ft-jauge i { border-radius: 4px; background: var(--sable); }
+.ft-jauge span { position: absolute; inset: 0; border-radius: 4px; background: var(--accent); transform-origin: 0 50%; transform: scaleX(0); transition: transform .45s var(--courbe); z-index: 1; }
+.ft-nombre { margin: 0 0 10px; font-weight: 600; }
+.ft-nombre strong { font-family: var(--police-titres); font-weight: 400; font-size: 1.8rem; font-variant-numeric: tabular-nums; }
+.ft-montants { margin: 0 0 12px; display: grid; gap: 4px; }
+.ft-montants div { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding-block: 6px; border-bottom: 1px solid var(--ligne); }
+.ft-montants dt { color: var(--texte-doux); }
+.ft-montants dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ft-avec dd { font-family: var(--police-titres); font-weight: 400; font-size: 1.9rem; color: var(--accent); }
+.ft-eco dd { color: #2f6b3a; }
+.ft-etat { margin: 0; font-weight: 600; min-height: 3em; }
+.forfait-atteint .ft-etat { color: #2f6b3a; }
+.forfait-bas { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: 28px; }
+.forfait-bas p { margin: 0; max-width: 46em; color: rgba(244, 239, 230, .82); }
+.forfait .texte-doux { color: rgba(244, 239, 230, .82); }
+.pratique-grille { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); }
+.pratique-carte { padding: 24px; border-radius: var(--rayon); background: var(--sable); }
+.pratique-carte svg { width: 60px; height: 60px; color: var(--accent); margin-bottom: 12px; }
+.pratique-carte h3 { font-size: 1.45rem; }
+.pratique-carte p { margin: 0; }
+
+/* Pieds & beauté : grand titre puis bandeau. */
+.ouv-bandeau { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; padding-top: calc(var(--entete-h) + clamp(24px, 5vh, 56px)); }
+html:not(.js) .ouv-bandeau { min-height: calc(100svh - 120px); }
+.ouv-bandeau-tete { text-align: center; display: grid; justify-items: center; padding-bottom: clamp(20px, 4vh, 40px); }
+.ouv-bandeau .ouv-titre { font-size: clamp(2.6rem, min(6vw, 9vh), 6rem); max-width: 14em; }
+.ouv-bandeau .ouv-intro { max-width: 36em; margin-inline: auto; }
+.ouv-bandeau .ouv-actions { justify-content: center; }
+.pastille-prix { display: inline-flex; align-items: center; gap: .4em; min-height: 44px; padding: 0 16px; border-radius: 999px; background: var(--sable); font-weight: 600; }
+.pastille-prix strong { color: var(--accent); }
+.bandeau { position: relative; flex: 1 1 auto; min-height: 220px; margin-inline: var(--gouttiere); margin-bottom: var(--gouttiere); }
+.bandeau-media { position: absolute; inset: 0; }
+.pedicure { position: relative; padding-block: var(--section); }
+.pedicure-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.liste-prix { list-style: none; margin: 0 0 20px; padding: 0; }
+.liste-prix li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--ligne); }
+.liste-prix li > span:first-child { font-family: var(--police-titres); font-size: 1.25rem; }
+.lp-duree { margin-left: .6em; font-family: var(--police-texte); font-size: .9rem; color: var(--texte-doux); }
+.liste-prix [data-prix] { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.options-titre { margin: 8px 0 10px; font-weight: 600; }
+.puces { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 20px; padding: 0; }
+.puces li { padding: 8px 14px; border-radius: 999px; background: var(--sable); }
+.pedicure-photos { position: relative; padding: 0 0 18% 12%; }
+.pp-1 { aspect-ratio: 4 / 3; }
+.pp-2 { position: absolute; left: 0; bottom: 0; width: 48%; aspect-ratio: 4 / 3; box-shadow: 0 0 0 8px var(--lin); }
+.empreintes--page { position: absolute; left: 0; right: 0; bottom: 8px; height: 110px; width: 100%; opacity: .6; }
+.epilation { background: var(--sable); padding-block: var(--section); }
+.epil-grille { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.epil-media { aspect-ratio: 4 / 3; }
+.ingredients { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 16px 0 0; padding: 0; }
+.ingredients li { display: grid; justify-items: center; gap: 6px; padding: 16px 8px; border-radius: var(--rayon); background: var(--lin); font-weight: 600; }
+.ingredients svg { width: 40px; height: 40px; color: var(--accent); }
+.onglets { margin: 8px 0 18px; }
+.onglets-liste { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--lin); margin-bottom: 8px; }
+.onglets-liste button { min-height: 44px; min-width: 88px; padding: 0 20px; border: 0; border-radius: 999px; background: transparent; font-weight: 600; }
+.onglets-liste button[aria-selected="true"] { background: var(--foret); color: var(--lin); }
+html:not(.js) [role="tabpanel"] + [role="tabpanel"] { margin-top: 12px; }
+
+/* Sandra & le cabanon. */
+.ouv-nom { display: flex; align-items: center; min-height: 100vh; min-height: 100svh; padding-top: calc(var(--entete-h) + 24px); padding-bottom: calc(var(--barres-h) + 32px); }
+html:not(.js) .ouv-nom { min-height: calc(100svh - 120px); }
+.ouv-nom-grille { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.ouv-titre--geant { font-size: clamp(3.4rem, min(10vw, 15vh), 10rem); line-height: .96; margin-bottom: .3em; }
+.ouv-titre--geant em { color: var(--accent); }
+.ouv-nom .ouv-bas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.ouv-nom .ouv-actions { margin: 0; }
+.ouv-portrait-cadre { position: relative; padding: 6%; }
+.ouv-portrait { aspect-ratio: 1; border-radius: 50%; }
+.ouv-portrait-anneau { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--accent); }
+.parcours { padding-block: var(--section); }
+.frise { position: relative; max-width: 820px; }
+.frise-trait { position: absolute; left: 11px; top: 8px; bottom: 8px; width: 4px; height: calc(100% - 16px); color: var(--abricot); }
+.frise-liste { list-style: none; margin: 0; padding: 0 0 0 52px; display: grid; gap: 28px; }
+.frise-liste li { position: relative; }
+.frise-point { position: absolute; left: -48px; top: .35em; width: 18px; height: 18px; border-radius: 50%; background: var(--lin); box-shadow: inset 0 0 0 4px var(--accent); }
+.frise-liste h3 { margin-bottom: .2em; }
+.frise-liste p { margin: 0; color: var(--texte-doux); }
+.lieu { position: relative; overflow: hidden; background: var(--foret); color: var(--lin); padding-block: var(--section); }
+.lieu .surtitre { color: var(--abricot); }
+.lieu h2 em { color: var(--abricot); }
+.lieu-grille { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.lieu-texte p:not(.surtitre) { color: rgba(244, 239, 230, .9); }
+.lieu-photos { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); grid-template-rows: auto auto; gap: 16px; }
+.lp-1 { grid-row: 1 / 3; aspect-ratio: 3 / 4; }
+.lp-2, .lp-3 { aspect-ratio: 1; }
+.feuillage--lieu { z-index: 1; }
+.feuillage--lieu span { background: #0b140e; opacity: .35; }
+.ailleurs, .huiles { padding-block: var(--section) 0; }
+.ailleurs-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); }
+.ailleurs-liste li { padding: 24px; border-radius: var(--rayon); background: var(--sable); }
+.ailleurs-liste svg { width: 60px; height: 60px; color: var(--accent); margin-bottom: 10px; }
+.ailleurs-liste h3 { font-size: 1.45rem; }
+.ailleurs-liste p { margin: 0; }
+.huiles { padding-bottom: var(--section); }
+.huiles-grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 40px); }
+.huile-carte h3 { margin-top: 18px; }
+.huile-media { aspect-ratio: 16 / 10; }
+.huile-dessin { display: grid; place-items: center; border-radius: var(--rayon); background: #e3ead9; color: #3f7a35; }
+.huile-dessin svg { width: 46%; height: auto; }
+.devise-bande { position: relative; overflow: hidden; background: var(--sable); padding-block: clamp(80px, 11vw, 150px); text-align: center; }
+.devise-logo { position: absolute; left: 50%; top: 50%; width: min(560px, 80vw); translate: -50% -50%; opacity: .1; overflow: hidden; }
+.devise-logo img { width: 100%; height: auto; filter: brightness(.2); }
+.devise-grande { position: relative; margin: 0 auto; max-width: 22ch; font-family: var(--police-titres); font-style: italic; font-size: clamp(2rem, 1.3rem + 3vw, 3.9rem); line-height: 1.15; color: var(--foret); }
+.devise-grande p { margin: 0; }
+
+/* Contact : le numéro en très grand. */
+.ouv-numero { position: relative; overflow: hidden; display: flex; align-items: center; min-height: 100vh; min-height: 100svh; background: var(--foret); color: var(--lin); padding-top: calc(var(--entete-h) + 24px); padding-bottom: calc(var(--barres-h) + 32px); }
+html:not(.js) .ouv-numero { min-height: calc(100svh - 120px); }
+.ouv-numero-contenu { position: relative; z-index: 2; }
+.ouv-numero .surtitre { color: var(--abricot); }
+.ouv-numero .ouv-titre { font-size: clamp(2.4rem, min(4.6vw, 8vh), 4.6rem); }
+.numero-bloc { display: grid; gap: 4px; margin: 0 0 .5em; }
+.numero-label { font-size: .8125rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: rgba(244, 239, 230, .8); }
+.numero-geant { justify-self: start; font-family: var(--police-titres); font-size: clamp(3rem, min(10.5vw, 17vh), 10.5rem); line-height: 1; color: var(--abricot); text-decoration: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.numero-geant:hover { color: var(--lin); }
+.ouv-numero .ouv-bas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-bottom: 1.2em; }
+.ouv-numero .ouv-intro { color: rgba(244, 239, 230, .88); margin: 0; }
+.feuillage--numero span { background: #0b140e; opacity: .4; }
+.ouv-onde--numero { left: auto; right: 12%; top: 30%; width: 260px; height: 260px; border-color: rgba(227, 162, 122, .6); }
+.horaires { padding-block: var(--section); }
+.semaine { position: relative; margin-bottom: 20px; }
+.semaine-echelle { position: relative; height: 22px; margin-left: calc(9rem + 16px); margin-right: calc(15rem + 16px); font-size: .8125rem; color: var(--texte-doux); }
+.semaine-echelle span { position: absolute; left: var(--x); transform: translateX(-50%); white-space: nowrap; }
+.semaine-liste { list-style: none; margin: 0; padding: 0; }
+.jour { display: grid; grid-template-columns: 9rem minmax(0, 1fr) 15rem; gap: 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--ligne); }
+.jour-nom { font-family: var(--police-titres); font-size: 1.3rem; }
+.jour-auj { display: none; margin-left: .5em; padding: 2px 8px; border-radius: 999px; background: var(--accent); color: #fff; font-family: var(--police-texte); font-size: .75rem; font-weight: 600; vertical-align: .2em; }
+.jour[data-aujourdhui] .jour-auj { display: inline-block; }
+.jour[data-aujourdhui] { background: linear-gradient(90deg, color-mix(in srgb, var(--abricot) 22%, transparent), transparent); }
+.jour-barre { position: relative; height: 14px; border-radius: 7px; background: var(--sable); }
+.jour-barre i { position: absolute; top: 0; bottom: 0; left: var(--a); width: var(--l); border-radius: 7px; background: var(--foret); }
+.jour-barre i.incertain { background: repeating-linear-gradient(45deg, var(--foret) 0 6px, #4d6a58 6px 12px); }
+.jour-heures { font-weight: 600; text-align: right; }
+.jour-note { display: block; font-weight: 400; font-size: .875rem; color: var(--texte-doux); }
+.rdv { background: var(--sable); padding-block: var(--section); }
+.rdv-grille { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.rdv-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.rdv-dessin { width: min(320px, 80%); height: auto; color: var(--accent); margin-top: 24px; }
+.formulaire { padding: clamp(24px, 3vw, 40px); border-radius: var(--rayon); background: var(--lin); }
+.formulaire h3 { margin-bottom: .8em; }
+.champ-duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 16px; }
+.champ input, .champ select, .champ textarea { width: 100%; background: #fff; }
+.acces { padding-block: var(--section); }
+.acces-grille { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.acces-adresse { font-size: 1.15rem; }
+.acces-media { aspect-ratio: 4 / 5; }
+.carte-lac { margin: 24px 0 0; }
+.carte-lac svg { width: 100%; height: auto; overflow: visible; }
+.lac-eau { fill: #cfdcd6; }
+.rive-trait { fill: none; stroke: var(--foret); stroke-width: 2.4; stroke-dasharray: 1; }
+.rive-trait--nord { stroke: #7c958a; stroke-width: 1.4; }
+.carte-lac-nom { font-family: var(--police-titres); font-style: italic; font-size: 22px; fill: #3d5a4c; }
+.ville circle { fill: var(--foret); }
+.ville text, .epingle text { font: 600 17px var(--police-texte); fill: var(--texte); }
+.epingle path { fill: var(--accent); }
+.epingle-centre { fill: var(--lin); }
+
+/* 404. */
+.ouv-404 { position: relative; overflow: hidden; display: flex; align-items: center; min-height: 100vh; min-height: 100svh; background-color: var(--foret); color: var(--lin); padding-top: var(--entete-h); }
+.ouv-404 .ouv-media::after { background: linear-gradient(90deg, rgba(25, 40, 31, .88) 0%, rgba(25, 40, 31, .6) 45%, rgba(25, 40, 31, .1) 80%); }
+.ouv-404 .ouv-titre { font-size: clamp(2.6rem, min(6vw, 10vh), 6rem); }
+
+@media (max-width: 1024px) {
+  .cartes-soins { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .pratique-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .forfait-grille { grid-template-columns: minmax(0, 1fr); }
+  .forfait-total { position: sticky; top: auto; bottom: calc(var(--barres-h) + 10px); z-index: 5; display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; align-items: center; padding: 14px 18px; box-shadow: 0 -10px 30px rgba(0, 0, 0, .25); }
+  .ft-jauge { grid-column: 1 / -1; margin-bottom: 4px; }
+  .ft-nombre { margin: 0; }
+  .ft-montants { margin: 0; grid-template-columns: repeat(3, auto); justify-content: end; gap: 0 14px; }
+  .ft-montants div { display: grid; border: 0; padding: 0; justify-items: end; }
+  .ft-montants dt { font-size: .8125rem; }
+  .ft-avec dd { font-size: 1.3rem; }
+  .ft-etat { grid-column: 1 / -1; min-height: 0; font-size: .9rem; }
+  .jour { grid-template-columns: 7rem minmax(0, 1fr) 12rem; }
+  .semaine-echelle { margin-left: calc(7rem + 16px); margin-right: calc(12rem + 16px); }
+}
+@media (max-width: 760px) {
+  .ouv-scindee { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .ouv-scindee-texte { padding: 24px var(--gouttiere) 28px; }
+  .ouv-scindee .ouv-titre { font-size: clamp(2.3rem, 10vw, 3.2rem); }
+  .ouv-prix strong { font-size: 4.2rem; }
+  .ouv-scindee-visuel { min-height: 0; height: 42svh; }
+  .ouv-scindee-media { border-radius: 0; }
+  .soin-grand, .aroma-grille, .pedicure-grille, .epil-grille, .lieu-grille, .rdv-grille, .acces-grille, .ouv-nom-grille { grid-template-columns: minmax(0, 1fr); }
+  .soin-grand > .soin-texte { order: -1; }
+  .soin-grand--inverse > .media { order: 0; }
+  .soin-media { aspect-ratio: 4 / 3; }
+  .tete32 { order: 0; }
+  .etape { grid-template-columns: auto auto 1fr; padding: 12px 14px; }
+  .cartes-soins, .pratique-grille, .ailleurs-liste, .huiles-grille { grid-template-columns: minmax(0, 1fr); }
+  .forfait-ligne { grid-template-columns: minmax(0, 1fr) auto; }
+  .fl-prix { grid-column: 1; grid-row: 2; text-align: left; }
+  .fl-pas { grid-column: 2; grid-row: 1 / 3; }
+  .forfait-total { grid-template-columns: minmax(0, 1fr); }
+  .ft-montants { justify-content: start; grid-template-columns: repeat(3, auto); }
+  .ft-montants div { justify-items: start; }
+  .ouv-bandeau { min-height: 0; }
+  .ouv-bandeau-tete { text-align: left; justify-items: start; }
+  .ouv-bandeau .ouv-titre { font-size: clamp(2.3rem, 10vw, 3.2rem); }
+  .ouv-bandeau .ouv-actions { justify-content: flex-start; }
+  .bandeau { flex: none; height: 46svh; margin: 0; }
+  .bandeau-media { border-radius: 0; }
+  .pedicure-photos { padding: 0 0 22% 10%; }
+  .ingredients li { padding: 12px 4px; font-size: .9rem; }
+  .ouv-nom { align-items: flex-start; }
+  .ouv-titre--geant { font-size: clamp(3rem, 15vw, 4.4rem); }
+  .ouv-portrait-cadre { order: -1; width: min(240px, 62vw); margin-inline: auto; padding: 5%; }
+  .lieu-photos { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .lp-1 { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 4 / 3; }
+  .numero-geant { font-size: clamp(2.6rem, 13vw, 4rem); }
+  .ouv-numero .ouv-titre { font-size: clamp(2.2rem, 10vw, 3rem); }
+  .semaine-echelle { display: none; }
+  .jour { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; }
+  .jour-barre { grid-column: 1 / -1; grid-row: 2; }
+  .jour-heures { font-size: .95rem; }
+  .champ-duo { grid-template-columns: minmax(0, 1fr); }
+  .acces-media { aspect-ratio: 4 / 3; }
+}
+@media (max-height: 820px) and (min-width: 761px) {
+  .ouv-scindee .ouv-titre { font-size: clamp(2.4rem, min(4.6vw, 8.4vh), 4.6rem); }
+  .ouv-prix strong { font-size: clamp(3.4rem, 12vh, 6rem); }
+  .ouv-bandeau .ouv-titre { font-size: clamp(2.4rem, min(5vw, 8.4vh), 4.8rem); }
+  .ouv-titre--geant { font-size: clamp(3rem, min(8.5vw, 14vh), 8rem); }
+  .numero-geant { font-size: clamp(3rem, min(9vw, 15vh), 8rem); }
+}
+@media (max-height: 500px) {
+  .ouv-scindee-texte, .ouv-bandeau-tete { padding-block: 10px; }
+  .ouv-scindee .ouv-titre, .ouv-bandeau .ouv-titre, .ouv-numero .ouv-titre { font-size: clamp(1.8rem, 8vh, 2.4rem); }
+  .ouv-prix strong { font-size: 3rem; }
+  .ouv-prix-des { font-size: 1.2rem; }
+  .ouv-titre--geant { font-size: clamp(2.2rem, 13vh, 3.4rem); }
+  .numero-geant { font-size: clamp(2.2rem, 14vh, 3.6rem); }
+  .ouv .surtitre[data-anime="gsap"] { display: none; }
+  .bandeau { min-height: 120px; }
+  .ouv-portrait-cadre { width: 34vh; }
+}
+@media (max-height: 500px) and (min-width: 761px) {
+  .ouv-nom-grille { grid-template-columns: minmax(0, 1.4fr) minmax(0, .6fr); }
+}
+
+/* Retouches après captures. */
+.rose-media .mention-ia, .pp-1 .media-legende { top: 8px; bottom: auto; }
+.pp-1 .media-legende { left: auto; right: 10px; }
+.ouv-numero-grille { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.ouv-numero-media { aspect-ratio: 4 / 5; max-height: calc(100svh - var(--entete-h) - 80px); justify-self: end; width: 100%; }
+.acces-grille { align-items: center; }
+.carte-lac { margin: 0; padding: clamp(16px, 2vw, 28px); border-radius: var(--rayon); background: var(--sable); }
+.parcours { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.parcours-tete { position: sticky; top: calc(var(--entete-h) + 32px); }
+@media (max-width: 760px) {
+  .ouv-numero-grille { grid-template-columns: minmax(0, 1fr); }
+  .ouv-numero-media { aspect-ratio: 16 / 10; max-height: none; }
+  .parcours { grid-template-columns: minmax(0, 1fr); }
+  .parcours-tete { position: static; }
+}
+@media (max-height: 820px) and (min-width: 761px) { .ouv-numero-media { aspect-ratio: 3 / 4; } }
+@media (max-height: 500px) { .ouv-numero-media { display: none; } }
+
+/* Corrections de l'audit rapide. */
+.mention-ia { font-size: 13px; }
+.sandra-media { max-width: 380px; justify-self: center; width: 100%; }
+.ouv-portrait-cadre { overflow: hidden; overflow: clip; }
+.pastille-prix { background: transparent; box-shadow: inset 0 0 0 1.5px var(--ligne); }
+.sommaire-soins { position: static; }
+.sommaire-soins ul { flex-wrap: wrap; overflow: visible; }
+.aromatouch { background: var(--foret); color: var(--lin); }
+.aromatouch .surtitre, .aromatouch h2 em { color: var(--abricot); }
+.aromatouch .texte-doux, .aromatouch .soin-texte p:not(.surtitre) { color: rgba(244, 239, 230, .88); }
+.aromatouch .fiche-prix { border-color: rgba(244, 239, 230, .2); }
+.aromatouch .fiche-prix dt { color: rgba(244, 239, 230, .76); }
+.aromatouch .etape { background: rgba(244, 239, 230, .08); box-shadow: inset 0 0 0 1px rgba(244, 239, 230, .16); }
+.aromatouch .etape::before { background: var(--foret); box-shadow: inset 0 0 0 2px var(--abricot), inset 0 0 0 calc(var(--plein) * 6px) var(--abricot); }
+.aromatouch .gouttes-ligne { background: var(--abricot); }
+.aromatouch .etape-huiles { color: rgba(244, 239, 230, .8); }
+.aromatouch .goutte { fill: #e0a35b; }
+.epilation, .rdv, .devise-bande { background: var(--lin); }
+.epilation { border-top: 1px solid var(--ligne); }
+.ingredients li, .onglets-liste { background: var(--sable); }
+.formulaire { background: var(--sable); }
+.champ input, .champ select, .champ textarea { background: #fff; }
+.numero-geant { min-height: 44px; display: inline-flex; align-items: center; }
+@media (max-width: 760px) {
+  .t-nom { min-height: 44px; }
+  .sandra-media { max-width: 250px; }
+}
+@media (max-width: 760px) and (max-height: 700px) {
+  .ouv .ouv-intro, .ouv .surtitre[data-anime="gsap"] { display: none; }
+  .ouv-accueil .ouv-titre { font-size: clamp(2rem, 9.4vw, 2.6rem); }
+  .ouv-actions .bouton { min-height: 44px; padding: .55em 1em; }
+  .ouv-portrait-cadre { width: min(200px, 30svh); }
+  .ouv-titre--geant { font-size: clamp(2.6rem, 13vw, 3.4rem); }
+}
+[data-barre-fixe] .bouton { white-space: nowrap; padding-inline: .8em; }
+
+/* Aperçus flous des images d'ouverture : jamais de case vide au retour arrière ou avant. */
+.ouv-scindee-media { background: url(data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABQBQCdASoYAB4APtFWo0uoJKMhsAgBABoJYgCsAB+D7Duig1WymRXcqCFDt5DHOAvymYAA/TcjlesY6D3wb6I4jYblJkQT53zktK1+Ex6fMLZ6qeGv11YFWHfFOnRs38xxSooRsB+5uOLT1mkPBXbRScrRA7mcvL7jIXma0XkGC1MX9HA7gUn4yfM11xWFgTRg58SDk3uaTNuCSQR0/uR02Ij6u8sEcTDctcON2e6CdVQXmTof0LhbZMZa6UxzFX20HhPpsIUCWJgjjWFwaOEEWC19ieajP33z03noq8XibtfJ6J7hTBfAfAAAAA==) center / cover; }
+.ouv-accueil .ouv-media { background: url(data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJQBOl6gA5T4/jj/BXuMzLVdoAAP6pjSBonZoM/khxHj9jKMPtrhLZzJC+Xq+D6+avo1Re8gHuxX5HwMY3tIciLBDjUTisgLRsRym3M7DkubcmvmnB9D7MF6KJMV/8VAAAAA==) center / cover; }
+.bandeau-media { background: url(data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoYAAoAPtFWpUwoJKOiMAgBABoJZACdMoACtZy7v778TI2rgAD2l18xgVqJMeM2bz5wxrZ7JFFTAdbpYJVlap0W6uo/TAik+6InZHV71rjeZ7qxwxBkxDb6FRYkmrfn233ws6Iap1fAAA==) center / cover; }
+.ouv-portrait { background: url(data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBQCdASoYAB4APslQnUunpKKhsAwA8BkJQBdgAz4ZSGrrVQkm3f1fpzAnSQGsFoX6SvHHgAD3JxIYADhwAT9vfsnS3bfjg9fLi/W1iSr70xYItB/YnVEdJhWRJ1o1os5In62OPE/mtXLvGMa12cFo3ZAXJ+ttb9lFla11ES+b3AsoYAt+J92JynKNiqKeDLu7Y3+LSz/4/162+oFPJWWNl/EAqtAA) center / cover; }
+.ouv-numero-media { background: url(data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBQCdASoYAB4APtFUoUuoJKMhsAgBABoJQBajXkBoGEGu7F7Z3tc8MJLy6eXhsBv8JN/dqQAA/u6RCQlXK492HPfkkg797zscWe7erQgyHJuJlOgDlbQFfhYo8mOdwVWzAFNgAxZtVla5A4GLy/2JRGciQ/7v4pkcn+yx2WNIuZONAHZSd4NMp3ato/ojkycRajqrW8HQQh6v2y76AAAA) center / cover; }
+.ouv-404 .ouv-media { background: url(data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAA4APtFWo0uoJKMhsAgBABoJYwAAXAovddH5uMRacgAA/vHUhjMHF2jNYYa+44j8JQyRcrRIRmGwJi9oqOXCespitArYwuJsDqDRA0TUeGIIqvEWspE63E/lQAAA) center / cover; }
+@media (max-width: 760px) and (orientation: portrait) {
+  .ouv-accueil .ouv-media { background-image: url(data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADwBgCdASoYACsAPtFYpkwoJSOiKqwBABoJYwC+e8fB+S7uPo0HnFNvetQGC65sLN+5fkTp+S1Y4k1cV1cygBDQAP6oJ+mSs/aq7e3uiYwMQDpF1O4u0lAtTpN/IzZ7TtNVvAQ4Ak1Q5ZkJZ9qW8kHd12B4Cs8ubv+eXqZQkdhgEuTSDe9p/oqUt734RFgZ8OxT9Rb2c0J2eAu5VZo0ewxAEPYrfecdCbYmzTB+naNv+ZdSdzQ9fOOb7ZliiZyaA2HzYXETZRRMu1/XFoAAAA==); }
+  .bandeau-media { background-image: url(data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABQBQCdASoYAB4APslQnkunpKKhsAwA8BkJQBftZDA0KZxajHApoR6wpi/lsumnCOqpMAAA/feWWRzavPgLhNi0eX/Sen7WBgHaWyGYZhZkTX8pgwKhmuT4wjgx6MCc09RlUGGQwQWSQ+2s23sBzHZZ7A9hlSR6tUkbW8NdYXrGOIYyxn7OSXQN7jTV/Xw5HlNRrqulYe+pzqrpweExW57JrUShK4GOq0ayALnxZAAAAA==); }
+}
+/* Passe des formats : textes posés sur les photos. */
+.ouv-accueil .statut--clair { background: rgba(22, 36, 28, .8); }
+.ouv-404 .ouv-media::after { background: linear-gradient(90deg, rgba(25, 40, 31, .94) 0%, rgba(25, 40, 31, .78) 48%, rgba(25, 40, 31, .2) 82%); }
+@media (max-width: 760px) {
+  .ouv-404 { align-items: flex-start; padding-top: calc(var(--entete-h) + 32px); }
+  .ouv-404 .ouv-media::after { background: linear-gradient(180deg, rgba(25, 40, 31, .94) 0%, rgba(25, 40, 31, .82) 50%, rgba(25, 40, 31, .3) 80%); }
+}
