@@ -32,6 +32,17 @@
       "reserver": "Prendre rendez-vous",
       "appeler": "Appeler le 078 403 47 70",
       "horaires": "Les horaires"
+    },
+    "tiroir": {
+      "sur": "Rendez-vous",
+      "titre": "Prendre rendez-vous",
+      "fermer": "Fermer",
+      "enLigne": "Réserver en ligne",
+      "enLigneTexte": "Choisissez le soin et l'heure, jour et nuit",
+      "appeler": "Appeler Sandra",
+      "message": "Laisser un message",
+      "messageTexte": "Sandra vous rappelle",
+      "note": "Paiement sur place, en espèces ou par Twint."
     }
   },
   "pages": {
@@ -110,16 +121,20 @@
       "lac": "Lac de Neuchâtel"
     },
     "rose": {
-      "sur": "Le massage signature",
+      "sur": "Votre boussole intérieure",
       "titre": "Retrouver sa",
       "titreMot": "boussole intérieure.",
       "texte2": "Il a été créé à quatre, en réunissant les savoirs et les gestes de chacun : comme les quatre points cardinaux d'une rose des vents.",
-      "reserver": "Réserver ce massage",
+      "reserver": "Réserver ce soin",
       "nord": "N",
       "est": "E",
       "sud": "S",
       "ouest": "O",
-      "alt": "Dos d'une personne allongée sous un drap de lin, lumière de feuillage"
+      "alt": "Dos d'une personne allongée sous un drap de lin, lumière de feuillage",
+      "consigne": "Tournez l'aiguille de la rose, ou touchez une envie : elle vous indique un soin.",
+      "envies": "Choisir une envie",
+      "tournez": "Tournez-moi",
+      "tous": "Tous les soins"
     },
     "tarifs": {
       "sur": "Les prix",
@@ -187,7 +202,8 @@
     "massages": {
       "sur": "Massages & huiles",
       "titre": "Trois massages,",
-      "titreMot": "un même soin du détail."
+      "titreMot": "un même soin du détail.",
+      "plus": "En savoir plus"
     },
     "aromatouch": {
       "sur": "Aromatouch",
@@ -203,7 +219,8 @@
       "titreMot": "par le toucher.",
       "points": "32 points",
       "pointsTexte": "Le toucher de l'Access Bars se pose sur 32 points de la tête, sans huile, tout habillé.",
-      "habille": "Habillé"
+      "habille": "Habillé",
+      "autres": "Trois autres soins, tout habillé"
     },
     "forfait": {
       "sur": "Forfait à la carte",
@@ -225,7 +242,9 @@
       "vide": "Ajoutez des séances avec les boutons +.",
       "conditions": "Validité : 3 mois après l'achat. Non remboursable, non cumulable avec d'autres offres. La carte peut servir à plusieurs personnes annoncées par le titulaire.",
       "reserver": "En parler à Sandra",
-      "illustratif": "Calcul indicatif d'après la carte des forfaits."
+      "illustratif": "Calcul indicatif d'après la carte des forfaits.",
+      "carte": "Carte forfait",
+      "sceau": "−10.– par soin"
     },
     "pratique": {
       "sur": "Bon à savoir",

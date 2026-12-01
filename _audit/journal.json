@@ -100,6 +100,77 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Construction commencée avec des visuels provisoires pendant la génération Grok ; images Grok reçues à 17 h 08. Les audits (environ 40 min de calcul) ont tourné pendant les corrections."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "soins",
+        "pieds-beaute",
+        "sandra-cabanon",
+        "contact",
+        "tiroir Rendez-vous commun"
+      ],
+      "etapes": [
+        {
+          "etape": "audit d expérience (document)",
+          "budget": 20,
+          "debut": "2026-12-01T18:05:00+01:00",
+          "fin": "2026-12-01T18:30:00+01:00"
+        },
+        {
+          "etape": "plans v2 et document Grok v2",
+          "budget": 10,
+          "debut": "2026-12-01T18:32:00+01:00",
+          "fin": "2026-12-01T18:40:00+01:00"
+        },
+        {
+          "etape": "construction v2 : tiroir, boussole, soins, forfait",
+          "budget": 40,
+          "debut": "2026-12-01T18:40:00+01:00",
+          "fin": "2026-12-01T19:05:00+01:00"
+        },
+        {
+          "etape": "audit, regard neuf et corrections",
+          "budget": 20,
+          "debut": "2026-12-01T18:42:00+01:00",
+          "fin": "2026-12-01T19:16:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T19:16:00+01:00",
+          "fin": "2026-12-01T19:22:00+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "choix du périmètre v2",
+          "debut": "2026-12-01T18:30:00+01:00",
+          "fin": "2026-12-01T18:32:00+01:00"
+        },
+        {
+          "pour": "images Grok v2 (livraison faite sans elles, mise à jour séparée)",
+          "debut": "2026-12-01T18:40:00+01:00",
+          "fin": ""
+        }
+      ],
+      "allersRetours": 1,
+      "modules": [],
+      "audit": {
+        "niveau": "standard, puis rapide ciblé sur / et /soins",
+        "echecsPremierPassage": 1,
+        "relances": 1,
+        "corrections": [
+          "indice Tournez-moi qui chevauchait la lettre S de la rose",
+          "second bouton Rendez-vous sans effet quand le tiroir est déjà ouvert",
+          "boussole remise dans l ordre sur téléphone : consigne, rose, envies, proposition"
+        ]
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": "À regarder expliqués : rechargement au milieu de /soins (l audit a déplié « En savoir plus » avant de recharger), retour avant /soins (déjà en v1, décodage de l image d ouverture), tampons du forfait qui réagissent au clic et non au défilement. Les 7 images Grok v2 sont attendues ; les anciennes restent en place."
     }
   ]
 }

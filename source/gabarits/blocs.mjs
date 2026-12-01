@@ -47,7 +47,7 @@ export function appelFinal(c, { image, alt = '', id = 'rendez-vous-fin' } = {}) 
     <p class="appel-texte" data-anime>${c.t('commun.fin.texte')}</p>
     ${statut(c, 'statut--clair', false)}
     <p class="appel-actions" data-anime>
-      ${c.lien('contact', { ancre: 'rendez-vous', classe: 'bouton bouton--clair', texte: c.t('commun.fin.reserver'), attrs: 'data-survol="magnetique"' })}
+      ${rdv(c, { classe: 'bouton bouton--clair', texte: c.t('commun.fin.reserver'), attrs: 'data-survol="magnetique"' })}
       <a class="bouton bouton--contour" href="tel:${ct.telephoneLien}" data-survol="magnetique">${c.t('commun.fin.appeler')}</a>
     </p>
   </div>
@@ -55,3 +55,35 @@ export function appelFinal(c, { image, alt = '', id = 'rendez-vous-fin' } = {}) 
 }
 
 export { html, brut };
+
+/* Bouton Rendez-vous : avec JavaScript, il ouvre le tiroir (Réserver en ligne · Appeler · Message) ;
+   sans JavaScript, le lien vers Contact prend sa place. attrs vaut pour les deux. */
+export function rdv(c, { texte, classe = 'bouton', soin = '', attrs = '' } = {}) {
+  const t = texte ?? c.t('commun.actionEntete');
+  return html`<button type="button" class="${classe} avec-js" data-tiroir-rdv${soin ? brut(` data-soin="${soin}"`) : ''}${brut(attrs ? ' ' + attrs : '')}>${t}</button>${c.lien('contact', { ancre: 'rendez-vous', params: soin ? `soin=${soin}` : '', classe: `${classe} sans-js`, texte: t, attrs })}`;
+}
+
+/* Tiroir Rendez-vous, en fin de page : les trois façons de prendre rendez-vous, en un clic. */
+export function tiroir(c) {
+  const ct = c.site.contact, s = c.donnees.soins;
+  const fiche = (x) => `${x.nom} · ${x.duree} · ${x.prix}.–`;
+  const soins = Object.fromEntries([...s.massages, ...s.energetiques, s.forfaitPieds].map((x) => [x.id, fiche(x)])
+    .concat([['pedicure', fiche(s.forfaitPieds)], ['epilation', 'Épilation à la cire orientale'], ['forfait', 'Forfait à la carte']]));
+  return html`<div class="tiroir" id="tiroir-rdv" role="dialog" aria-modal="true" aria-labelledby="tiroir-titre" hidden data-recouvrement data-soins="${brut(JSON.stringify(soins).replace(/&/g, '&amp;').replace(/"/g, '&quot;'))}">
+  <div class="tiroir-fond" data-tiroir-fermer></div>
+  <div class="tiroir-panneau">
+    <button type="button" class="tiroir-fermer" data-tiroir-fermer aria-label="${c.s('commun.tiroir.fermer')}"><span aria-hidden="true">×</span></button>
+    <img class="tiroir-logo" src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101">
+    <p class="surtitre">${c.t('commun.tiroir.sur')}</p>
+    <h2 id="tiroir-titre">${c.t('commun.tiroir.titre')}</h2>
+    <p class="tiroir-soin" data-tiroir-soin hidden></p>
+    ${statut(c, '', false)}
+    <ul class="tiroir-choix">
+      <li><a class="choix choix--principal" href="${ct.reservation}" target="_blank" rel="noopener"><span class="choix-titre">${c.t('commun.tiroir.enLigne')}</span><span class="choix-texte">${c.t('commun.tiroir.enLigneTexte')}</span><span class="visuellement-cache"> ${c.t('commun.nouvelOnglet')}</span></a></li>
+      <li><a class="choix" href="tel:${ct.telephoneLien}"><span class="choix-titre">${c.t('commun.tiroir.appeler')}</span><span class="choix-texte">${ct.telephone}</span></a></li>
+      <li><a class="choix" href="${c.url('contact', 'rendez-vous')}" data-tiroir-message data-libelle="${c.libelle('contact')}"><span class="choix-titre">${c.t('commun.tiroir.message')}</span><span class="choix-texte">${c.t('commun.tiroir.messageTexte')}</span></a></li>
+    </ul>
+    <p class="tiroir-note">${c.t('commun.tiroir.note')}</p>
+  </div>
+</div>`;
+}

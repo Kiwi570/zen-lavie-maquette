@@ -1,8 +1,8 @@
 /* Les soins : ouverture scindée (titre, « dès 50 CHF » en grand, flacons d'ambre et goutte qui tombe),
    massages, Aromatouch (gouttes), soins énergétiques (32 points), forfait à composer, bon à savoir. */
-import { html } from '../../outils/gabarit.mjs';
-import { prix, statut, appelFinal } from '../gabarits/blocs.mjs';
-import { roseSvg } from './accueil.mjs';
+import { html, brut } from '../../outils/gabarit.mjs';
+import { prix, appelFinal, rdv } from '../gabarits/blocs.mjs';
+
 
 export const page = { cle: 'soins', fichier: 'soins', imagePartage: 'grok/soins-ouverture-1024.webp' };
 
@@ -11,7 +11,7 @@ const fiche = (c, x) => html`<dl class="fiche-prix">
   <div><dt>${c.t('accueil.tarifs.colPrix')}</dt><dd data-prix>${prix(x.prix)}</dd></div>
   <div><dt>${c.t('commun.reduit')}</dt><dd data-prix>${prix(x.reduit)}</dd></div>
 </dl>`;
-const reserver = (c, x) => c.lien('contact', { ancre: 'rendez-vous', params: `soin=${x.id}`, classe: 'lien-fleche', texte: c.t('soinsPage.tete.reserver') });
+const reserver = (c, x) => rdv(c, { texte: c.t('soinsPage.tete.reserver'), soin: x.id, classe: 'bouton bouton--petit' });
 
 /* Tête de profil (Access Bars) avec 32 points répartis sur le crâne. */
 function tete32() {
@@ -43,7 +43,7 @@ export default (c) => {
     <p class="ouv-prix" data-anime="gsap" data-ouv-suite data-info-cle><span class="ouv-prix-des">${c.t('soinsPage.tete.des')}</span> <strong data-prix>${c.t('soinsPage.tete.montant')}</strong> <span class="ouv-prix-unite">${c.t('soinsPage.tete.unite')}</span></p>
     <p class="ouv-intro ouv-intro--sombre masque-ecran-bas" data-anime="gsap" data-ouv-suite>${c.t('soinsPage.tete.texte')}</p>
     <p class="ouv-actions" data-anime="gsap" data-ouv-suite>
-      ${c.lien('contact', { ancre: 'rendez-vous', classe: 'bouton', texte: c.t('soinsPage.tete.reserver'), attrs: 'data-action-principale data-survol="magnetique"' })}
+      ${rdv(c, { texte: c.t('soinsPage.tete.reserver'), attrs: 'data-action-principale data-survol="magnetique"' })}
       <a class="bouton bouton--contour" href="#forfait" data-sans-transition>${c.t('soinsPage.tete.forfait')}</a>
     </p>
   </div>
@@ -68,45 +68,31 @@ export default (c) => {
     <p class="surtitre" data-anime>${c.t('soinsPage.massages.sur')}</p>
     <h2 data-anime="lignes">${c.t('soinsPage.massages.titre')} <em>${c.t('soinsPage.massages.titreMot')}</em></h2>
   </div>
-  <article class="soin-grand" id="${rose.id}">
-    <div class="rose-visuel">
-      ${c.media({ nom: 'grok/rose-des-vents', alt: c.s('accueil.rose.alt'), classe: 'rose-media', sizes: '(max-width: 760px) 90vw, 40vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-      ${roseSvg(c)}
-    </div>
-    <div class="soin-texte">
-      <h3 data-anime="lignes">${rose.nom}</h3>
-      <p data-anime>${rose.texte}</p>
-      <p data-anime class="texte-doux">${c.t('accueil.rose.texte2')}</p>
-      <div data-anime>${fiche(c, rose)}${reserver(c, rose)}</div>
-    </div>
-  </article>
-  <article class="soin-grand soin-grand--inverse" id="${cinq.id}">
-    ${c.media({ nom: 'grok/carte-massages', alt: '', cadrage: '50% 60%', classe: 'soin-media', sizes: '(max-width: 760px) 90vw, 40vw', attrs: 'data-anime="rideau"' })}
-    <div class="soin-texte">
-      <h3 data-anime="lignes">${cinq.nom}</h3>
-      <p data-anime>${cinq.texte}</p>
-      <div data-anime>${fiche(c, cinq)}${reserver(c, cinq)}</div>
-    </div>
-  </article>
-</section>
-
-<section class="aromatouch" id="${aroma.id}">
-  <div class="conteneur aroma-grille">
-    <div class="soin-texte">
-      <p class="surtitre" data-anime>${c.t('soinsPage.aromatouch.sur')}</p>
-      <h2 data-anime="lignes">${c.t('soinsPage.aromatouch.titre')} <em>${c.t('soinsPage.aromatouch.titreMot')}</em></h2>
-      <p data-anime>${c.t('soinsPage.aromatouch.texte')}</p>
-      <p data-anime class="texte-doux">${aroma.texte}</p>
-      <div data-anime>${fiche(c, aroma)}${reserver(c, aroma)}</div>
-    </div>
-    <div class="gouttes" data-effet="gouttes" data-visuel aria-hidden="true">
-      <span class="gouttes-ligne"></span>
-      ${[1, 2, 3, 4].map((n) => html`<div class="etape">
-        <span class="etape-num">${c.t('soinsPage.aromatouch.etape')} ${n}</span>
-        <span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span>
-        <span class="etape-huiles">${c.t('soinsPage.aromatouch.huiles')}</span>
-      </div>`)}
-    </div>
+  <div class="cartes-massages">
+    <article class="carte-massage" id="${rose.id}">
+      ${c.media({ nom: 'grok/rose-des-vents', alt: c.s('accueil.rose.alt'), classe: 'cm-media', sizes: '(max-width: 760px) 92vw, 30vw', attrs: 'data-fx="zoom" data-fx-force="10"' })}
+      <h3>${rose.nom}</h3>
+      <p>${rose.texte}</p>
+      <details class="plus"><summary>${c.t('soinsPage.massages.plus')}</summary><p>${c.t('accueil.rose.texte2')}</p></details>
+      ${fiche(c, rose)}${reserver(c, rose)}
+    </article>
+    <article class="carte-massage" id="${cinq.id}">
+      ${c.media({ nom: 'grok/carte-massages', alt: '', cadrage: '50% 60%', classe: 'cm-media', sizes: '(max-width: 760px) 92vw, 30vw', attrs: 'data-fx="zoom" data-fx-force="10"' })}
+      <h3>${cinq.nom}</h3>
+      <p>${cinq.texte}</p>
+      ${fiche(c, cinq)}${reserver(c, cinq)}
+    </article>
+    <article class="carte-massage" id="${aroma.id}">
+      <div class="cm-media gouttes" data-effet="gouttes" data-visuel aria-hidden="true">
+        <span class="gouttes-ligne"></span>
+        ${[1, 2, 3, 4].map((n) => html`<div class="etape"><span class="etape-num">${n}</span><span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span></div>`)}
+        <span class="gouttes-legende">${c.t('soinsPage.aromatouch.titre')} ${c.t('soinsPage.aromatouch.titreMot')}</span>
+      </div>
+      <h3>${aroma.nom}</h3>
+      <p>${aroma.texte}</p>
+      <details class="plus"><summary>${c.t('soinsPage.massages.plus')}</summary><p>${c.t('soinsPage.aromatouch.texte')}</p></details>
+      ${fiche(c, aroma)}${reserver(c, aroma)}
+    </article>
   </div>
 </section>
 
@@ -115,28 +101,30 @@ export default (c) => {
     <p class="surtitre" data-anime>${c.t('soinsPage.energetique.sur')}</p>
     <h2 data-anime="lignes">${c.t('soinsPage.energetique.titre')} <em>${c.t('soinsPage.energetique.titreMot')}</em></h2>
   </div>
-  <article class="soin-grand" id="${bars.id}">
-    <figure class="tete32" data-visuel>
-      <svg viewBox="0 0 300 330" role="img" aria-label="${c.s('soinsPage.energetique.pointsTexte')}" data-effet="trente-deux">
-        <path class="tete-contour" pathLength="1" d="M150 44 C 214 44 252 92 252 152 C 252 190 238 214 226 230 C 222 256 222 282 230 312 L 98 312 C 104 290 104 272 96 258 C 76 256 62 246 62 228 L 62 212 C 52 208 46 200 52 188 L 64 166 C 58 100 92 44 150 44 Z"/>
-        <g class="points">${tete32()}</g>
-      </svg>
-      <figcaption><strong>${c.t('soinsPage.energetique.points')}</strong></figcaption>
-    </figure>
-    <div class="soin-texte">
-      <h3 data-anime="lignes">${bars.nom}</h3>
-      <p data-anime>${bars.texte}</p>
-      <div data-anime>${fiche(c, bars)}${reserver(c, bars)}</div>
+  <div class="energie-grille">
+    <article class="carte-access" id="${bars.id}">
+      <figure class="tete32" data-visuel>
+        <svg viewBox="0 0 300 330" role="img" aria-label="${c.s('soinsPage.energetique.pointsTexte')}" data-effet="trente-deux">
+          <path class="tete-contour" pathLength="1" d="M150 44 C 214 44 252 92 252 152 C 252 190 238 214 226 230 C 222 256 222 282 230 312 L 98 312 C 104 290 104 272 96 258 C 76 256 62 246 62 228 L 62 212 C 52 208 46 200 52 188 L 64 166 C 58 100 92 44 150 44 Z"/>
+          <g class="points">${brut(tete32())}</g>
+        </svg>
+        <figcaption><strong>${c.t('soinsPage.energetique.points')}</strong></figcaption>
+      </figure>
+      <div class="carte-access-texte">
+        <p class="badge">${c.t('soinsPage.energetique.habille')}</p>
+        <h3>${bars.nom}</h3>
+        <p>${bars.texte}</p>
+        ${fiche(c, bars)}${reserver(c, bars)}
+      </div>
+    </article>
+    <div class="autres-soins">
+      <p class="autres-titre">${c.t('soinsPage.energetique.autres')}</p>
+      ${autres.map((x) => html`<article class="soin-ligne" id="${x.id}">
+        <h3>${x.nom}</h3>
+        <p>${x.texte}</p>
+        <div class="soin-ligne-bas">${fiche(c, x)}${reserver(c, x)}</div>
+      </article>`)}
     </div>
-  </article>
-  <div class="cartes-soins">
-    ${autres.map((x) => html`<article class="carte-soin" id="${x.id}" data-fx="vitesse" data-fx-force="1.5">
-      <p class="badge">${c.t('soinsPage.energetique.habille')}</p>
-      <h3>${x.nom}</h3>
-      <p>${x.texte}</p>
-      ${fiche(c, x)}
-      ${reserver(c, x)}
-    </article>`)}
   </div>
 </section>
 
@@ -167,7 +155,11 @@ export default (c) => {
         </ul>
       </div>
       <aside class="forfait-total" aria-label="${c.s('soinsPage.forfait.sur')}">
-        <div class="ft-jauge" aria-hidden="true"><span data-sortie="jauge"></span>${[1, 2, 3, 4, 5].map(() => html`<i></i>`)}</div>
+        <div class="ft-carte" aria-hidden="true" data-grille="retour" data-effet="tampons">
+          <p class="ft-carte-titre">${c.t('soinsPage.forfait.carte')} · Zen la vie</p>
+          <div class="ft-cases">${[1, 2, 3, 4, 5].map(() => html`<span class="ft-case"><img class="ft-tampon" src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101"></span>`)}<span class="ft-plus" data-sortie="plus"></span></div>
+          <span class="ft-sceau">${c.t('soinsPage.forfait.sceau')}</span>
+        </div>
         <p class="ft-nombre"><strong data-sortie="nombre">0</strong> ${c.t('soinsPage.forfait.seances')}</p>
         <dl class="ft-montants">
           <div><dt>${c.t('soinsPage.forfait.sansForfait')}</dt><dd data-sortie="normal" data-prix>0.–</dd></div>
@@ -179,7 +171,7 @@ export default (c) => {
     </div>
     <div class="forfait-bas">
       <p class="texte-doux">${c.t('soinsPage.forfait.conditions')} ${c.t('soinsPage.forfait.illustratif')}</p>
-      ${c.lien('contact', { ancre: 'rendez-vous', params: 'soin=forfait', classe: 'bouton', texte: c.t('soinsPage.forfait.reserver'), attrs: 'data-survol="magnetique"' })}
+      ${rdv(c, { texte: c.t('soinsPage.forfait.reserver'), soin: 'forfait', attrs: 'data-survol="magnetique"' })}
     </div>
   </div>
 </section>

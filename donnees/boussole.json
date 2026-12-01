@@ -1,0 +1,30 @@
+[
+ {
+  "dir": "n",
+  "lettre": "N",
+  "angle": 0,
+  "envie": "Lâcher les tensions",
+  "soin": "rose-des-vents"
+ },
+ {
+  "dir": "e",
+  "lettre": "E",
+  "angle": 90,
+  "envie": "Vider sa tête",
+  "soin": "access-bars"
+ },
+ {
+  "dir": "s",
+  "lettre": "S",
+  "angle": 180,
+  "envie": "Des pieds légers",
+  "soin": "pedicure"
+ },
+ {
+  "dir": "o",
+  "lettre": "O",
+  "angle": 270,
+  "envie": "Découvrir les huiles",
+  "soin": "aromatouch"
+ }
+]

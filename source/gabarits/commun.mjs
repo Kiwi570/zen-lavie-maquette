@@ -1,7 +1,7 @@
 /* Gabarit commun : head, en-tête, menu, pied de page, barre fixe du téléphone, voile.
    Les conventions data-* sont celles que lisent le socle JavaScript et l'audit (voir le README). */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { statutScript } from './blocs.mjs';
+import { statutScript, rdv, tiroir } from './blocs.mjs';
 
 const navigation = (c) => c.site.navigation.filter((cle) => c.pages[cle] && (c.pages[cle].langues || c.langues).includes(c.l));
 
@@ -61,7 +61,7 @@ function entete(c) {
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
-      ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+      ${rdv(c)}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
     </div>
@@ -86,7 +86,7 @@ function entete(c) {
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="${c.s('commun.menu')}">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
   <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
-  <p class="menu-actions"><a class="bouton" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a> ${c.lien(c.site.actionEntete.page, { ancre: c.site.actionEntete.ancre, classe: 'bouton bouton--contour', texte: c.t('commun.actionEntete') })}</p>
+  <p class="menu-actions"><a class="bouton" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a> ${rdv(c, { classe: 'bouton bouton--contour' })}</p>
   ${autreLangue.map((a) => html`<p><a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}">${c.s('commun.langueAutre')}</a></p>`)}
 </div>`;
 }
@@ -125,7 +125,7 @@ function barre(c) {
   const a = c.site.actionEntete;
   return html`<div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')}</a>
-  ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+  ${a ? rdv(c) : ''}
 </div>`;
 }
 
@@ -158,6 +158,7 @@ ${contenu}
 </main>
 ${pied(c)}
 ${barre(c)}
+${tiroir(c)}
 </body>
 </html>`;
 }

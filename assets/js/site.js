@@ -1,7 +1,7 @@
 /* Zen la vie : effets propres au client (le socle gère ouverture, voile, en-tête, défilement, bibliothèque d'effets).
    Effets du plan (data-effet) : feuillage, rose-des-vents, gouttes, trente-deux, empreintes, rive.
    Outils : forfait à composer (Les soins), onglets Elle / Lui (Pieds & beauté). */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet, quand, bloquerDefilement, debloquerDefilement, suivre, lacher } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -48,7 +48,7 @@ function gouttes() {
     const items = $$('.goutte', bloc);
     const etapes = $$('.etape', bloc);
     const tl = gsap.timeline({ scrollTrigger: { trigger: bloc, start: 'top 80%', end: 'bottom 55%', scrub: 0.6 } });
-    tl.fromTo(bloc.querySelector('.gouttes-ligne'), { scaleY: 0 }, { scaleY: 1, ease: 'none', duration: 4 }, 0);
+    tl.fromTo(bloc.querySelector('.gouttes-ligne'), { scaleX: 0 }, { scaleX: 1, ease: 'none', duration: 4 }, 0);
     items.forEach((g, i) => {
       tl.fromTo(g, { y: -46, opacity: 0, scale: 0.6 }, { y: 0, opacity: 1, scale: 1, ease: 'power2.in', duration: 0.42 }, i * 0.5);
     });
@@ -128,8 +128,25 @@ function forfait() {
     const etat = sortie('etat');
     etat.textContent = n === 0 ? f.dataset.vide : atteint ? f.dataset.atteint : f.dataset.manque.replace('{n}', 5 - n);
     f.classList.toggle('forfait-atteint', atteint);
-    const jauge = sortie('jauge');
-    if (jauge) jauge.style.transform = `scaleX(${Math.min(1, n / 5)})`;
+    tamponner(n);
+  }
+  /* Carte forfait : un tampon se pose dans chaque case remplie ; à 5, le sceau « −10.– par soin ». */
+  const cases = $$('.ft-case', f), sceau = $('.ft-sceau', f), plus = sortie('plus');
+  let avant = 0;
+  function tamponner(n) {
+    cases.forEach((cs, i) => {
+      const t = cs.querySelector('.ft-tampon'), plein = i < n;
+      cs.classList.toggle('pleine', plein);
+      if (!gsap) return;
+      if (plein && i >= avant) gsap.fromTo(t, { scale: 1.9, rotation: -24, opacity: 0 }, { scale: 1, rotation: -8, opacity: 1, duration: 0.42, ease: 'back.out(2.4)', delay: (i - avant) * 0.06 });
+      else if (!plein && i < avant) gsap.to(t, { scale: 0.6, opacity: 0, duration: 0.2 });
+    });
+    if (plus) plus.textContent = n > 5 ? `+${n - 5}` : '';
+    if (sceau && gsap) {
+      if (n >= 5 && avant < 5) gsap.fromTo(sceau, { scale: 2.2, rotation: 18, opacity: 0 }, { scale: 1, rotation: -10, opacity: 1, duration: 0.5, ease: 'back.out(1.8)' });
+      else if (n < 5 && avant >= 5) gsap.to(sceau, { opacity: 0, scale: 0.7, duration: 0.2 });
+    } else if (sceau) sceau.style.opacity = n >= 5 ? 1 : 0;
+    avant = n;
   }
   lignes.forEach((l) => {
     $('[data-plus]', l).addEventListener('click', () => { l.dataset.q = Math.min(20, (+l.dataset.q || 0) + 1); calculer(); });
@@ -200,6 +217,125 @@ function etatFinalOuverture() {
   mouvementsJoues = true;
 }
 
+/* Tiroir Rendez-vous : Réserver en ligne · Appeler · Laisser un message, ouvert sur place depuis chaque bouton
+   [data-tiroir-rdv] (le soin choisi s'affiche et suit jusqu'au message). Échap, clic sur le fond ou Fermer le referment. */
+function tiroirRdv() {
+  const t = $('#tiroir-rdv');
+  if (!t) return;
+  const html = document.documentElement;
+  const panneau = $('.tiroir-panneau', t), fond = $('.tiroir-fond', t), soinEl = $('[data-tiroir-soin]', t), msg = $('[data-tiroir-message]', t);
+  let soins = {};
+  try { soins = JSON.parse(t.dataset.soins || '{}'); } catch {}
+  const baseMsg = msg.getAttribute('href').split('#')[0].split('?')[0];
+  let declencheur = null, ouvert = false;
+  const focusables = () => $$('a[href], button:not([disabled])', panneau);
+  function contexte(btn) {
+    declencheur = btn;
+    const soin = btn.dataset.soin || '';
+    soinEl.hidden = !soins[soin]; soinEl.textContent = soins[soin] || '';
+    msg.setAttribute('href', `${baseMsg}${soin ? `?soin=${encodeURIComponent(soin)}` : ''}#rendez-vous`);
+  }
+  function ouvrir(btn) {
+    if (ouvert) {
+      contexte(btn);
+      if (gsap) gsap.fromTo(panneau, { x: telephone() ? 0 : 14, y: telephone() ? 14 : 0 }, { x: 0, y: 0, duration: 0.45, ease: 'back.out(3)' });
+      return;
+    }
+    if (html.classList.contains('menu-ouvert')) $('[data-menu-bouton]')?.click();
+    ouvert = true;
+    contexte(btn);
+    t.hidden = false; html.classList.add('tiroir-ouvert');
+    bloquerDefilement('tiroir'); suivre(panneau);
+    if (gsap) {
+      const mobile = telephone();
+      gsap.fromTo(fond, { opacity: 0 }, { opacity: 1, duration: 0.3 });
+      gsap.fromTo(panneau, mobile ? { yPercent: 100, xPercent: 0 } : { xPercent: 100, yPercent: 0 }, { xPercent: 0, yPercent: 0, duration: 0.5, ease: 'power3.out' });
+      gsap.fromTo($$('.choix', t), { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, stagger: 0.07, delay: 0.18, ease: 'power2.out' });
+      gsap.fromTo($('.tiroir-logo', t), { scale: 0.5, rotation: -14, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.6, delay: 0.12, ease: 'back.out(2)' });
+    }
+    setTimeout(() => $('.choix', t)?.focus(), 60);
+  }
+  function fermer(rendre = true) {
+    if (!ouvert) return;
+    ouvert = false;
+    const fin = () => { t.hidden = true; html.classList.remove('tiroir-ouvert'); lacher(panneau); debloquerDefilement('tiroir'); if (rendre && declencheur) declencheur.focus(); };
+    if (gsap && rendre) {
+      const mobile = telephone();
+      gsap.to(fond, { opacity: 0, duration: 0.25 });
+      gsap.to(panneau, { ...(mobile ? { yPercent: 100 } : { xPercent: 100 }), duration: 0.3, ease: 'power2.in', onComplete: fin });
+    } else fin();
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-tiroir-rdv]');
+    if (b) { e.preventDefault(); ouvrir(b); }
+  });
+  $$('[data-tiroir-fermer]', t).forEach((b) => b.addEventListener('click', () => fermer()));
+  $$('.choix', t).forEach((a) => a.addEventListener('click', () => fermer(false)));
+  t.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { e.preventDefault(); fermer(); return; }
+    if (e.key !== 'Tab') return;
+    const f = focusables(), premier = f.at(0), dernier = f.at(-1);
+    if (e.shiftKey && document.activeElement === premier) { e.preventDefault(); dernier.focus(); }
+    else if (!e.shiftKey && document.activeElement === dernier) { e.preventDefault(); premier.focus(); }
+  });
+  window.addEventListener('pageshow', () => { if (ouvert) fermer(false); });
+}
+
+/* Boussole intérieure (accueil) : on tourne l'aiguille de la rose (ou on touche une envie) ; elle se cale sur
+   la direction la plus proche et propose le soin qui va avec. */
+function boussole() {
+  const s = $('[data-boussole]');
+  if (!s || !gsap) return;
+  const svg = $('.rose-svg--jeu', s), aiguille = $('.rose-aiguille', s), indice = $('.boussole-indice', s);
+  const envies = $$('.envie', s), props = $$('[data-proposition]', s);
+  if (!svg || !aiguille) return;
+  let angle = 0, touche = false;
+  const poser = (a) => { angle = a; gsap.set(aiguille, { rotation: a, svgOrigin: '0 0' }); };
+  function choisir(dir, anim = true) {
+    const b = envies.find((x) => x.dataset.envie === dir);
+    if (!b) return;
+    const cible = +b.dataset.angle;
+    let d = ((cible - angle) % 360 + 540) % 360 - 180;
+    if (anim) gsap.to(aiguille, { rotation: angle + d, svgOrigin: '0 0', duration: 0.7, ease: 'back.out(1.6)', onUpdate() { angle = gsap.getProperty(aiguille, 'rotation'); } });
+    else poser(angle + d);
+    envies.forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    props.forEach((p) => {
+      const on = p.dataset.proposition === dir;
+      if (on && p.hidden) { p.hidden = false; gsap.fromTo(p, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: 'power2.out' }); }
+      else if (!on) p.hidden = true;
+    });
+    if (ST) quand('pret', () => ST.refresh());
+  }
+  const premiereAction = () => { if (touche) return; touche = true; if (indice) gsap.to(indice, { opacity: 0, duration: 0.3 }); };
+  props.forEach((p, i) => { p.hidden = i !== 0; });
+  envies.forEach((b) => b.addEventListener('click', () => { premiereAction(); choisir(b.dataset.envie); }));
+  /* Glisser l'aiguille : l'angle suit le pointeur autour du centre de la rose, puis se cale sur 0, 90, 180 ou 270. */
+  let glisse = false, centre = null;
+  const angleDe = (e) => Math.atan2(e.clientX - centre.x, -(e.clientY - centre.y)) * 180 / Math.PI;
+  svg.addEventListener('pointerdown', (e) => {
+    const r = svg.getBoundingClientRect();
+    centre = { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+    glisse = true; premiereAction(); svg.setPointerCapture(e.pointerId); gsap.killTweensOf(aiguille);
+    let a = angleDe(e), d = ((a - angle) % 360 + 540) % 360 - 180; poser(angle + d);
+  });
+  svg.addEventListener('pointermove', (e) => {
+    if (!glisse) return;
+    const a = angleDe(e), d = ((a - angle) % 360 + 540) % 360 - 180;
+    poser(angle + d);
+  });
+  const lacherAiguille = () => {
+    if (!glisse) return;
+    glisse = false;
+    const norm = ((angle % 360) + 360) % 360, q = Math.round(norm / 90) % 4;
+    choisir(['n', 'e', 's', 'o'].at(q));
+  };
+  svg.addEventListener('pointerup', lacherAiguille);
+  svg.addEventListener('pointercancel', lacherAiguille);
+  /* Entrée : l'aiguille fait un tour et se pose sur le nord, une seule fois, quand la rose arrive à l'écran. */
+  poser(-200);
+  if (ST) ST.create({ trigger: svg, start: 'top 82%', once: true, onEnter: () => { if (!touche) gsap.to(aiguille, { rotation: 0, svgOrigin: '0 0', duration: 1.6, ease: 'elastic.out(1, 0.55)', onUpdate() { angle = gsap.getProperty(aiguille, 'rotation'); } }); } });
+}
+
 /* Arrivée sur une ancre (lien profond) : si les polices ou les images ont déplacé la cible pendant l'arrivée,
    on la recale sous l'en-tête, tant que le visiteur n'a pas défilé lui-même. */
 function recalerAncre() {
@@ -224,6 +360,8 @@ function recalerAncre() {
 demarrer({
   preparer() {
     recalerAncre();
+    tiroirRdv();
+    boussole();
     feuillage();
     roseDesVents();
     gouttes();

@@ -1,6 +1,6 @@
 {
   "dossier": "/home/claude/projet/zen-lavie-maquette/recu/site",
-  "date": "2026-12-01T16:02:01.872Z",
+  "date": "2026-12-01T17:40:00.158Z",
   "detection": "mesures sharp seulement",
   "planches": [
     "planche.jpg"
@@ -265,6 +265,68 @@
       "drapeaux": [
         "petite"
       ]
+    },
+    {
+      "fichier": "pied-vernis-retouche.jpg",
+      "nom": "pied-vernis-retouche",
+      "drapeau": null,
+      "largeur": 1560,
+      "hauteur": 1500,
+      "ratio": "1.04",
+      "ratio_valeur": 1.04,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 304423,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 87.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        45
+      ],
+      "cadrage_css": "43% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 20.7,
+        "bruit": 0.66,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "c9d9dd97a3212e62",
+      "drapeaux": []
     },
     {
       "fichier": "pied-vernis.jpg",

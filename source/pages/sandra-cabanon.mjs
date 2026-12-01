@@ -1,7 +1,7 @@
 /* Sandra & le cabanon : nom en typographie géante et portrait rond (objet d'ouverture), parcours,
    le cabanon en vraies photos, ailleurs, huiles et aloe, devise. */
 import { html } from '../../outils/gabarit.mjs';
-import { statut, feuillage, appelFinal } from '../gabarits/blocs.mjs';
+import { statut, feuillage, appelFinal, rdv } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'sandra-cabanon', fichier: 'sandra-cabanon', imagePartage: 'portrait-sandra-800.webp' };
 
@@ -19,7 +19,7 @@ export default (c) => {
       </h1>
       <p class="ouv-intro ouv-intro--sombre masque-ecran-bas" data-anime="gsap" data-ouv-suite>${c.t('sandraPage.tete.texte')}</p>
       <div class="ouv-bas" data-anime="gsap" data-ouv-suite>
-        <p class="ouv-actions">${c.lien('contact', { ancre: 'rendez-vous', classe: 'bouton', texte: c.t('sandraPage.tete.reserver'), attrs: 'data-action-principale data-survol="magnetique"' })}</p>
+        <p class="ouv-actions">${rdv(c, { texte: c.t('sandraPage.tete.reserver'), attrs: 'data-action-principale data-survol="magnetique"' })}</p>
         ${statut(c)}
       </div>
     </div>

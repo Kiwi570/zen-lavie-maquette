@@ -2,14 +2,44 @@
   "nom": "Zen la vie",
   "adresse": "https://zen-lavie-maquette.vercel.app",
   "siteActuel": "www.zen-lavie.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "soins", "pieds-beaute", "sandra-cabanon", "contact"],
-  "actionEntete": { "page": "contact", "ancre": "rendez-vous" },
-  "couleurs": { "fond": "#F4EFE6", "texte": "#1F2A22", "voile": "#22352B", "theme": "#F4EFE6", "ouverture": "#22352B", "menu": "#F4EFE6" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "soins",
+    "pieds-beaute",
+    "sandra-cabanon",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": "rendez-vous"
+  },
+  "couleurs": {
+    "fond": "#F4EFE6",
+    "texte": "#1F2A22",
+    "voile": "#22352B",
+    "theme": "#F4EFE6",
+    "ouverture": "#22352B",
+    "menu": "#F4EFE6"
+  },
   "formeVoile": "vague",
-  "contact": { "telephone": "078 403 47 70", "telephoneInternational": "+41 78 403 47 70", "telephoneLien": "+41784034770", "email": "zen-lavie@outlook.com", "adresse": "Ch. du Visinant 17, 1473 Font", "localite": "Font (Estavayer-le-Lac), canton de Fribourg", "instagram": "https://www.instagram.com/zenlavie_sandra", "reservation": "https://app.healthadvisor.ch/bookings/b7f31357445c4bde95bd2e0b81ca78c1" },
-  "polices": ["/assets/fonts/castoro-latin-400-normal.woff2", "/assets/fonts/albert-sans-latin-400-normal.woff2"],
+  "contact": {
+    "telephone": "078 403 47 70",
+    "telephoneInternational": "+41 78 403 47 70",
+    "telephoneLien": "+41784034770",
+    "email": "zen-lavie@outlook.com",
+    "adresse": "Ch. du Visinant 17, 1473 Font",
+    "localite": "Font (Estavayer-le-Lac), canton de Fribourg",
+    "instagram": "https://www.instagram.com/zenlavie_sandra",
+    "reservation": "https://app.healthadvisor.ch/bookings/b7f31357445c4bde95bd2e0b81ca78c1"
+  },
+  "polices": [
+    "/assets/fonts/castoro-latin-400-normal.woff2",
+    "/assets/fonts/albert-sans-latin-400-normal.woff2"
+  ],
   "imagePartage": "grok/ouverture-accueil-1280.webp",
   "curseur": false
 }

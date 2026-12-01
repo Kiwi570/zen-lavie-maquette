@@ -1,6 +1,23 @@
 {
   "siteActuel": "www.zen-lavie.com",
-  "pagesTypes": ["/", "/soins", "/pieds-beaute", "/sandra-cabanon", "/contact"],
-  "effets": ["feuillage", "rose-des-vents", "gouttes", "trente-deux", "empreintes", "rive"],
-  "grille": { "dispenses": {} }
+  "pagesTypes": [
+    "/",
+    "/soins",
+    "/pieds-beaute",
+    "/sandra-cabanon",
+    "/contact"
+  ],
+  "effets": [
+    "feuillage",
+    "rose-des-vents",
+    "gouttes",
+    "trente-deux",
+    "empreintes",
+    "rive",
+    "aiguille",
+    "tampons"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
 }

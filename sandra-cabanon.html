@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -53,14 +53,14 @@ document.querySelectorAll('[data-statut]:not([data-statut-fait])').forEach(funct
 document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribute('data-jour')===jour)el.setAttribute('data-aujourdhui','')});};</script>
 <link rel="preload" href="/assets/fonts/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F4EFE6">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -95,7 +95,7 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
       <ul><li><a href="/soins" data-libelle="Les soins">Les soins</a></li><li><a href="/pieds-beaute" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li><a href="/sandra-cabanon" data-libelle="Sandra &amp; le cabanon" aria-current="page">Sandra &amp; le cabanon</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
-      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+      <button type="button" class="bouton avec-js" data-tiroir-rdv>Rendez-vous</button><a href="/contact#rendez-vous" class="bouton sans-js" data-libelle="Contact">Rendez-vous</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
     </div>
@@ -120,7 +120,7 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/soins" class="menu-lien" data-libelle="Les soins">Les soins</a></li><li style="--i:2"><a href="/pieds-beaute" class="menu-lien" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li style="--i:3"><a href="/sandra-cabanon" class="menu-lien" data-libelle="Sandra &amp; le cabanon" aria-current="page">Sandra &amp; le cabanon</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
-  <p class="menu-actions"><a class="bouton" href="tel:+41784034770">Appeler 078 403 47 70</a> <a href="/contact#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Rendez-vous</a></p>
+  <p class="menu-actions"><a class="bouton" href="tel:+41784034770">Appeler 078 403 47 70</a> <button type="button" class="bouton bouton--contour avec-js" data-tiroir-rdv>Rendez-vous</button><a href="/contact#rendez-vous" class="bouton bouton--contour sans-js" data-libelle="Contact">Rendez-vous</a></p>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="ouv ouv-nom" id="debut">
@@ -133,7 +133,7 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
       </h1>
       <p class="ouv-intro ouv-intro--sombre masque-ecran-bas" data-anime="gsap" data-ouv-suite>Coiffeuse de profession, praticienne en massages, soins Access et pédicure, à Font depuis 2018.</p>
       <div class="ouv-bas" data-anime="gsap" data-ouv-suite>
-        <p class="ouv-actions"><a href="/contact#rendez-vous" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Prendre rendez-vous</a></p>
+        <p class="ouv-actions"><button type="button" class="bouton avec-js" data-tiroir-rdv data-action-principale data-survol="magnetique">Prendre rendez-vous</button><a href="/contact#rendez-vous" class="bouton sans-js" data-libelle="Contact" data-action-principale data-survol="magnetique">Prendre rendez-vous</a></p>
         <p class="statut " data-statut data-info-cle><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Lundi à mercredi : 8 h – 12 h et 14 h – 21 h</span></p><script>window.zlStatut&&zlStatut()</script>
       </div>
     </div>
@@ -232,7 +232,7 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
     <p class="appel-texte" data-anime>Sandra vous répond au téléphone et la réservation en ligne est ouverte jour et nuit.</p>
     <p class="statut statut--clair" data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Lundi à mercredi : 8 h – 12 h et 14 h – 21 h</span></p><script>window.zlStatut&&zlStatut()</script>
     <p class="appel-actions" data-anime>
-      <a href="/contact#rendez-vous" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Prendre rendez-vous</a>
+      <button type="button" class="bouton bouton--clair avec-js" data-tiroir-rdv data-survol="magnetique">Prendre rendez-vous</button><a href="/contact#rendez-vous" class="bouton bouton--clair sans-js" data-libelle="Contact" data-survol="magnetique">Prendre rendez-vous</a>
       <a class="bouton bouton--contour" href="tel:+41784034770" data-survol="magnetique">Appeler le 078 403 47 70</a>
     </p>
   </div>
@@ -266,7 +266,24 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+41784034770">Appeler</a>
-  <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+  <button type="button" class="bouton avec-js" data-tiroir-rdv>Rendez-vous</button><a href="/contact#rendez-vous" class="bouton sans-js" data-libelle="Contact">Rendez-vous</a>
+</div>
+<div class="tiroir" id="tiroir-rdv" role="dialog" aria-modal="true" aria-labelledby="tiroir-titre" hidden data-recouvrement data-soins="{&quot;rose-des-vents&quot;:&quot;Massage Rose des Vents · 1 h 15 · 100.–&quot;,&quot;cinq-continents&quot;:&quot;Massage 5 Continents · 1 h 15 · 100.–&quot;,&quot;aromatouch&quot;:&quot;Aromatouch · 45 min · 90.–&quot;,&quot;access-bars&quot;:&quot;Access Bars · 1 h · 90.–&quot;,&quot;mtvss&quot;:&quot;MTVSS · 1 h 30 ou plus · 100.–&quot;,&quot;mimetismes&quot;:&quot;Mimétismes biomimétiques · env. 30 min · 50.–&quot;,&quot;lifting&quot;:&quot;Lifting facial énergétique · 1 h · 90.–&quot;,&quot;pedicure&quot;:&quot;Pédicure complète · 1 h 15 · 80.–&quot;,&quot;epilation&quot;:&quot;Épilation à la cire orientale&quot;,&quot;forfait&quot;:&quot;Forfait à la carte&quot;}">
+  <div class="tiroir-fond" data-tiroir-fermer></div>
+  <div class="tiroir-panneau">
+    <button type="button" class="tiroir-fermer" data-tiroir-fermer aria-label="Fermer"><span aria-hidden="true">×</span></button>
+    <img class="tiroir-logo" src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101">
+    <p class="surtitre">Rendez-vous</p>
+    <h2 id="tiroir-titre">Prendre rendez-vous</h2>
+    <p class="tiroir-soin" data-tiroir-soin hidden></p>
+    <p class="statut " data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Lundi à mercredi : 8 h – 12 h et 14 h – 21 h</span></p><script>window.zlStatut&&zlStatut()</script>
+    <ul class="tiroir-choix">
+      <li><a class="choix choix--principal" href="https://app.healthadvisor.ch/bookings/b7f31357445c4bde95bd2e0b81ca78c1" target="_blank" rel="noopener"><span class="choix-titre">Réserver en ligne</span><span class="choix-texte">Choisissez le soin et l&#39;heure, jour et nuit</span><span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li>
+      <li><a class="choix" href="tel:+41784034770"><span class="choix-titre">Appeler Sandra</span><span class="choix-texte">078 403 47 70</span></a></li>
+      <li><a class="choix" href="/contact#rendez-vous" data-tiroir-message data-libelle="Contact"><span class="choix-titre">Laisser un message</span><span class="choix-texte">Sandra vous rappelle</span></a></li>
+    </ul>
+    <p class="tiroir-note">Paiement sur place, en espèces ou par Twint.</p>
+  </div>
 </div>
 </body>
 </html>

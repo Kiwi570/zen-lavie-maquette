@@ -316,13 +316,13 @@
   },
   "pied-vernis": {
     "nom": "pied-vernis",
-    "source": "recu/site/pied-vernis.jpg",
+    "source": "recu/site/pied-vernis-retouche.jpg",
     "role": "vignette",
     "alt": "Un pied après la pédicure, vernis rouge, à côté de la carte de visite Zen la vie",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "6967c7a12adf414a",
+    "empreinte": "db8719b86936783a",
     "ratio": "4:3",
     "largeurs": [
       640,
@@ -330,17 +330,17 @@
       1400
     ],
     "mobile": null,
-    "cadrage": "45% 50%",
+    "cadrage": "42% 50%",
     "sujet": {
       "x": 0,
       "y": 0,
       "l": 100,
-      "h": 87.5
+      "h": 95
     },
     "zones_calmes": [
       {
         "cote": "bas",
-        "score": 0.35,
+        "score": 0.36,
         "ton": "moyen"
       },
       {
@@ -350,23 +350,23 @@
       },
       {
         "cote": "haut",
-        "score": 0.28,
+        "score": 0.27,
         "ton": "moyen"
       },
       {
         "cote": "gauche",
-        "score": 0.18,
+        "score": 0.19,
         "ton": "moyen"
       }
     ],
     "zone_texte": null,
     "recadrage": {
       "left": 0,
-      "top": 0,
-      "width": 2000,
-      "height": 1500,
+      "top": 195,
+      "width": 1560,
+      "height": 1170,
       "source": [
-        2000,
+        1560,
         1500
       ]
     },
@@ -379,11 +379,11 @@
       "pied-vernis-1400.webp"
     ],
     "poids": {
-      "pied-vernis-640.webp": 23640,
-      "pied-vernis-1024.webp": 54446,
-      "pied-vernis-1400.webp": 84480
+      "pied-vernis-640.webp": 25802,
+      "pied-vernis-1024.webp": 54808,
+      "pied-vernis-1400.webp": 83654
     },
-    "media": "c.media({ nom: 'pied-vernis', alt: \"Un pied après la pédicure, vernis rouge, à côté de la carte de visite Zen la vie\", cadrage: '45% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+    "media": "c.media({ nom: 'pied-vernis', alt: \"Un pied après la pédicure, vernis rouge, à côté de la carte de visite Zen la vie\", cadrage: '42% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
   "grok/ouverture-accueil": {
     "nom": "grok/ouverture-accueil",
@@ -471,511 +471,6 @@
       "grok/ouverture-accueil-mobile-1080.webp": 155884
     },
     "media": "c.media({ nom: 'grok/ouverture-accueil', alt: \"Une table de massage dans un cabanon en bois, la lumière passe à travers les feuilles, le lac au loin\", cadrage: '55% 55%', cadrageMobile: '57% 54%', sizes: '100vw', priorite: true })"
-  },
-  "grok/soins-ouverture": {
-    "nom": "grok/soins-ouverture",
-    "source": "recu/grok/soins-ouverture.jpg",
-    "role": "galerie",
-    "alt": "Trois flacons d'huile en verre ambré sur du lin, une goutte suspendue",
-    "grok": true,
-    "mention": "Illustration générée",
-    "beaute": 4,
-    "empreinte": "b2e07a5ee1980d4e",
-    "ratio": "4:5",
-    "largeurs": [
-      640,
-      1024,
-      1400
-    ],
-    "mobile": null,
-    "cadrage": "46% 50%",
-    "sujet": {
-      "x": 0,
-      "y": 0,
-      "l": 95.5,
-      "h": 100
-    },
-    "zones_calmes": [
-      {
-        "cote": "gauche",
-        "score": 0,
-        "ton": "moyen"
-      },
-      {
-        "cote": "droite",
-        "score": 0,
-        "ton": "moyen"
-      },
-      {
-        "cote": "haut",
-        "score": 0,
-        "ton": "moyen"
-      },
-      {
-        "cote": "bas",
-        "score": 0,
-        "ton": "moyen"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 26,
-      "width": 1320,
-      "height": 1650,
-      "source": [
-        1320,
-        1980
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [
-      "agrandie 1,06 fois (source de 1320 px après recadrage)"
-    ],
-    "fichiers": [
-      "grok/soins-ouverture-640.webp",
-      "grok/soins-ouverture-1024.webp",
-      "grok/soins-ouverture-1400.webp"
-    ],
-    "poids": {
-      "grok/soins-ouverture-640.webp": 52782,
-      "grok/soins-ouverture-1024.webp": 105494,
-      "grok/soins-ouverture-1400.webp": 153774
-    },
-    "media": "c.media({ nom: 'grok/soins-ouverture', alt: \"Trois flacons d'huile en verre ambré sur du lin, une goutte suspendue\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
-  },
-  "grok/rose-des-vents": {
-    "nom": "grok/rose-des-vents",
-    "source": "recu/grok/rose-des-vents.jpg",
-    "role": "galerie",
-    "alt": "Dos d'une personne allongée sous un drap de lin, lumière de feuillage",
-    "grok": true,
-    "mention": "Illustration générée",
-    "beaute": 4,
-    "empreinte": "faff5ea48f85918a",
-    "ratio": "4:5",
-    "largeurs": [
-      640,
-      1024,
-      1400
-    ],
-    "mobile": null,
-    "cadrage": "45% 48%",
-    "sujet": {
-      "x": 0,
-      "y": 0,
-      "l": 95.5,
-      "h": 100
-    },
-    "zones_calmes": [
-      {
-        "cote": "bas",
-        "score": 0.05,
-        "ton": "moyen"
-      },
-      {
-        "cote": "gauche",
-        "score": 0,
-        "ton": "moyen"
-      },
-      {
-        "cote": "droite",
-        "score": 0,
-        "ton": "moyen"
-      },
-      {
-        "cote": "haut",
-        "score": 0,
-        "ton": "moyen"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 0,
-      "width": 1320,
-      "height": 1650,
-      "source": [
-        1320,
-        1980
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [
-      "agrandie 1,06 fois (source de 1320 px après recadrage)"
-    ],
-    "fichiers": [
-      "grok/rose-des-vents-640.webp",
-      "grok/rose-des-vents-1024.webp",
-      "grok/rose-des-vents-1400.webp"
-    ],
-    "poids": {
-      "grok/rose-des-vents-640.webp": 87562,
-      "grok/rose-des-vents-1024.webp": 169784,
-      "grok/rose-des-vents-1400.webp": 240040
-    },
-    "media": "c.media({ nom: 'grok/rose-des-vents', alt: \"Dos d'une personne allongée sous un drap de lin, lumière de feuillage\", cadrage: '45% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
-  },
-  "grok/carte-massages": {
-    "nom": "grok/carte-massages",
-    "source": "recu/grok/carte-massages.jpg",
-    "role": "carte-service",
-    "alt": "Un bol d'huile de massage dorée sur du lin",
-    "grok": true,
-    "mention": "Illustration générée",
-    "beaute": 4,
-    "empreinte": "bdc35bddb610ab85",
-    "ratio": "4:5",
-    "largeurs": [
-      640,
-      1024
-    ],
-    "mobile": null,
-    "cadrage": "43% 50%",
-    "sujet": {
-      "x": 0,
-      "y": 0,
-      "l": 95.5,
-      "h": 100
-    },
-    "zones_calmes": [
-      {
-        "cote": "haut",
-        "score": 0.25,
-        "ton": "clair"
-      },
-      {
-        "cote": "bas",
-        "score": 0.22,
-        "ton": "moyen"
-      },
-      {
-        "cote": "droite",
-        "score": 0.17,
-        "ton": "moyen"
-      },
-      {
-        "cote": "gauche",
-        "score": 0,
-        "ton": "clair"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 165,
-      "width": 1320,
-      "height": 1650,
-      "source": [
-        1320,
-        1980
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [],
-    "fichiers": [
-      "grok/carte-massages-640.webp",
-      "grok/carte-massages-1024.webp"
-    ],
-    "poids": {
-      "grok/carte-massages-640.webp": 69338,
-      "grok/carte-massages-1024.webp": 147700
-    },
-    "media": "c.media({ nom: 'grok/carte-massages', alt: \"Un bol d'huile de massage dorée sur du lin\", cadrage: '43% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
-  },
-  "grok/carte-energetique": {
-    "nom": "grok/carte-energetique",
-    "source": "recu/grok/carte-energetique.jpg",
-    "role": "carte-service",
-    "alt": "Un coussin de lin et une couverture sur une table de soin, un rayon de lumière",
-    "grok": true,
-    "mention": "Illustration générée",
-    "beaute": 4,
-    "empreinte": "9babbfffa71007a4",
-    "ratio": "4:5",
-    "largeurs": [
-      640,
-      1024
-    ],
-    "mobile": null,
-    "cadrage": "36% 50%",
-    "sujet": {
-      "x": 0,
-      "y": 0,
-      "l": 95.5,
-      "h": 100
-    },
-    "zones_calmes": [
-      {
-        "cote": "droite",
-        "score": 0.29,
-        "ton": "moyen"
-      },
-      {
-        "cote": "bas",
-        "score": 0.08,
-        "ton": "moyen"
-      },
-      {
-        "cote": "haut",
-        "score": 0.05,
-        "ton": "moyen"
-      },
-      {
-        "cote": "gauche",
-        "score": 0,
-        "ton": "moyen"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 86,
-      "width": 1320,
-      "height": 1650,
-      "source": [
-        1320,
-        1980
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [],
-    "fichiers": [
-      "grok/carte-energetique-640.webp",
-      "grok/carte-energetique-1024.webp"
-    ],
-    "poids": {
-      "grok/carte-energetique-640.webp": 49192,
-      "grok/carte-energetique-1024.webp": 99886
-    },
-    "media": "c.media({ nom: 'grok/carte-energetique', alt: \"Un coussin de lin et une couverture sur une table de soin, un rayon de lumière\", cadrage: '36% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
-  },
-  "grok/carte-pieds": {
-    "nom": "grok/carte-pieds",
-    "source": "recu/grok/carte-pieds.jpg",
-    "role": "carte-service",
-    "alt": "Des pieds posés sur une serviette, à côté d'un bassin d'eau tiède",
-    "grok": true,
-    "mention": "Illustration générée",
-    "beaute": 4,
-    "empreinte": "70db23cce1124f92",
-    "ratio": "4:5",
-    "largeurs": [
-      640,
-      1024
-    ],
-    "mobile": null,
-    "cadrage": "52% 50%",
-    "sujet": {
-      "x": 0,
-      "y": 0,
-      "l": 95.5,
-      "h": 100
-    },
-    "zones_calmes": [
-      {
-        "cote": "bas",
-        "score": 0.11,
-        "ton": "moyen"
-      },
-      {
-        "cote": "gauche",
-        "score": 0,
-        "ton": "clair"
-      },
-      {
-        "cote": "droite",
-        "score": 0,
-        "ton": "moyen"
-      },
-      {
-        "cote": "haut",
-        "score": 0,
-        "ton": "clair"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 185,
-      "width": 1320,
-      "height": 1650,
-      "source": [
-        1320,
-        1980
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [],
-    "fichiers": [
-      "grok/carte-pieds-640.webp",
-      "grok/carte-pieds-1024.webp"
-    ],
-    "poids": {
-      "grok/carte-pieds-640.webp": 44640,
-      "grok/carte-pieds-1024.webp": 87328
-    },
-    "media": "c.media({ nom: 'grok/carte-pieds', alt: \"Des pieds posés sur une serviette, à côté d'un bassin d'eau tiède\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
-  },
-  "grok/pieds-bandeau": {
-    "nom": "grok/pieds-bandeau",
-    "source": "recu/grok/pieds-bandeau.jpg",
-    "role": "galerie",
-    "alt": "Un bassin de bois rempli d'eau tiède, des serviettes blanches et des feuilles",
-    "grok": true,
-    "mention": "Illustration générée",
-    "beaute": 4,
-    "empreinte": "f774e5c7ddb5025c",
-    "ratio": "21:9",
-    "largeurs": [
-      640,
-      1280,
-      1920,
-      2560
-    ],
-    "mobile": {
-      "ratio": "4:5",
-      "largeurs": [
-        640,
-        1080
-      ],
-      "cadrage": "50% 47%"
-    },
-    "cadrage": "48% 50%",
-    "sujet": {
-      "x": 0,
-      "y": 0,
-      "l": 96.9,
-      "h": 100
-    },
-    "zones_calmes": [
-      {
-        "cote": "droite",
-        "score": 0.03,
-        "ton": "clair"
-      },
-      {
-        "cote": "gauche",
-        "score": 0,
-        "ton": "moyen"
-      },
-      {
-        "cote": "haut",
-        "score": 0,
-        "ton": "clair"
-      },
-      {
-        "cote": "bas",
-        "score": 0,
-        "ton": "moyen"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 90,
-      "width": 1792,
-      "height": 768,
-      "source": [
-        1792,
-        1008
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [
-      "agrandie 1,43 fois (source de 1792 px après recadrage)"
-    ],
-    "fichiers": [
-      "grok/pieds-bandeau-640.webp",
-      "grok/pieds-bandeau-1280.webp",
-      "grok/pieds-bandeau-1920.webp",
-      "grok/pieds-bandeau-2560.webp",
-      "grok/pieds-bandeau-mobile-640.webp",
-      "grok/pieds-bandeau-mobile-1080.webp"
-    ],
-    "poids": {
-      "grok/pieds-bandeau-640.webp": 29298,
-      "grok/pieds-bandeau-1280.webp": 79006,
-      "grok/pieds-bandeau-1920.webp": 124044,
-      "grok/pieds-bandeau-2560.webp": 172660,
-      "grok/pieds-bandeau-mobile-640.webp": 46352,
-      "grok/pieds-bandeau-mobile-1080.webp": 85028
-    },
-    "media": "c.media({ nom: 'grok/pieds-bandeau', alt: \"Un bassin de bois rempli d'eau tiède, des serviettes blanches et des feuilles\", cadrage: '48% 50%', cadrageMobile: '50% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '21 / 9' })"
-  },
-  "grok/epilation": {
-    "nom": "grok/epilation",
-    "source": "recu/grok/epilation.jpg",
-    "role": "vignette",
-    "alt": "Un pot de pâte de sucre dorée, un citron coupé et un verre d'eau",
-    "grok": true,
-    "mention": "Illustration générée",
-    "beaute": 4,
-    "empreinte": "20862d0cebfcfc0e",
-    "ratio": "4:3",
-    "largeurs": [
-      640,
-      1024
-    ],
-    "mobile": null,
-    "cadrage": "48% 37%",
-    "sujet": {
-      "x": 0,
-      "y": 0,
-      "l": 100,
-      "h": 86.4
-    },
-    "zones_calmes": [
-      {
-        "cote": "bas",
-        "score": 0.24,
-        "ton": "clair"
-      },
-      {
-        "cote": "droite",
-        "score": 0.19,
-        "ton": "clair"
-      },
-      {
-        "cote": "haut",
-        "score": 0.04,
-        "ton": "clair"
-      },
-      {
-        "cote": "gauche",
-        "score": 0,
-        "ton": "moyen"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 0,
-      "width": 1536,
-      "height": 1152,
-      "source": [
-        1728,
-        1152
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [],
-    "fichiers": [
-      "grok/epilation-640.webp",
-      "grok/epilation-1024.webp"
-    ],
-    "poids": {
-      "grok/epilation-640.webp": 31440,
-      "grok/epilation-1024.webp": 66390
-    },
-    "media": "c.media({ nom: 'grok/epilation', alt: \"Un pot de pâte de sucre dorée, un citron coupé et un verre d'eau\", cadrage: '48% 37%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
   "grok/cabanon-lac": {
     "nom": "grok/cabanon-lac",

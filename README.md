@@ -1,10 +1,10 @@
-# Zen la vie — maquette v1
+# Zen la vie — maquette v2
 
 Maquette de démonstration du futur site de **Zen la vie** (Sandra Cedraschi, espace bien-être à Font, Estavayer-le-Lac).
 Adresse : https://zen-lavie-maquette.vercel.app · site actuel : https://www.zen-lavie.com
 
 Direction « Sous les arbres » : lin, vert forêt du logo, terre cuite ; Castoro et Albert Sans ; ombres de feuillage vivantes,
-rose des vents, gouttes de l'Aromatouch, 32 points de l'Access Bars, empreintes de pas, rive du lac ; voile de transition en vague.
+boussole à tourner qui propose un soin, tiroir Rendez-vous, carte forfait à tamponner, gouttes de l'Aromatouch, 32 points de l'Access Bars, empreintes de pas, rive du lac ; voile de transition en vague.
 
 Pages : accueil, Les soins, Pieds & beauté, Sandra & le cabanon, Contact, 404.
 
@@ -16,6 +16,8 @@ Pages : accueil, Les soins, Pieds & beauté, Sandra & le cabanon, Contact, 404.
 - Hébergeur : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (adresse vérifiée le 1er décembre 2026).
 - Assurances professionnelles, éventuelles reconnaissances (ASCA, RME…) : aucune n'est citée sur le site actuel, rien n'est affiché.
 - Crédits : les images marquées « Illustration générée » ont été créées par IA (Grok). Garder la mention sur le site final.
+
+- **Images en attente** : 7 illustrations Grok v2 (`recu/grok/*-v2.jpg`, consignes dans `plan-images.json`) ; tant qu'elles manquent, `produire.mjs` signale 7 sources introuvables et les images v1 restent en place.
 
 Informations retirées ou remplacées faute de source :
 - **Massage 5 Continents** (Les soins) : aucune description sur le site actuel ; phrase d'attente « Sandra vous le présente volontiers au téléphone ».

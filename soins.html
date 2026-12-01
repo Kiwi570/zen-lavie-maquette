@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -53,14 +53,14 @@ document.querySelectorAll('[data-statut]:not([data-statut-fait])').forEach(funct
 document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribute('data-jour')===jour)el.setAttribute('data-aujourdhui','')});};</script>
 <link rel="preload" href="/assets/fonts/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F4EFE6">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -95,7 +95,7 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
       <ul><li><a href="/soins" data-libelle="Les soins" aria-current="page">Les soins</a></li><li><a href="/pieds-beaute" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li><a href="/sandra-cabanon" data-libelle="Sandra &amp; le cabanon">Sandra &amp; le cabanon</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
-      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+      <button type="button" class="bouton avec-js" data-tiroir-rdv>Rendez-vous</button><a href="/contact#rendez-vous" class="bouton sans-js" data-libelle="Contact">Rendez-vous</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
     </div>
@@ -120,7 +120,7 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/soins" class="menu-lien" data-libelle="Les soins" aria-current="page">Les soins</a></li><li style="--i:2"><a href="/pieds-beaute" class="menu-lien" data-libelle="Pieds &amp; beauté">Pieds &amp; beauté</a></li><li style="--i:3"><a href="/sandra-cabanon" class="menu-lien" data-libelle="Sandra &amp; le cabanon">Sandra &amp; le cabanon</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
-  <p class="menu-actions"><a class="bouton" href="tel:+41784034770">Appeler 078 403 47 70</a> <a href="/contact#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Rendez-vous</a></p>
+  <p class="menu-actions"><a class="bouton" href="tel:+41784034770">Appeler 078 403 47 70</a> <button type="button" class="bouton bouton--contour avec-js" data-tiroir-rdv>Rendez-vous</button><a href="/contact#rendez-vous" class="bouton bouton--contour sans-js" data-libelle="Contact">Rendez-vous</a></p>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="ouv ouv-scindee" id="debut">
@@ -133,7 +133,7 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
     <p class="ouv-prix" data-anime="gsap" data-ouv-suite data-info-cle><span class="ouv-prix-des">dès</span> <strong data-prix>50</strong> <span class="ouv-prix-unite">CHF</span></p>
     <p class="ouv-intro ouv-intro--sombre masque-ecran-bas" data-anime="gsap" data-ouv-suite>Sept soins, de 30 minutes à 1 h 30. Tarif réduit pour les rentiers AVS, AI et les étudiants.</p>
     <p class="ouv-actions" data-anime="gsap" data-ouv-suite>
-      <a href="/contact#rendez-vous" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Prendre rendez-vous</a>
+      <button type="button" class="bouton avec-js" data-tiroir-rdv data-action-principale data-survol="magnetique">Prendre rendez-vous</button><a href="/contact#rendez-vous" class="bouton sans-js" data-libelle="Contact" data-action-principale data-survol="magnetique">Prendre rendez-vous</a>
       <a class="bouton bouton--contour" href="#forfait" data-sans-transition>Composer un forfait</a>
     </p>
   </div>
@@ -160,97 +160,51 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
     <p class="surtitre" data-anime>Massages &amp; huiles</p>
     <h2 data-anime="lignes">Trois massages, <em>un même soin du détail.</em></h2>
   </div>
-  <article class="soin-grand" id="rose-des-vents">
-    <div class="rose-visuel">
-      <figure class="media rose-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <div class="cartes-massages">
+    <article class="carte-massage" id="rose-des-vents">
+      <figure class="media cm-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/rose-des-vents-1400.webp" srcset="/assets/images/grok/rose-des-vents-640.webp 640w, /assets/images/grok/rose-des-vents-1024.webp 1024w, /assets/images/grok/rose-des-vents-1400.webp 1400w" sizes="(max-width: 760px) 90vw, 40vw" alt="Dos d&#39;une personne allongée sous un drap de lin, lumière de feuillage" width="1400" height="1750" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/rose-des-vents-1400.webp" srcset="/assets/images/grok/rose-des-vents-640.webp 640w, /assets/images/grok/rose-des-vents-1024.webp 1024w, /assets/images/grok/rose-des-vents-1400.webp 1400w" sizes="(max-width: 760px) 92vw, 30vw" alt="Dos d&#39;une personne allongée sous un drap de lin, lumière de feuillage" width="1400" height="1750" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-      <svg class="rose-svg" viewBox="-110 -110 220 220" role="img" aria-label="Rose des vents" data-effet="rose-des-vents">
-  <g class="rose-cadre" fill="none" stroke="currentColor">
-    <circle r="100" stroke-width=".8" data-fx-trait/>
-    <circle r="78" stroke-width=".5" stroke-dasharray="1.5 3.2"/>
-    <circle r="40" stroke-width=".6" data-fx-trait/>
-  </g>
-  <g class="rose-aiguilles">
-    <path d="M0 -96 L10 -10 L0 0 Z" class="r-clair"/><path d="M0 -96 L-10 -10 L0 0 Z" class="r-fonce"/>
-    <path d="M96 0 L10 10 L0 0 Z" class="r-clair"/><path d="M96 0 L10 -10 L0 0 Z" class="r-fonce"/>
-    <path d="M0 96 L-10 10 L0 0 Z" class="r-clair"/><path d="M0 96 L10 10 L0 0 Z" class="r-fonce"/>
-    <path d="M-96 0 L-10 -10 L0 0 Z" class="r-clair"/><path d="M-96 0 L-10 10 L0 0 Z" class="r-fonce"/>
-    <path d="M48 -48 L6 -2 L2 -6 Z" class="r-petit"/><path d="M48 48 L2 6 L6 2 Z" class="r-petit"/>
-    <path d="M-48 48 L-6 2 L-2 6 Z" class="r-petit"/><path d="M-48 -48 L-2 -6 L-6 -2 Z" class="r-petit"/>
-    <circle r="5" class="r-centre"/>
-  </g>
-  <g class="rose-lettres" font-size="15">
-    <text x="0" y="-104" text-anchor="middle">N</text>
-    <text x="106" y="5" text-anchor="start">E</text>
-    <text x="0" y="117" text-anchor="middle">S</text>
-    <text x="-106" y="5" text-anchor="end">O</text>
-  </g>
-</svg>
-    </div>
-    <div class="soin-texte">
-      <h3 data-anime="lignes">Massage Rose des Vents</h3>
-      <p data-anime>Un massage du corps entier, puissant et enveloppant, qui va chercher les tensions profondes. Ses gestes équilibrent le yin et le yang, avec des huiles essentielles, pour retrouver sa boussole intérieure.</p>
-      <p data-anime class="texte-doux">Il a été créé à quatre, en réunissant les savoirs et les gestes de chacun : comme les quatre points cardinaux d&#39;une rose des vents.</p>
-      <div data-anime><dl class="fiche-prix">
+      <h3>Massage Rose des Vents</h3>
+      <p>Un massage du corps entier, puissant et enveloppant, qui va chercher les tensions profondes. Ses gestes équilibrent le yin et le yang, avec des huiles essentielles, pour retrouver sa boussole intérieure.</p>
+      <details class="plus"><summary>En savoir plus</summary><p>Il a été créé à quatre, en réunissant les savoirs et les gestes de chacun : comme les quatre points cardinaux d&#39;une rose des vents.</p></details>
+      <dl class="fiche-prix">
   <div><dt>Durée</dt><dd>1 h 15</dd></div>
   <div><dt>Prix</dt><dd data-prix>100.–</dd></div>
   <div><dt>AVS / AI / étudiant</dt><dd data-prix>85.–</dd></div>
-</dl><a href="/contact?soin=rose-des-vents#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a></div>
-    </div>
-  </article>
-  <article class="soin-grand soin-grand--inverse" id="cinq-continents">
-    <figure class="media soin-media" data-grok data-anime="rideau" style="--cadrage:50% 60%">
+</dl><button type="button" class="bouton bouton--petit avec-js" data-tiroir-rdv data-soin="rose-des-vents">Prendre rendez-vous</button><a href="/contact?soin=rose-des-vents#rendez-vous" class="bouton bouton--petit sans-js" data-libelle="Contact">Prendre rendez-vous</a>
+    </article>
+    <article class="carte-massage" id="cinq-continents">
+      <figure class="media cm-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 60%">
   <picture>
-    <img src="/assets/images/grok/carte-massages-1024.webp" srcset="/assets/images/grok/carte-massages-640.webp 640w, /assets/images/grok/carte-massages-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 40vw" alt="" width="1024" height="1280" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/carte-massages-1024.webp" srcset="/assets/images/grok/carte-massages-640.webp 640w, /assets/images/grok/carte-massages-1024.webp 1024w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="1024" height="1280" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="soin-texte">
-      <h3 data-anime="lignes">Massage 5 Continents</h3>
-      <p data-anime>Le deuxième grand massage de la carte, à la même durée que la Rose des Vents. Sandra vous le présente volontiers au téléphone.</p>
-      <div data-anime><dl class="fiche-prix">
+      <h3>Massage 5 Continents</h3>
+      <p>Le deuxième grand massage de la carte, à la même durée que la Rose des Vents. Sandra vous le présente volontiers au téléphone.</p>
+      <dl class="fiche-prix">
   <div><dt>Durée</dt><dd>1 h 15</dd></div>
   <div><dt>Prix</dt><dd data-prix>100.–</dd></div>
   <div><dt>AVS / AI / étudiant</dt><dd data-prix>85.–</dd></div>
-</dl><a href="/contact?soin=cinq-continents#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a></div>
-    </div>
-  </article>
-</section>
-<section class="aromatouch" id="aromatouch">
-  <div class="conteneur aroma-grille">
-    <div class="soin-texte">
-      <p class="surtitre" data-anime>Aromatouch</p>
-      <h2 data-anime="lignes">Quatre étapes, <em>deux huiles à chaque fois.</em></h2>
-      <p data-anime>Une technique aux huiles essentielles dôTERRA. Sandra les applique le long de la colonne et sous la plante des pieds, avec une musique douce et des gestes légers.</p>
-      <p data-anime class="texte-doux">Des huiles essentielles appliquées le long de la colonne et sous la plante des pieds, en quatre étapes de deux huiles. Musique douce, parfums, gestes légers. Adapté aux enfants et aux femmes enceintes, avec d&#39;autres huiles.</p>
-      <div data-anime><dl class="fiche-prix">
+</dl><button type="button" class="bouton bouton--petit avec-js" data-tiroir-rdv data-soin="cinq-continents">Prendre rendez-vous</button><a href="/contact?soin=cinq-continents#rendez-vous" class="bouton bouton--petit sans-js" data-libelle="Contact">Prendre rendez-vous</a>
+    </article>
+    <article class="carte-massage" id="aromatouch">
+      <div class="cm-media gouttes" data-effet="gouttes" data-visuel aria-hidden="true">
+        <span class="gouttes-ligne"></span>
+        <div class="etape"><span class="etape-num">1</span><span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span></div><div class="etape"><span class="etape-num">2</span><span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span></div><div class="etape"><span class="etape-num">3</span><span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span></div><div class="etape"><span class="etape-num">4</span><span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span></div>
+        <span class="gouttes-legende">Quatre étapes, deux huiles à chaque fois.</span>
+      </div>
+      <h3>Aromatouch</h3>
+      <p>Des huiles essentielles appliquées le long de la colonne et sous la plante des pieds, en quatre étapes de deux huiles. Musique douce, parfums, gestes légers. Adapté aux enfants et aux femmes enceintes, avec d&#39;autres huiles.</p>
+      <details class="plus"><summary>En savoir plus</summary><p>Une technique aux huiles essentielles dôTERRA. Sandra les applique le long de la colonne et sous la plante des pieds, avec une musique douce et des gestes légers.</p></details>
+      <dl class="fiche-prix">
   <div><dt>Durée</dt><dd>45 min</dd></div>
   <div><dt>Prix</dt><dd data-prix>90.–</dd></div>
   <div><dt>AVS / AI / étudiant</dt><dd data-prix>75.–</dd></div>
-</dl><a href="/contact?soin=aromatouch#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a></div>
-    </div>
-    <div class="gouttes" data-effet="gouttes" data-visuel aria-hidden="true">
-      <span class="gouttes-ligne"></span>
-      <div class="etape">
-        <span class="etape-num">Étape 1</span>
-        <span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span>
-        <span class="etape-huiles">2 huiles</span>
-      </div><div class="etape">
-        <span class="etape-num">Étape 2</span>
-        <span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span>
-        <span class="etape-huiles">2 huiles</span>
-      </div><div class="etape">
-        <span class="etape-num">Étape 3</span>
-        <span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span>
-        <span class="etape-huiles">2 huiles</span>
-      </div><div class="etape">
-        <span class="etape-num">Étape 4</span>
-        <span class="etape-gouttes"><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg><svg class="goutte" viewBox="0 0 40 56"><path d="M20 2 C 20 2 3 26 3 37 A 17 17 0 0 0 37 37 C 37 26 20 2 20 2 Z"/></svg></span>
-        <span class="etape-huiles">2 huiles</span>
-      </div>
-    </div>
+</dl><button type="button" class="bouton bouton--petit avec-js" data-tiroir-rdv data-soin="aromatouch">Prendre rendez-vous</button><a href="/contact?soin=aromatouch#rendez-vous" class="bouton bouton--petit sans-js" data-libelle="Contact">Prendre rendez-vous</a>
+    </article>
   </div>
 </section>
 <section class="energetique conteneur" id="energetique">
@@ -258,56 +212,54 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
     <p class="surtitre" data-anime>Access Consciousness</p>
     <h2 data-anime="lignes">Des soins tout habillé, <em>par le toucher.</em></h2>
   </div>
-  <article class="soin-grand" id="access-bars">
-    <figure class="tete32" data-visuel>
-      <svg viewBox="0 0 300 330" role="img" aria-label="Le toucher de l&#39;Access Bars se pose sur 32 points de la tête, sans huile, tout habillé." data-effet="trente-deux">
-        <path class="tete-contour" pathLength="1" d="M150 44 C 214 44 252 92 252 152 C 252 190 238 214 226 230 C 222 256 222 282 230 312 L 98 312 C 104 290 104 272 96 258 C 76 256 62 246 62 228 L 62 212 C 52 208 46 200 52 188 L 64 166 C 58 100 92 44 150 44 Z"/>
-        <g class="points">&lt;circle class=&quot;point&quot; cx=&quot;55.7&quot; cy=&quot;166.6&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;54.8&quot; cy=&quot;138.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;63.6&quot; cy=&quot;111.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;81.1&quot; cy=&quot;88.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;105.7&quot; cy=&quot;71.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;134.7&quot; cy=&quot;62.8&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;165.3&quot; cy=&quot;62.8&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;194.3&quot; cy=&quot;71.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;218.9&quot; cy=&quot;88.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;236.4&quot; cy=&quot;111.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;245.2&quot; cy=&quot;138.5&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;244.3&quot; cy=&quot;166.6&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;76.9&quot; cy=&quot;160.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;77.9&quot; cy=&quot;134.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;89.4&quot; cy=&quot;111.0&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;109.7&quot; cy=&quot;92.9&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;135.9&quot; cy=&quot;83.2&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;164.1&quot; cy=&quot;83.2&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;190.3&quot; cy=&quot;92.9&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;210.6&quot; cy=&quot;111.0&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;222.1&quot; cy=&quot;134.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;223.1&quot; cy=&quot;160.7&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;100.0&quot; cy=&quot;151.3&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;109.0&quot; cy=&quot;123.6&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;134.3&quot; cy=&quot;106.3&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;165.7&quot; cy=&quot;106.3&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;191.0&quot; cy=&quot;123.6&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;200.0&quot; cy=&quot;151.3&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;124.2&quot; cy=&quot;146.9&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;138.0&quot; cy=&quot;128.8&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;162.0&quot; cy=&quot;128.8&quot; r=&quot;5&quot;/&gt;&lt;circle class=&quot;point&quot; cx=&quot;175.8&quot; cy=&quot;146.9&quot; r=&quot;5&quot;/&gt;</g>
-      </svg>
-      <figcaption><strong>32 points</strong></figcaption>
-    </figure>
-    <div class="soin-texte">
-      <h3 data-anime="lignes">Access Bars</h3>
-      <p data-anime>Un toucher léger sur 32 points de la tête, tout habillé. Sandra le compare à vider sa boîte mail : on laisse partir les points de vue et les jugements accumulés. Possible pour les enfants et les femmes enceintes.</p>
-      <div data-anime><dl class="fiche-prix">
+  <div class="energie-grille">
+    <article class="carte-access" id="access-bars">
+      <figure class="tete32" data-visuel>
+        <svg viewBox="0 0 300 330" role="img" aria-label="Le toucher de l&#39;Access Bars se pose sur 32 points de la tête, sans huile, tout habillé." data-effet="trente-deux">
+          <path class="tete-contour" pathLength="1" d="M150 44 C 214 44 252 92 252 152 C 252 190 238 214 226 230 C 222 256 222 282 230 312 L 98 312 C 104 290 104 272 96 258 C 76 256 62 246 62 228 L 62 212 C 52 208 46 200 52 188 L 64 166 C 58 100 92 44 150 44 Z"/>
+          <g class="points"><circle class="point" cx="55.7" cy="166.6" r="5"/><circle class="point" cx="54.8" cy="138.5" r="5"/><circle class="point" cx="63.6" cy="111.5" r="5"/><circle class="point" cx="81.1" cy="88.5" r="5"/><circle class="point" cx="105.7" cy="71.7" r="5"/><circle class="point" cx="134.7" cy="62.8" r="5"/><circle class="point" cx="165.3" cy="62.8" r="5"/><circle class="point" cx="194.3" cy="71.7" r="5"/><circle class="point" cx="218.9" cy="88.5" r="5"/><circle class="point" cx="236.4" cy="111.5" r="5"/><circle class="point" cx="245.2" cy="138.5" r="5"/><circle class="point" cx="244.3" cy="166.6" r="5"/><circle class="point" cx="76.9" cy="160.7" r="5"/><circle class="point" cx="77.9" cy="134.7" r="5"/><circle class="point" cx="89.4" cy="111.0" r="5"/><circle class="point" cx="109.7" cy="92.9" r="5"/><circle class="point" cx="135.9" cy="83.2" r="5"/><circle class="point" cx="164.1" cy="83.2" r="5"/><circle class="point" cx="190.3" cy="92.9" r="5"/><circle class="point" cx="210.6" cy="111.0" r="5"/><circle class="point" cx="222.1" cy="134.7" r="5"/><circle class="point" cx="223.1" cy="160.7" r="5"/><circle class="point" cx="100.0" cy="151.3" r="5"/><circle class="point" cx="109.0" cy="123.6" r="5"/><circle class="point" cx="134.3" cy="106.3" r="5"/><circle class="point" cx="165.7" cy="106.3" r="5"/><circle class="point" cx="191.0" cy="123.6" r="5"/><circle class="point" cx="200.0" cy="151.3" r="5"/><circle class="point" cx="124.2" cy="146.9" r="5"/><circle class="point" cx="138.0" cy="128.8" r="5"/><circle class="point" cx="162.0" cy="128.8" r="5"/><circle class="point" cx="175.8" cy="146.9" r="5"/></g>
+        </svg>
+        <figcaption><strong>32 points</strong></figcaption>
+      </figure>
+      <div class="carte-access-texte">
+        <p class="badge">Habillé</p>
+        <h3>Access Bars</h3>
+        <p>Un toucher léger sur 32 points de la tête, tout habillé. Sandra le compare à vider sa boîte mail : on laisse partir les points de vue et les jugements accumulés. Possible pour les enfants et les femmes enceintes.</p>
+        <dl class="fiche-prix">
   <div><dt>Durée</dt><dd>1 h</dd></div>
   <div><dt>Prix</dt><dd data-prix>90.–</dd></div>
   <div><dt>AVS / AI / étudiant</dt><dd data-prix>75.–</dd></div>
-</dl><a href="/contact?soin=access-bars#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a></div>
-    </div>
-  </article>
-  <div class="cartes-soins">
-    <article class="carte-soin" id="mtvss" data-fx="vitesse" data-fx-force="1.5">
-      <p class="badge">Habillé</p>
-      <h3>MTVSS</h3>
-      <p>Les mains posées de part et d&#39;autre du corps, des pieds à la tête, tout habillé. Une séance Access est conseillée la semaine suivante.</p>
-      <dl class="fiche-prix">
+</dl><button type="button" class="bouton bouton--petit avec-js" data-tiroir-rdv data-soin="access-bars">Prendre rendez-vous</button><a href="/contact?soin=access-bars#rendez-vous" class="bouton bouton--petit sans-js" data-libelle="Contact">Prendre rendez-vous</a>
+      </div>
+    </article>
+    <div class="autres-soins">
+      <p class="autres-titre">Trois autres soins, tout habillé</p>
+      <article class="soin-ligne" id="mtvss">
+        <h3>MTVSS</h3>
+        <p>Les mains posées de part et d&#39;autre du corps, des pieds à la tête, tout habillé. Une séance Access est conseillée la semaine suivante.</p>
+        <div class="soin-ligne-bas"><dl class="fiche-prix">
   <div><dt>Durée</dt><dd>1 h 30 ou plus</dd></div>
   <div><dt>Prix</dt><dd data-prix>100.–</dd></div>
   <div><dt>AVS / AI / étudiant</dt><dd data-prix>85.–</dd></div>
-</dl>
-      <a href="/contact?soin=mtvss#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a>
-    </article><article class="carte-soin" id="mimetismes" data-fx="vitesse" data-fx-force="1.5">
-      <p class="badge">Habillé</p>
-      <h3>Mimétismes biomimétiques</h3>
-      <p>Allongé en position fœtale, une main sur l&#39;occiput, l&#39;autre sur le sacrum, pour lâcher les schémas pris chez les autres. La durée suit le ressenti.</p>
-      <dl class="fiche-prix">
+</dl><button type="button" class="bouton bouton--petit avec-js" data-tiroir-rdv data-soin="mtvss">Prendre rendez-vous</button><a href="/contact?soin=mtvss#rendez-vous" class="bouton bouton--petit sans-js" data-libelle="Contact">Prendre rendez-vous</a></div>
+      </article><article class="soin-ligne" id="mimetismes">
+        <h3>Mimétismes biomimétiques</h3>
+        <p>Allongé en position fœtale, une main sur l&#39;occiput, l&#39;autre sur le sacrum, pour lâcher les schémas pris chez les autres. La durée suit le ressenti.</p>
+        <div class="soin-ligne-bas"><dl class="fiche-prix">
   <div><dt>Durée</dt><dd>env. 30 min</dd></div>
   <div><dt>Prix</dt><dd data-prix>50.–</dd></div>
   <div><dt>AVS / AI / étudiant</dt><dd data-prix>40.–</dd></div>
-</dl>
-      <a href="/contact?soin=mimetismes#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a>
-    </article><article class="carte-soin" id="lifting" data-fx="vitesse" data-fx-force="1.5">
-      <p class="badge">Habillé</p>
-      <h3>Lifting facial énergétique</h3>
-      <p>Un toucher doux sur le visage, le cou et le haut du corps, habillé et allongé. Une méthode énergétique, pas un soin esthétique : 20 séances conseillées, puis une séance Access.</p>
-      <dl class="fiche-prix">
+</dl><button type="button" class="bouton bouton--petit avec-js" data-tiroir-rdv data-soin="mimetismes">Prendre rendez-vous</button><a href="/contact?soin=mimetismes#rendez-vous" class="bouton bouton--petit sans-js" data-libelle="Contact">Prendre rendez-vous</a></div>
+      </article><article class="soin-ligne" id="lifting">
+        <h3>Lifting facial énergétique</h3>
+        <p>Un toucher doux sur le visage, le cou et le haut du corps, habillé et allongé. Une méthode énergétique, pas un soin esthétique : 20 séances conseillées, puis une séance Access.</p>
+        <div class="soin-ligne-bas"><dl class="fiche-prix">
   <div><dt>Durée</dt><dd>1 h</dd></div>
   <div><dt>Prix</dt><dd data-prix>90.–</dd></div>
   <div><dt>AVS / AI / étudiant</dt><dd data-prix>75.–</dd></div>
-</dl>
-      <a href="/contact?soin=lifting#rendez-vous" class="lien-fleche" data-libelle="Contact">Prendre rendez-vous</a>
-    </article>
+</dl><button type="button" class="bouton bouton--petit avec-js" data-tiroir-rdv data-soin="lifting">Prendre rendez-vous</button><a href="/contact?soin=lifting#rendez-vous" class="bouton bouton--petit sans-js" data-libelle="Contact">Prendre rendez-vous</a></div>
+      </article>
+    </div>
   </div>
 </section>
 <section class="forfait" id="forfait">
@@ -393,7 +345,11 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
         </ul>
       </div>
       <aside class="forfait-total" aria-label="Forfait à la carte">
-        <div class="ft-jauge" aria-hidden="true"><span data-sortie="jauge"></span><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="ft-carte" aria-hidden="true" data-grille="retour" data-effet="tampons">
+          <p class="ft-carte-titre">Carte forfait · Zen la vie</p>
+          <div class="ft-cases"><span class="ft-case"><img class="ft-tampon" src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101"></span><span class="ft-case"><img class="ft-tampon" src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101"></span><span class="ft-case"><img class="ft-tampon" src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101"></span><span class="ft-case"><img class="ft-tampon" src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101"></span><span class="ft-case"><img class="ft-tampon" src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101"></span><span class="ft-plus" data-sortie="plus"></span></div>
+          <span class="ft-sceau">−10.– par soin</span>
+        </div>
         <p class="ft-nombre"><strong data-sortie="nombre">0</strong> séances</p>
         <dl class="ft-montants">
           <div><dt>Sans forfait</dt><dd data-sortie="normal" data-prix>0.–</dd></div>
@@ -405,7 +361,7 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
     </div>
     <div class="forfait-bas">
       <p class="texte-doux">Validité : 3 mois après l&#39;achat. Non remboursable, non cumulable avec d&#39;autres offres. La carte peut servir à plusieurs personnes annoncées par le titulaire. Calcul indicatif d&#39;après la carte des forfaits.</p>
-      <a href="/contact?soin=forfait#rendez-vous" class="bouton" data-libelle="Contact" data-survol="magnetique">En parler à Sandra</a>
+      <button type="button" class="bouton avec-js" data-tiroir-rdv data-soin="forfait" data-survol="magnetique">En parler à Sandra</button><a href="/contact?soin=forfait#rendez-vous" class="bouton sans-js" data-libelle="Contact" data-survol="magnetique">En parler à Sandra</a>
     </div>
   </div>
 </section>
@@ -442,7 +398,7 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
     <p class="appel-texte" data-anime>Sandra vous répond au téléphone et la réservation en ligne est ouverte jour et nuit.</p>
     <p class="statut statut--clair" data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Lundi à mercredi : 8 h – 12 h et 14 h – 21 h</span></p><script>window.zlStatut&&zlStatut()</script>
     <p class="appel-actions" data-anime>
-      <a href="/contact#rendez-vous" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Prendre rendez-vous</a>
+      <button type="button" class="bouton bouton--clair avec-js" data-tiroir-rdv data-survol="magnetique">Prendre rendez-vous</button><a href="/contact#rendez-vous" class="bouton bouton--clair sans-js" data-libelle="Contact" data-survol="magnetique">Prendre rendez-vous</a>
       <a class="bouton bouton--contour" href="tel:+41784034770" data-survol="magnetique">Appeler le 078 403 47 70</a>
     </p>
   </div>
@@ -476,7 +432,24 @@ document.querySelectorAll('[data-jour]').forEach(function(el){if(+el.getAttribut
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+41784034770">Appeler</a>
-  <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+  <button type="button" class="bouton avec-js" data-tiroir-rdv>Rendez-vous</button><a href="/contact#rendez-vous" class="bouton sans-js" data-libelle="Contact">Rendez-vous</a>
+</div>
+<div class="tiroir" id="tiroir-rdv" role="dialog" aria-modal="true" aria-labelledby="tiroir-titre" hidden data-recouvrement data-soins="{&quot;rose-des-vents&quot;:&quot;Massage Rose des Vents · 1 h 15 · 100.–&quot;,&quot;cinq-continents&quot;:&quot;Massage 5 Continents · 1 h 15 · 100.–&quot;,&quot;aromatouch&quot;:&quot;Aromatouch · 45 min · 90.–&quot;,&quot;access-bars&quot;:&quot;Access Bars · 1 h · 90.–&quot;,&quot;mtvss&quot;:&quot;MTVSS · 1 h 30 ou plus · 100.–&quot;,&quot;mimetismes&quot;:&quot;Mimétismes biomimétiques · env. 30 min · 50.–&quot;,&quot;lifting&quot;:&quot;Lifting facial énergétique · 1 h · 90.–&quot;,&quot;pedicure&quot;:&quot;Pédicure complète · 1 h 15 · 80.–&quot;,&quot;epilation&quot;:&quot;Épilation à la cire orientale&quot;,&quot;forfait&quot;:&quot;Forfait à la carte&quot;}">
+  <div class="tiroir-fond" data-tiroir-fermer></div>
+  <div class="tiroir-panneau">
+    <button type="button" class="tiroir-fermer" data-tiroir-fermer aria-label="Fermer"><span aria-hidden="true">×</span></button>
+    <img class="tiroir-logo" src="/assets/images/logo-marque-160.webp" alt="" width="160" height="101">
+    <p class="surtitre">Rendez-vous</p>
+    <h2 id="tiroir-titre">Prendre rendez-vous</h2>
+    <p class="tiroir-soin" data-tiroir-soin hidden></p>
+    <p class="statut " data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Lundi à mercredi : 8 h – 12 h et 14 h – 21 h</span></p><script>window.zlStatut&&zlStatut()</script>
+    <ul class="tiroir-choix">
+      <li><a class="choix choix--principal" href="https://app.healthadvisor.ch/bookings/b7f31357445c4bde95bd2e0b81ca78c1" target="_blank" rel="noopener"><span class="choix-titre">Réserver en ligne</span><span class="choix-texte">Choisissez le soin et l&#39;heure, jour et nuit</span><span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li>
+      <li><a class="choix" href="tel:+41784034770"><span class="choix-titre">Appeler Sandra</span><span class="choix-texte">078 403 47 70</span></a></li>
+      <li><a class="choix" href="/contact#rendez-vous" data-tiroir-message data-libelle="Contact"><span class="choix-titre">Laisser un message</span><span class="choix-texte">Sandra vous rappelle</span></a></li>
+    </ul>
+    <p class="tiroir-note">Paiement sur place, en espèces ou par Twint.</p>
+  </div>
 </div>
 </body>
 </html>

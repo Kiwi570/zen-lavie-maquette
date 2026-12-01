@@ -1,7 +1,7 @@
 /* Pieds & beauté : grand titre centré puis bandeau panoramique traversé par des empreintes,
    pédicure (tarifs et vraies photos), épilation à la cire orientale (ingrédients, onglets Elle / Lui). */
 import { html } from '../../outils/gabarit.mjs';
-import { prix, appelFinal } from '../gabarits/blocs.mjs';
+import { prix, appelFinal, rdv } from '../gabarits/blocs.mjs';
 import { empreintes } from './accueil.mjs';
 
 export const page = { cle: 'pieds-beaute', fichier: 'pieds-beaute', imagePartage: 'grok/pieds-bandeau-1280.webp' };
@@ -20,7 +20,7 @@ export default (c) => {
     </h1>
     <p class="ouv-intro ouv-intro--sombre masque-ecran-bas" data-anime="gsap" data-ouv-suite>${c.t('piedsPage.tete.texte')}</p>
     <p class="ouv-actions" data-anime="gsap" data-ouv-suite>
-      ${c.lien('contact', { ancre: 'rendez-vous', params: 'soin=pedicure', classe: 'bouton', texte: c.t('piedsPage.tete.reserver'), attrs: 'data-action-principale data-survol="magnetique"' })}
+      ${rdv(c, { texte: c.t('piedsPage.tete.reserver'), soin: 'pedicure', attrs: 'data-action-principale data-survol="magnetique"' })}
       <span class="pastille-prix" data-info-cle>${c.t('accueil.pieds.p1')} · <strong data-prix>${prix(60)}</strong></span>
     </p>
   </div>
@@ -71,7 +71,7 @@ export default (c) => {
         <div role="tabpanel" id="panneau-lui" aria-labelledby="onglet-lui">${liste(p.lui)}</div>
       </div>
       <p class="texte-doux" data-anime>${c.t('piedsPage.epilation.supplement')} ${c.t('piedsPage.epilation.variation')} ${c.t('piedsPage.epilation.respect')}</p>
-      <p data-anime>${c.lien('contact', { ancre: 'rendez-vous', params: 'soin=epilation', classe: 'bouton', texte: c.t('piedsPage.tete.reserver'), attrs: 'data-survol="magnetique"' })}</p>
+      <p data-anime>${rdv(c, { texte: c.t('piedsPage.tete.reserver'), soin: 'epilation', attrs: 'data-survol="magnetique"' })}</p>
     </div>
   </div>
 </section>

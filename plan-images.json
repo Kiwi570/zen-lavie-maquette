@@ -64,7 +64,7 @@
   "alt": "Le fauteuil de pédicure vert de Zen la vie"
  },
  {
-  "source": "recu/site/pied-vernis.jpg",
+  "source": "recu/site/pied-vernis-retouche.jpg",
   "nom": "pied-vernis",
   "role": "vignette",
   "ratio": "4:3",
@@ -74,8 +74,8 @@
    1400
   ],
   "cadrage": [
-   45,
-   50
+   42,
+   52
   ],
   "beaute": 3,
   "alt": "Un pied après la pédicure, vernis rouge, à côté de la carte de visite Zen la vie"
@@ -106,7 +106,7 @@
   ]
  },
  {
-  "source": "recu/grok/soins-ouverture.jpg",
+  "source": "recu/grok/soins-ouverture-v2.jpg",
   "nom": "grok/soins-ouverture",
   "role": "galerie",
   "ratio": "4:5",
@@ -118,12 +118,11 @@
   "page": "soins",
   "emplacement": "Ouverture de la page Les soins, moitié droite",
   "priorite": "Indispensable",
-  "consigne_scene": "Three small plain amber glass dropper bottles without any label stand on natural linen beside a sprig of fresh green leaves; a single golden drop of oil hangs from a glass dropper held by a small wooden stand, no hands. Soft morning sunlight and dappled leaf shadows, shallow depth of field, calm and clean.",
-  "alt": "Trois flacons d'huile en verre ambré sur du lin, une goutte suspendue",
-  "beaute": 4
+  "consigne_scene": "Close-up still life indoors on natural linen: three small plain amber glass dropper bottles without any label, a glass dropper releasing a single golden drop into a small white ceramic bowl, a sprig of fresh green leaves, soft morning side light, a pale wooden wall behind. No window, no landscape, no lake.",
+  "alt": "Trois flacons d'huile en verre ambré sur du lin, une goutte suspendue"
  },
  {
-  "source": "recu/grok/rose-des-vents.jpg",
+  "source": "recu/grok/rose-des-vents-v2.jpg",
   "nom": "grok/rose-des-vents",
   "role": "galerie",
   "ratio": "4:5",
@@ -135,12 +134,11 @@
   "page": "accueil et soins",
   "emplacement": "Massage Rose des Vents, à côté de la rose qui tourne",
   "priorite": "Indispensable",
-  "consigne_scene": "Seen from above and slightly behind: a person lying face down on a massage table under a natural linen sheet, only the bare shoulders and upper back visible, the head turned away and hidden in the face cradle, the skin with a light warm sheen of oil, dappled leaf light on the back, no hands in the frame, peaceful.",
-  "alt": "Dos d'une personne allongée sous un drap de lin, lumière de feuillage",
-  "beaute": 4
+  "consigne_scene": "Inside a small wooden cabin, seen from above and slightly behind: a person lying face down on a massage table under a natural linen sheet, only the bare shoulders and upper back visible, the head hidden in the face cradle, a light warm sheen of oil on the skin, dappled leaf shadows from a window out of frame, pale wooden walls, no hands in the frame. No landscape, no lake.",
+  "alt": "Dos d'une personne allongée sous un drap de lin, lumière de feuillage"
  },
  {
-  "source": "recu/grok/carte-massages.jpg",
+  "source": "recu/grok/carte-massages-v2.jpg",
   "nom": "grok/carte-massages",
   "role": "carte-service",
   "ratio": "4:5",
@@ -151,12 +149,11 @@
   "page": "accueil",
   "emplacement": "Carte Massages et huiles",
   "priorite": "Indispensable",
-  "consigne_scene": "A small white ceramic bowl of golden massage oil on the edge of a massage table dressed with natural linen, a folded towel beside it, a sprig of green leaves, dappled leaf shadows, soft morning light.",
-  "alt": "Un bol d'huile de massage dorée sur du lin",
-  "beaute": 4
+  "consigne_scene": "Macro still life: golden massage oil in a small white ceramic bowl, a few drops on natural linen, a folded terracotta cotton towel, a sprig of green leaves, soft side light, warm wood in the background. No window, no landscape, no lake.",
+  "alt": "Un bol d'huile de massage dorée sur du lin"
  },
  {
-  "source": "recu/grok/carte-energetique.jpg",
+  "source": "recu/grok/carte-energetique-v2.jpg",
   "nom": "grok/carte-energetique",
   "role": "carte-service",
   "ratio": "4:5",
@@ -167,12 +164,11 @@
   "page": "accueil",
   "emplacement": "Carte Soins énergétiques Access",
   "priorite": "Indispensable",
-  "consigne_scene": "A soft round linen cushion and a folded wool blanket on a massage table in a quiet wooden room, a single beam of morning light crossing the room with a few floating specks of dust, very calm and empty.",
-  "alt": "Un coussin de lin et une couverture sur une table de soin, un rayon de lumière",
-  "beaute": 4
+  "consigne_scene": "A calm corner of a wooden treatment room: a massage table with a soft round linen cushion and a folded wool blanket, a single beam of morning light falling on the blanket, a pale wooden wall, a small green plant. No window view, no landscape, no lake.",
+  "alt": "Un coussin de lin et une couverture sur une table de soin, un rayon de lumière"
  },
  {
-  "source": "recu/grok/carte-pieds.jpg",
+  "source": "recu/grok/carte-pieds-v2.jpg",
   "nom": "grok/carte-pieds",
   "role": "carte-service",
   "ratio": "4:5",
@@ -183,12 +179,11 @@
   "page": "accueil",
   "emplacement": "Carte Pieds et beauté",
   "priorite": "Indispensable",
-  "consigne_scene": "Bare feet with natural short toenails resting on a folded white waffle towel beside a round wooden basin of clear warm water with a few green leaves floating in it, pale wooden floor, soft daylight; only the feet and ankles are visible.",
-  "alt": "Des pieds posés sur une serviette, à côté d'un bassin d'eau tiède",
-  "beaute": 4
+  "consigne_scene": "Indoors on a pale wooden floor: bare feet with natural short toenails resting on a white waffle towel next to a round wooden basin of clear warm water with a few green leaves floating in it, only the feet and ankles visible, soft daylight. No window view, no landscape, no lake.",
+  "alt": "Des pieds posés sur une serviette, à côté d'un bassin d'eau tiède"
  },
  {
-  "source": "recu/grok/pieds-bandeau.jpg",
+  "source": "recu/grok/pieds-bandeau-v2.jpg",
   "nom": "grok/pieds-bandeau",
   "role": "galerie",
   "ratio": "21:9",
@@ -202,12 +197,11 @@
   "page": "pieds-beaute",
   "emplacement": "Ouverture de Pieds & beauté : bandeau panoramique sous le grand titre",
   "priorite": "Indispensable",
-  "consigne_scene": "Wide panoramic still life on a pale wooden floor: a round wooden foot basin filled with clear warm water with a few green leaves and smooth pebbles in it, white waffle towels, a small bowl of salt, a sprig of green leaves; soft daylight from a window on the left, dappled leaf shadows; the basin sits in the center so the scene can also be cropped vertically.",
-  "alt": "Un bassin de bois rempli d'eau tiède, des serviettes blanches et des feuilles",
-  "beaute": 4
+  "consigne_scene": "Wide still life on a pale wooden floor inside a wooden cabin: a round wooden foot basin filled with clear warm water, smooth pebbles and green leaves, white waffle towels on both sides, a small bowl of salt, soft light from the left, gentle leaf shadows; the basin in the center so the scene can also be cropped vertically. No window view, no landscape, no lake.",
+  "alt": "Un bassin de bois rempli d'eau tiède, des serviettes blanches et des feuilles"
  },
  {
-  "source": "recu/grok/epilation.jpg",
+  "source": "recu/grok/epilation-v2.jpg",
   "nom": "grok/epilation",
   "role": "vignette",
   "ratio": "4:3",
@@ -218,9 +212,8 @@
   "page": "pieds-beaute",
   "emplacement": "Épilation à la cire orientale",
   "priorite": "Conseillée",
-  "consigne_scene": "A small plain glass jar of golden translucent sugar paste, two halves of a fresh lemon and a glass of water on natural linen, morning light, minimal still life, no label.",
-  "alt": "Un pot de pâte de sucre dorée, un citron coupé et un verre d'eau",
-  "beaute": 4
+  "consigne_scene": "Minimal still life on a linen-covered wooden table against a warm plaster wall: a small plain glass jar of golden translucent sugar paste, two halves of a fresh lemon and a glass of water, soft morning light, no label. No window, no landscape, no lake.",
+  "alt": "Un pot de pâte de sucre dorée, un citron coupé et un verre d'eau"
  },
  {
   "source": "recu/grok/cabanon-lac.jpg",

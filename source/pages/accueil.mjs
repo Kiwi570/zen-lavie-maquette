@@ -2,12 +2,12 @@
    Ouverture plein cadre (ombres de feuillage), trois familles de soins, le cabanon, la Rose des Vents,
    tous les prix, forfait et parrainage, pieds & beauté, Sandra, appel final. */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { prix, feuillage, statut, appelFinal } from '../gabarits/blocs.mjs';
+import { prix, feuillage, statut, appelFinal, rdv } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'grok/ouverture-accueil-1280.webp' };
 
 /* Rose des vents dessinée (pas le logo du massage) : quatre branches longues, quatre courtes, graduations. */
-export const roseSvg = (c, classe = 'rose-svg') => html`<svg class="${classe}" viewBox="-110 -110 220 220" role="img" aria-label="Rose des vents" data-effet="rose-des-vents">
+export const roseSvg = (c, classe = 'rose-svg', aiguille = false) => html`<svg class="${classe}" viewBox="-110 -110 220 220" role="img" aria-label="Rose des vents" data-effet="rose-des-vents">
   <g class="rose-cadre" fill="none" stroke="currentColor">
     <circle r="100" stroke-width=".8" data-fx-trait/>
     <circle r="78" stroke-width=".5" stroke-dasharray="1.5 3.2"/>
@@ -28,6 +28,7 @@ export const roseSvg = (c, classe = 'rose-svg') => html`<svg class="${classe}" v
     <text x="0" y="117" text-anchor="middle">${c.t('accueil.rose.sud')}</text>
     <text x="-106" y="5" text-anchor="end">${c.t('accueil.rose.ouest')}</text>
   </g>
+  ${aiguille ? html`<g class="rose-aiguille" data-effet="aiguille"><path class="ai-nord" d="M0 -84 L8 -6 L0 4 L-8 -6 Z"/><path class="ai-sud" d="M0 70 L6 6 L0 -4 L-6 6 Z"/><circle class="ai-centre" r="7"/></g>` : ''}
 </svg>`;
 
 /* Empreintes de pas : deux files qui avancent en diagonale. */
@@ -38,6 +39,12 @@ export const empreintes = (classe = 'empreintes') => {
     pas.push(`<g class="pas" style="--i:${i}" transform="translate(${x} ${y}) rotate(${a + 90}) scale(${i % 2 ? 1 : -1} 1)"><ellipse cx="0" cy="8" rx="10" ry="15"/><ellipse cx="2" cy="-14" rx="7" ry="8"/><circle cx="-8" cy="-27" r="3.4"/><circle cx="-1" cy="-30" r="3"/><circle cx="6" cy="-29" r="2.7"/><circle cx="11" cy="-25" r="2.4"/><circle cx="14" cy="-19" r="2.2"/></g>`);
   }
   return html`<svg class="${classe}" viewBox="0 0 780 300" aria-hidden="true" data-effet="empreintes" data-visuel>${brut(pas.join(''))}</svg>`;
+};
+
+const soinDe = (c, id) => {
+  const s = c.donnees.soins;
+  if (id === 'pedicure') return { ...s.forfaitPieds, texte: c.s('accueil.pieds.texte') };
+  return [...s.massages, ...s.energetiques].find((x) => x.id === id);
 };
 
 export default (c) => {
@@ -57,7 +64,7 @@ export default (c) => {
     <p class="ouv-intro masque-ecran-bas" data-anime="gsap" data-ouv-suite>${c.t('accueil.hero.texte')}</p>
     <div class="ouv-bas" data-anime="gsap" data-ouv-suite>
       <p class="ouv-actions">
-        ${c.lien('contact', { ancre: 'rendez-vous', classe: 'bouton', texte: c.t('accueil.hero.action'), attrs: 'data-action-principale data-survol="magnetique"' })}
+        ${rdv(c, { texte: c.t('accueil.hero.action'), attrs: 'data-action-principale data-survol="magnetique"' })}
         ${c.lien('soins', { classe: 'bouton bouton--contour', texte: c.t('accueil.hero.soins') })}
       </p>
       ${statut(c, 'statut--clair')}
@@ -111,22 +118,33 @@ export default (c) => {
   <p class="lac-nom" aria-hidden="true">${c.t('accueil.cabanon.lac')}</p>
 </section>
 
-<section class="rose conteneur" id="rose-des-vents">
+<section class="rose conteneur" id="rose-des-vents" data-boussole>
   <div class="rose-visuel">
     ${c.media({ nom: 'grok/rose-des-vents', alt: c.s('accueil.rose.alt'), classe: 'rose-media', sizes: '(max-width: 760px) 90vw, 40vw', attrs: 'data-anime="rideau"' })}
-    ${roseSvg(c)}
+    <div class="boussole-rose" data-grille="manipuler">
+      ${roseSvg(c, 'rose-svg rose-svg--jeu', true)}
+      <p class="boussole-indice" aria-hidden="true">${c.t('accueil.rose.tournez')}</p>
+    </div>
   </div>
   <div class="rose-texte">
-    <p class="surtitre" data-anime>${c.t('accueil.rose.sur')} · ${rose.nom}</p>
+    <p class="surtitre" data-anime>${c.t('accueil.rose.sur')}</p>
     <h2 data-anime="lignes">${c.t('accueil.rose.titre')} <em>${c.t('accueil.rose.titreMot')}</em></h2>
-    <p data-anime>${rose.texte}</p>
-    <p data-anime class="texte-doux">${c.t('accueil.rose.texte2')}</p>
-    <dl class="fiche-prix" data-anime>
-      <div><dt>${c.t('accueil.tarifs.colDuree')}</dt><dd>${rose.duree}</dd></div>
-      <div><dt>${c.t('accueil.tarifs.colPrix')}</dt><dd data-prix>${prix(rose.prix)}</dd></div>
-      <div><dt>${c.t('commun.reduit')}</dt><dd data-prix>${prix(rose.reduit)}</dd></div>
-    </dl>
-    <p data-anime>${c.lien('contact', { ancre: 'rendez-vous', params: 'soin=rose-des-vents', classe: 'bouton', texte: c.t('accueil.rose.reserver'), attrs: 'data-survol="magnetique"' })}</p>
+    <p data-anime>${c.t('accueil.rose.consigne')}</p>
+    <div class="envies" role="group" aria-label="${c.s('accueil.rose.envies')}" data-anime>
+      ${c.donnees.boussole.map((b, i) => html`<button type="button" class="envie" data-envie="${b.dir}" data-angle="${b.angle}" aria-pressed="${i === 0 ? 'true' : 'false'}"><span class="envie-lettre" aria-hidden="true">${b.lettre}</span>${b.envie}</button>`)}
+    </div>
+    <div class="propositions" aria-live="polite">
+      ${c.donnees.boussole.map((b) => { const x = soinDe(c, b.soin); return html`<article class="proposition" data-proposition="${b.dir}">
+        <h3>${x.nom}</h3>
+        <p>${x.texte}</p>
+        <dl class="fiche-prix">
+          <div><dt>${c.t('accueil.tarifs.colDuree')}</dt><dd>${x.duree}</dd></div>
+          <div><dt>${c.t('accueil.tarifs.colPrix')}</dt><dd data-prix>${prix(x.prix)}</dd></div>
+          ${x.reduit !== x.prix ? html`<div><dt>${c.t('commun.reduit')}</dt><dd data-prix>${prix(x.reduit)}</dd></div>` : ''}
+        </dl>
+        <p class="proposition-actions">${rdv(c, { texte: c.t('accueil.rose.reserver'), soin: b.soin })} ${c.lien(b.soin === 'pedicure' ? 'pieds-beaute' : 'soins', { ancre: b.soin === 'pedicure' ? 'pedicure' : b.soin, classe: 'lien-fleche', texte: c.t('accueil.rose.tous') })}</p>
+      </article>`; })}
+    </div>
   </div>
 </section>
 
@@ -153,24 +171,6 @@ export default (c) => {
   </div>
 </section>
 
-<section class="offre" id="offres">
-  <div class="conteneur offre-grille">
-    <div class="offre-bloc" data-anime>
-      <p class="surtitre">${c.t('accueil.offre.forfaitSur')}</p>
-      <p class="offre-titre">${c.t('accueil.offre.forfaitTitre')} <strong class="offre-montant"><span data-compteur="10">10</span></strong> ${c.t('accueil.offre.forfaitApres')}</p>
-      <p>${c.t('accueil.offre.forfaitTexte')}</p>
-      ${c.lien('soins', { ancre: 'forfait', classe: 'bouton bouton--clair', texte: c.t('accueil.offre.forfaitLien'), attrs: 'data-survol="magnetique"' })}
-    </div>
-    <svg class="offre-feuille" viewBox="0 0 120 200" aria-hidden="true" data-visuel data-fx="trace"><path d="M60 196 C 60 140 58 80 60 6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M60 150 C 20 140 6 110 10 80 C 40 84 58 110 60 150 Z M60 110 C 100 100 114 70 110 40 C 80 44 62 70 60 110 Z M60 70 C 30 62 22 40 26 18 C 48 24 60 44 60 70 Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-    <div class="offre-bloc" data-anime>
-      <p class="surtitre">${c.t('accueil.offre.parrainSur')}</p>
-      <p class="offre-titre">${c.t('accueil.offre.parrainTitre')} <span class="sans-coupure"><strong class="offre-montant"><span data-compteur="50">50</span></strong>&nbsp;%</span> ${c.t('accueil.offre.parrainApres')}</p>
-      <p>${c.t('accueil.offre.parrainTexte')}</p>
-      ${c.lien('soins', { ancre: 'pratique', classe: 'bouton bouton--contour', texte: c.t('soinsPage.pratique.parrainT') })}
-    </div>
-  </div>
-</section>
-
 <section class="pieds-teaser conteneur" id="pieds">
   <div class="pt-visuel">
     ${c.media({ nom: 'pied-vernis', alt: c.s('piedsPage.pedicure.legendeVrai'), cadrage: '40% 50%', classe: 'pt-media', sizes: '(max-width: 760px) 100vw, 50vw', attrs: 'data-fx="zoom" data-fx-force="12"' })}
@@ -186,6 +186,24 @@ export default (c) => {
       <li><span>${c.t('accueil.pieds.p3')}</span><span data-prix>${c.t('commun.des')} ${prix(19)}</span></li>
     </ul>
     <p data-anime>${c.lien('pieds-beaute', { classe: 'lien-fleche', texte: c.t('accueil.pieds.lien') })}</p>
+  </div>
+</section>
+
+<section class="offre" id="offres">
+  <div class="conteneur offre-grille">
+    <div class="offre-bloc" data-anime>
+      <p class="surtitre">${c.t('accueil.offre.forfaitSur')}</p>
+      <p class="offre-titre">${c.t('accueil.offre.forfaitTitre')} <strong class="offre-montant"><span data-compteur="10">10</span></strong> ${c.t('accueil.offre.forfaitApres')}</p>
+      <p>${c.t('accueil.offre.forfaitTexte')}</p>
+      ${c.lien('soins', { ancre: 'forfait', classe: 'bouton bouton--clair', texte: c.t('accueil.offre.forfaitLien'), attrs: 'data-survol="magnetique"' })}
+    </div>
+    <svg class="offre-feuille" viewBox="0 0 120 200" aria-hidden="true" data-visuel data-fx="trace"><path d="M60 196 C 60 140 58 80 60 6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M60 150 C 20 140 6 110 10 80 C 40 84 58 110 60 150 Z M60 110 C 100 100 114 70 110 40 C 80 44 62 70 60 110 Z M60 70 C 30 62 22 40 26 18 C 48 24 60 44 60 70 Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    <div class="offre-bloc" data-anime>
+      <p class="surtitre">${c.t('accueil.offre.parrainSur')}</p>
+      <p class="offre-titre">${c.t('accueil.offre.parrainTitre')} <span class="sans-coupure"><strong class="offre-montant"><span data-compteur="50">50</span></strong>&nbsp;%</span> ${c.t('accueil.offre.parrainApres')}</p>
+      <p>${c.t('accueil.offre.parrainTexte')}</p>
+      ${c.lien('soins', { ancre: 'pratique', classe: 'bouton bouton--contour', texte: c.t('soinsPage.pratique.parrainT') })}
+    </div>
   </div>
 </section>
 
